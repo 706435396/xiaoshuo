@@ -1,0 +1,15 @@
+{
+  "_说明": "默认无启用源，避免误抓。复制 sources.example.json 的内容并按目标站改写后粘贴到本文件，设 enabled: true 生效。规则先用 --dry-run 验证。",
+  "settings": {
+    "user_agent": "NovelArchiver/1.0 (+https://shenye.72tool.com/contact.html)",
+    "request_delay": 1.5,
+    "timeout": 20,
+    "retries": 2,
+    "respect_robots": true,
+    "max_list_pages": 5,
+    "max_books_per_run": 20,
+    "max_chapters_per_book": 3000,
+    "min_chapter_chars": 60
+  },
+  "sources": []
+}

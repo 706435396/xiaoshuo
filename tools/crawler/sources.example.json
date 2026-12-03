@@ -1,0 +1,55 @@
+{
+  "_说明": "复制本文件为 sources.json 后修改。每个源按目标站 HTML 结构填写 CSS 选择器；先用 --dry-run 验证规则再启用。请遵守目标站 robots.txt 与服务条款，仅采集你有权使用的内容，并把 request_delay 设为合理值（>=1 秒）。",
+  "settings": {
+    "user_agent": "NovelArchiver/1.0 (+https://shenye.72tool.com/contact.html)",
+    "request_delay": 1.5,
+    "timeout": 20,
+    "retries": 2,
+    "respect_robots": true,
+    "max_list_pages": 5,
+    "max_books_per_run": 20,
+    "max_chapters_per_book": 3000,
+    "min_chapter_chars": 60
+  },
+  "sources": [
+    {
+      "id": "demo_site",
+      "name": "示例站（请按真实站点改写）",
+      "enabled": false,
+      "base_url": "https://example.com",
+      "encoding": "auto",
+      "list": {
+        "start_urls": [
+          "https://example.com/rank/1.html"
+        ],
+        "max_pages": 5,
+        "book_links": {
+          "css": ".list-item a",
+          "title": {"css": "h3", "index": 0},
+          "limit": 40
+        },
+        "next_page": {"css": "a.next"}
+      },
+      "book": {
+        "link_rule": {"css": "a", "title": {"css": "h1", "index": 0}},
+        "title_rule": {"css": "h1.title", "index": 0},
+        "author_rule": {"css": ".author", "index": 0},
+        "intro_rule": {"css": ".intro", "index": 0},
+        "chapter_rule": {
+          "css": "#chapter-list a",
+          "title": {"css": "span", "index": 0},
+          "limit": 3000
+        },
+        "max_pages": 1,
+        "next_page": null
+      },
+      "chapter": {
+        "title_rule": {"css": "h1", "index": 0},
+        "content_rule": {
+          "css": "#content",
+          "remove": ["script", "style", ".ads", ".tip"]
+        }
+      }
+    }
+  ]
+}

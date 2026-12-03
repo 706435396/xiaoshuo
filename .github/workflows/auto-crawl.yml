@@ -1,0 +1,60 @@
+name: 每日定时采集小说
+
+# 通用爬虫：按 tools/crawler/sources.json 的配置抓取书籍 → 上传 R2 → 交给 auto-import.yml 自动入库。
+# 默认无启用源（sources.json 的 sources 为空），需要先配置好规则并设 enabled: true 才会真正抓。
+# 只用 Actions 内置 GITHUB_TOKEN；上传密码来自 Secrets AD_PASS（未配置则用代码默认值）。
+
+on:
+  schedule:
+    - cron: '17 18 * * *'   # 北京时间次日 02:17
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-crawl
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install deps
+        run: pip install requests beautifulsoup4
+
+      - name: 恢复采集状态（断点续跑/去重）
+        uses: actions/cache@v4
+        with:
+          path: tools/crawler/state.json
+          key: crawler-state-${{ github.run_id }}
+          restore-keys: crawler-state-
+
+      - name: 抓取书籍
+        run: python tools/crawler/run.py --limit 20
+
+      - name: 上传到线上并入库
+        env:
+          AD_PASS: ${{ secrets.AD_PASS }}
+        run: python tools/crawler/upload.py --dir tools/crawler/out
+
+      - name: 提交采集状态
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add tools/crawler/state.json
+          if git diff --cached --quiet; then
+            echo '状态无变化'
+          else
+            git commit -m "chore: 更新采集状态 [skip ci]"
+            git push
+          fi
