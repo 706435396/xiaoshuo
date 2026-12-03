@@ -31,11 +31,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/category/zhenshi</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/category/renqi</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -46,12 +41,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/category/gudian</loc>
+    <loc>https://shenye.72tool.com/category/xiaoyuan</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/category/xiaoyuan</loc>
+    <loc>https://shenye.72tool.com/category/zhenshi</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shenye.72tool.com/category/gudian</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -82,16 +82,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/4</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/5</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/6</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -161,11 +151,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/20</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/21</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -192,11 +177,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/26</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/27</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -266,11 +246,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/41</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/42</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -291,17 +266,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/46</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/47</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/48</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -317,11 +282,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/51</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/52</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -436,11 +396,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/75</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/76</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -452,11 +407,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/78</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/79</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -661,11 +611,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/121</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/122</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -701,27 +646,12 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/129</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/130</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/131</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/132</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/133</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -766,11 +696,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/142</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/143</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -811,11 +736,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/151</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/152</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -837,11 +757,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/156</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/157</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -926,11 +841,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/174</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/175</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -952,11 +862,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/179</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/181</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -987,11 +892,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/187</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/188</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1057,11 +957,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/201</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/202</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1271,11 +1166,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/244</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/245</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1372,11 +1262,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/264</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/265</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1636,11 +1521,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/317</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/318</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1672,11 +1552,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/324</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/325</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1761,22 +1636,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/342</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/343</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/344</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/345</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1797,11 +1657,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/349</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/350</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1827,11 +1682,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/355</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/356</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2036,22 +1886,12 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/397</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/398</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/399</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/400</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2097,11 +1937,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/409</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/410</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2206,11 +2041,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/431</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/432</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -2267,11 +2097,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/443</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/444</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2352,16 +2177,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/460</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/461</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/462</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2526,11 +2341,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/495</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/496</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -2621,11 +2431,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/514</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/515</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -2676,11 +2481,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/525</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/526</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -2697,11 +2497,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/529</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/530</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2766,11 +2561,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/543</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/544</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -2831,11 +2621,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/556</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/557</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -2861,11 +2646,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/562</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/563</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -2877,11 +2657,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/565</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/566</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3016,11 +2791,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/593</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/594</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -3042,11 +2812,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/598</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/599</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3131,11 +2896,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/616</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/617</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -3152,11 +2912,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/620</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/621</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3336,11 +3091,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/657</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/658</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -3416,11 +3166,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/673</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/674</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -3462,11 +3207,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/682</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/683</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3601,11 +3341,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/710</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/711</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -3657,11 +3392,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/721</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/722</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3772,11 +3502,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/744</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/745</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3942,16 +3667,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/778</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/779</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/780</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4176,11 +3891,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/825</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/826</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -4252,11 +3962,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/840</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/841</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4336,11 +4041,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/857</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/858</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -4396,11 +4096,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/869</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/870</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -4437,11 +4132,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/877</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/878</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4571,11 +4261,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/904</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/905</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -4611,11 +4296,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/912</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/913</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -4637,11 +4317,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/917</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/918</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4777,11 +4452,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/945</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/946</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4931,11 +4601,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/976</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/977</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -4972,11 +4637,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/984</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/985</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5052,11 +4712,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/1000</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/1001</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5162,11 +4817,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/1022</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/1023</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5296,11 +4946,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/1049</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/1050</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -5411,22 +5056,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/1072</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/1073</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/1074</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/1075</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5516,11 +5146,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/1093</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/1094</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -5541,22 +5166,12 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/1098</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/1099</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/1100</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/1101</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5621,22 +5236,12 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/1114</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/1115</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/1116</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/1117</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5657,11 +5262,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/1121</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/1122</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5776,11 +5376,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/1145</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/1146</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -5792,11 +5387,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/1148</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/1149</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5822,21 +5412,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/1154</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/1155</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/1156</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/1157</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5872,11 +5447,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/1164</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/1165</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5922,11 +5492,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/1174</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/1175</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6052,11 +5617,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/1200</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/1201</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6211,17 +5771,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/1232</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/1233</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/1234</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6367,11 +5917,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/1263</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/1264</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6531,11 +6076,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/1296</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/1297</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -6552,16 +6092,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/1300</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/1301</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/1302</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6617,11 +6147,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/1313</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/1314</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6731,11 +6256,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/1336</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/1337</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -6782,11 +6302,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/1346</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/1347</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6841,11 +6356,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/1358</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/1359</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -6862,11 +6372,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/1362</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/1363</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -7046,11 +6551,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/1399</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/1400</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -7101,22 +6601,12 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/1410</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/1411</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/1412</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/1413</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -7276,17 +6766,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/1445</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/1446</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/1447</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -7296,22 +6776,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/1449</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/1450</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/1451</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/1452</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -7322,16 +6787,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/1454</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/1455</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/1456</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -7431,11 +6886,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/1476</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/1477</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -7456,17 +6906,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://shenye.72tool.com/book/1481</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://shenye.72tool.com/book/1482</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/1483</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -7512,11 +6952,6 @@
   </url>
   <url>
     <loc>https://shenye.72tool.com/book/1492</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://shenye.72tool.com/book/1493</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
