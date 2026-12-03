@@ -37,6 +37,7 @@
   <header class="shrink-0 bg-white/80 dark:bg-[#1a1a1a]/80 backdrop-blur border-b border-gray-200 dark:border-gray-800">
     <div class="max-w-5xl mx-auto px-4 h-14 flex items-center gap-3">
       <button id="homeBtn" class="shrink-0 px-3 py-1.5 rounded-lg bg-gray-100 dark:bg-[#2a2a2a] text-sm hover:bg-gray-200 dark:hover:bg-[#333] transition">← 首页</button>
+      <button id="detailBtn" title="返回书籍详情" class="shrink-0 px-3 py-1.5 rounded-lg bg-gray-100 dark:bg-[#2a2a2a] text-sm hover:bg-gray-200 dark:hover:bg-[#333] transition hidden">详情</button>
       <span id="bookTitle" class="font-medium truncate flex-1 flex items-center">阅读器</span>
       <span id="progressText" class="hidden text-xs text-gray-500 dark:text-gray-400 shrink-0 mr-2"></span>
       <!-- 收藏 / 评分 / 备份（所有类型通用） -->
@@ -274,6 +275,14 @@
   const id = params.get('id');
   const presetUrl = params.get('u');   // 从首页带过来的 R2 key，可免下载 books.json
   const presetTitle = params.get('t');
+  // 入口链路闭环：有书籍 id 时显示「详情」按钮，回到 book/{id} 详情页
+  if (id) {
+    const dBtn = $('detailBtn');
+    if (dBtn) {
+      dBtn.classList.remove('hidden');
+      dBtn.onclick = () => { location.href = 'book/' + encodeURIComponent(id); };
+    }
+  }
 
   function showError(msg) {
     $('loading').classList.add('hidden');
