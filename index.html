@@ -20,185 +20,408 @@
   <meta name="twitter:description" content="原创中文成人文学平台，提供原创故事、长篇连载与多种文学题材。" />
   <meta name="twitter:image" content="https://pub-0286f9f1305243479f676d853bc3c827.r2.dev/cat/all.jpg" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='7'%20fill='%234b5563'/%3E%3Crect%20x='9'%20y='8'%20width='3'%20height='16'%20rx='1'%20fill='white'/%3E%3Crect%20x='14'%20y='8'%20width='9'%20height='16'%20rx='1'%20fill='white'%20opacity='.85'/%3E%3C/svg%3E" />
-  <!-- 主题初始化：默认深色（贴合截图风格），已保存的浅色偏好优先 -->
-  <script>
-    (function () {
-      try {
-        var t = localStorage.getItem('theme');
-        if (t === 'light') {
-          document.documentElement.classList.remove('dark');
-        } else {
-          document.documentElement.classList.add('dark');
-        }
-      } catch (e) { document.documentElement.classList.add('dark'); }
-    })();
-  </script>
-  <!-- Tailwind CSS（静态预编译，无需运行时 CDN） -->
-  <link rel="stylesheet" href="/tw.css" />
-  <style>
-    body { font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
-    .card-shadow { box-shadow: 0 4px 16px rgba(0,0,0,.06); }
-    .dark .card-shadow { box-shadow: 0 4px 16px rgba(0,0,0,.4); }
-    .spinner { border: 3px solid rgba(120,120,120,.25); border-top-color: #6b7280; border-radius: 50%; width: 28px; height: 28px; animation: spin .8s linear infinite; }
-    @keyframes spin { to { transform: rotate(360deg); } }
-    /* 隐藏滚动条但可滚动（移动端分类横滑） */
-    .no-scrollbar::-webkit-scrollbar { display: none; }
-    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-  </style>
-  <!-- 黑暗异次元主题：与 functions/_middleware.js 双保险，data-sy-theme 避免重复注入 -->
-  <link rel="stylesheet" href="/theme.css" data-sy-theme="1" />
-  <script src="/analytics.js" defer></script>
+<!-- 自带完整暗色重构样式；跳过全局 theme.css / mobile-adapt.css 注入避免背景冲突 -->
+<meta name="sy-skip" content="theme" data-sy-theme="1" data-sy-mobile="1" data-sy-home="1" />
+<script>(function(){try{var t=localStorage.getItem('theme');if(t==='light')document.documentElement.classList.remove('dark');else document.documentElement.classList.add('dark')}catch(e){document.documentElement.classList.add('dark')}})();</script>
+<script src="/analytics.js" defer></script>
+<style>
+
+  :root{
+    --bg:#08070f; --bg2:#0d0b1a;
+    --surface:rgba(20,17,38,.72); --surface-2:rgba(28,24,50,.82); --surface-solid:#141124;
+    --line:rgba(148,120,255,.18); --line-hi:rgba(148,120,255,.45);
+    --text:#ece9ff; --text-2:#bfb9e0; --muted:#8b85ad;
+    --orange:#ff9500; --orange-2:#ffb84d; --violet:#a78bfa; --cyan:#22d3ee; --pink:#f472b6;
+    --glow:0 0 22px rgba(167,139,250,.20);
+    --radius:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    background:var(--bg); color:var(--text); min-height:100vh; line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+  /* 深空星云背景（纯 CSS，不依赖图片） */
+  body::before{
+    content:"";position:fixed;inset:0;z-index:-3;
+    background:
+      radial-gradient(1px 1px at 12% 18%,rgba(255,255,255,.55),transparent),
+      radial-gradient(1px 1px at 34% 72%,rgba(199,210,254,.45),transparent),
+      radial-gradient(1.5px 1.5px at 58% 32%,rgba(34,211,238,.5),transparent),
+      radial-gradient(1px 1px at 77% 63%,rgba(255,255,255,.42),transparent),
+      radial-gradient(1px 1px at 91% 24%,rgba(167,139,250,.55),transparent),
+      radial-gradient(ellipse 78% 52% at 8% -8%,rgba(107,52,205,.30),transparent 62%),
+      radial-gradient(ellipse 68% 48% at 92% 2%,rgba(14,116,164,.20),transparent 58%),
+      radial-gradient(ellipse 58% 42% at 52% 108%,rgba(157,23,125,.16),transparent 62%),
+      linear-gradient(180deg,#08070f,#0d0b1a 55%,#08070f);
+  }
+  /* 顶部次元裂缝光带 */
+  body::after{
+    content:"";position:fixed;top:0;left:0;right:0;height:2px;z-index:120;pointer-events:none;
+    background:linear-gradient(90deg,transparent,rgba(167,139,250,.85),rgba(34,211,238,.85),rgba(240,171,252,.85),transparent);
+    box-shadow:0 0 14px rgba(167,139,250,.55);
+  }
+  /* 人物背景层：默认被压到右侧、低透明、加遮罩；可切换强度 */
+  #bgCharacter{
+    position:fixed;inset:0 0 0 auto;width:62%;z-index:-2;pointer-events:none;
+    background-image:url('bg-character.jpg');
+    background-repeat:no-repeat;background-position:right top;background-size:cover;
+    opacity:.16;transition:opacity .35s ease,width .35s ease;
+    -webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.25) 38%,rgba(0,0,0,.75) 100%);
+    mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.25) 38%,rgba(0,0,0,.75) 100%);
+  }
+  body[data-bg="off"] #bgCharacter{opacity:0}
+  body[data-bg="full"] #bgCharacter{width:100%;opacity:.5;-webkit-mask-image:none;mask-image:none}
+
+  a{color:var(--violet);text-decoration:none}
+  button{font-family:inherit;cursor:pointer;color:inherit}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 22px}
+
+  /* ---------- 顶栏 ---------- */
+  header{
+    position:sticky;top:0;z-index:80;
+    background:linear-gradient(90deg,rgba(9,7,20,.94),rgba(19,14,40,.92));
+    border-bottom:1px solid var(--line);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+    box-shadow:0 8px 30px rgba(0,0,0,.45),inset 0 -1px 0 rgba(167,139,250,.12);
+  }
+  .head-row{height:64px;display:flex;align-items:center;gap:18px}
+  .logo{
+    display:flex;align-items:center;gap:8px;flex-shrink:0;
+    font-size:19px;font-weight:800;letter-spacing:.5px;
+    color:var(--orange);text-shadow:0 0 16px rgba(255,149,0,.35);white-space:nowrap;
+  }
+  .logo .moon{font-size:22px}
+  .search{
+    flex:1;max-width:620px;margin:0 auto;position:relative;display:flex;align-items:center;
+    background:rgba(7,6,16,.85);border:1px solid var(--line);border-radius:12px;
+    transition:border-color .2s,box-shadow .2s;
+  }
+  .search:focus-within{border-color:var(--line-hi);box-shadow:0 0 0 3px rgba(167,139,250,.12)}
+  .search input{
+    flex:1;background:transparent;border:0;outline:0;color:var(--text);
+    padding:11px 14px;font-size:14px;
+  }
+  .search input::placeholder{color:#6f6a8c}
+  .search button{
+    margin:4px;width:38px;height:36px;border:0;border-radius:9px;
+    background:linear-gradient(135deg,var(--orange),var(--orange-2));color:#1a1206;
+    font-size:16px;font-weight:700;transition:opacity .2s;
+  }
+  .search button:hover{opacity:.88}
+  .head-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}
+  .hbtn{
+    display:flex;align-items:center;gap:6px;height:38px;padding:0 13px;
+    background:rgba(148,120,255,.08);border:1px solid var(--line);border-radius:10px;
+    color:var(--text-2);font-size:13px;font-weight:600;transition:.2s;white-space:nowrap;
+  }
+  .hbtn:hover{background:rgba(148,120,255,.16);border-color:var(--line-hi);color:var(--text)}
+  .hbtn.primary{background:linear-gradient(135deg,rgba(255,149,0,.18),rgba(255,149,0,.08));border-color:rgba(255,149,0,.35);color:var(--orange-2)}
+  .hbtn .ic{font-size:15px}
+  .badge{
+    min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--orange);color:#1a1206;
+    font-size:11px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;
+  }
+
+  /* ---------- 频道 + 分类条（拆成上下两行，避免拥挤） ---------- */
+  .nav-row{display:flex;flex-direction:column;border-top:1px solid rgba(148,120,255,.08);padding-top:3px}
+  /* 分类行在上 */
+  .cat-row{display:flex;align-items:center;gap:10px;padding:5px 0 8px;border-bottom:1px solid rgba(148,120,255,.12)}
+  /* 频道行在下 */
+  .chan-row{display:flex;align-items:center;height:44px;gap:4px}
+  .chan-row .hint-mini{margin-left:auto;font-size:11px;color:var(--muted)}
+  .channels{display:flex;gap:8px;flex-shrink:0}
+  .chan{
+    padding:7px 20px;border:0;border-radius:9px;background:transparent;color:var(--muted);
+    font-size:15px;font-weight:700;transition:.2s;position:relative;
+  }
+  .chan:hover{color:var(--text-2)}
+  .chan.on{color:var(--orange-2);background:rgba(255,149,0,.10)}
+  .chan.on::after{content:"";position:absolute;left:20px;right:20px;bottom:-2px;height:2px;border-radius:2px;background:var(--orange);box-shadow:0 0 10px var(--orange)}
+  .cat-strip{
+    flex:1;display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;padding:3px 0;
+    -webkit-mask-image:linear-gradient(90deg,#000 94%,transparent);mask-image:linear-gradient(90deg,#000 94%,transparent);
+  }
+  .cat-strip::-webkit-scrollbar{display:none}
+  .chip{
+    padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(148,120,255,.05);
+    color:var(--text-2);font-size:12.5px;white-space:nowrap;transition:.2s;
+  }
+  .chip:hover{border-color:var(--line-hi);color:var(--text)}
+  .chip.on{background:linear-gradient(135deg,rgba(167,139,250,.28),rgba(34,211,238,.16));border-color:var(--line-hi);color:#fff}
+  .more-cat{
+    flex-shrink:0;padding:6px 12px;border:1px dashed var(--line-hi);border-radius:999px;
+    background:transparent;color:var(--violet);font-size:12.5px;
+  }
+  .more-cat:hover{background:rgba(167,139,250,.12)}
+
+  /* ---------- 主体 ---------- */
+  main{padding:26px 0 60px}
+  .section-head{display:flex;align-items:baseline;gap:12px;margin:6px 0 16px}
+  .section-head h2{font-size:18px;font-weight:800;letter-spacing:.3px}
+  .section-head .en{font-size:11px;color:var(--muted);letter-spacing:2px;text-transform:uppercase}
+  .section-head .line{flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+  .section-head .meta{font-size:12px;color:var(--muted)}
+
+  /* 今日推荐 */
+  .hero{margin-bottom:34px}
+  .hero-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .hero-card{
+    position:relative;overflow:hidden;border-radius:var(--radius);padding:20px 20px 18px;
+    background:var(--surface);border:1px solid var(--line);backdrop-filter:blur(14px);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 14px 34px rgba(0,0,0,.42);
+    transition:transform .2s,border-color .2s,box-shadow .2s;min-height:132px;
+  }
+  .hero-card:hover{transform:translateY(-3px);border-color:var(--line-hi);box-shadow:var(--glow),0 18px 40px rgba(0,0,0,.5)}
+  .hero-card::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;
+    background:linear-gradient(135deg,rgba(255,149,0,.5),transparent 45%,rgba(34,211,238,.35));
+    -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.55}
+  .hero-card .rank{
+    position:absolute;right:16px;top:10px;font-size:52px;font-weight:900;line-height:1;
+    color:rgba(167,139,250,.14);font-style:italic;
+  }
+  .hero-card .tag{display:inline-flex;align-items:center;gap:5px;font-size:11px;color:var(--orange-2);font-weight:700;margin-bottom:10px}
+  .hero-card .tag::before{content:"✦"}
+  .hero-card h3{font-size:18px;font-weight:800;margin-bottom:10px;padding-right:40px;line-height:1.35}
+  .hero-card .info{display:flex;align-items:center;gap:12px;font-size:12px;color:var(--muted)}
+  .hero-card .info b{color:var(--cyan);font-weight:700}
+
+  /* 书单网格 —— 卡片放大、层级清晰 */
+  .book-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media(max-width:960px){.book-grid{grid-template-columns:repeat(2,1fr)}.hero-grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:640px){.book-grid{grid-template-columns:1fr}.hero-grid{grid-template-columns:1fr}}
+
+  .book{
+    position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:18px 18px 16px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.045),0 10px 28px rgba(0,0,0,.36);
+    transition:transform .2s,border-color .2s,box-shadow .2s;cursor:pointer;
+  }
+  .book:hover{transform:translateY(-3px);border-color:var(--line-hi);box-shadow:var(--glow),0 16px 36px rgba(0,0,0,.5)}
+  .book-top{display:flex;align-items:center;gap:8px;margin-bottom:11px}
+  .num{
+    font-size:11px;font-weight:800;color:var(--muted);background:rgba(148,120,255,.1);
+    border:1px solid var(--line);border-radius:6px;min-width:26px;text-align:center;padding:2px 0;
+  }
+  .num.hot{color:#1a1206;background:linear-gradient(135deg,var(--orange),var(--orange-2));border-color:transparent}
+  .labels{display:flex;gap:5px;flex-wrap:wrap}
+  .lb{font-size:10px;font-weight:800;color:#fff;padding:2px 7px;border-radius:5px;letter-spacing:.3px}
+  .lb.free{background:linear-gradient(135deg,#10b981,#059669)}
+  .lb.txt{background:linear-gradient(135deg,#0284c7,#0369a1)}
+  .lb.done{background:rgba(148,120,255,.2);color:var(--text-2);border:1px solid var(--line)}
+  .fav{
+    margin-left:auto;width:28px;height:28px;border-radius:8px;border:1px solid var(--line);
+    background:rgba(148,120,255,.06);color:var(--muted);font-size:14px;transition:.2s;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .fav:hover{color:var(--pink);border-color:rgba(244,114,182,.5)}
+  .fav.on{color:#fff;background:linear-gradient(135deg,#f43f5e,#e11d48);border-color:transparent}
+  .book h3{
+    font-size:16px;font-weight:700;line-height:1.45;margin-bottom:9px;color:var(--text);
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:46px;
+  }
+  .book:hover h3{color:var(--orange-2)}
+  .book .by{font-size:12px;color:var(--muted);margin-bottom:14px;display:flex;align-items:center;gap:6px}
+  .book .by .cat-tag{color:var(--violet);background:rgba(167,139,250,.1);padding:1px 7px;border-radius:5px}
+  .book-foot{
+    display:flex;align-items:center;gap:9px;padding-top:12px;border-top:1px solid rgba(148,120,255,.1);
+    font-size:11px;color:var(--muted);
+  }
+  .book-foot > span{white-space:nowrap}
+  .book-foot .stars{color:#fbbf24;letter-spacing:0;font-size:11px;white-space:nowrap}
+  .book-foot .star-dim{color:#3f3a56}
+  .book-foot .grow{flex:1}
+  .read-btn{
+    padding:6px 12px;border:0;border-radius:8px;font-size:11.5px;font-weight:700;white-space:nowrap;flex-shrink:0;
+    background:linear-gradient(135deg,rgba(255,149,0,.2),rgba(255,149,0,.08));
+    color:var(--orange-2);border:1px solid rgba(255,149,0,.3);transition:.2s;
+  }
+  .read-btn:hover{background:linear-gradient(135deg,var(--orange),var(--orange-2));color:#1a1206}
+
+  .empty{padding:60px;text-align:center;color:var(--muted)}
+  #empty.hidden,#loading.hidden{display:none}
+  #empty.flex{display:block}
+
+  /* ---------- 抽屉 ---------- */
+  .overlay{
+    position:fixed;inset:0;z-index:90;background:rgba(4,3,10,.66);backdrop-filter:blur(3px);
+    opacity:0;visibility:hidden;transition:.25s;
+  }
+  .overlay.show{opacity:1;visibility:visible}
+  .drawer{
+    position:fixed;top:0;bottom:0;z-index:100;width:360px;max-width:88vw;
+    background:linear-gradient(180deg,rgba(20,17,38,.98),rgba(12,10,26,.98));
+    border-color:var(--line);backdrop-filter:blur(20px);
+    transition:transform .3s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;
+  }
+  .drawer.left{left:0;border-right:1px solid var(--line);transform:translateX(-105%)}
+  .drawer.right{right:0;border-left:1px solid var(--line);transform:translateX(105%)}
+  .drawer.show{transform:translateX(0)}
+  .drawer-head{display:flex;align-items:center;justify-content:space-between;padding:20px;border-bottom:1px solid var(--line)}
+  .drawer-head h3{font-size:17px;font-weight:800}
+  .drawer-head .x{width:32px;height:32px;border-radius:9px;border:1px solid var(--line);background:transparent;color:var(--muted);font-size:16px}
+  .drawer-head .x:hover{color:var(--text);border-color:var(--line-hi)}
+  .drawer-body{flex:1;overflow-y:auto;padding:18px 20px}
+  .drawer-section{margin-bottom:26px}
+  .drawer-section h4{font-size:12px;letter-spacing:1px;color:var(--muted);text-transform:uppercase;margin-bottom:12px}
+  .cat-list{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .cat-item{
+    padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:rgba(148,120,255,.05);
+    color:var(--text-2);font-size:13px;text-align:left;transition:.2s;display:flex;justify-content:space-between;align-items:center;
+  }
+  .cat-item:hover,.cat-item.on{border-color:var(--line-hi);background:rgba(167,139,250,.16);color:#fff}
+  .cat-item span{font-size:11px;color:var(--muted)}
+  .shelf-row{
+    display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid rgba(148,120,255,.08);font-size:13px;
+  }
+  .shelf-row .dot{width:8px;height:8px;border-radius:50%;background:var(--violet);box-shadow:0 0 10px var(--violet)}
+  .shelf-row .t{flex:1;color:var(--text-2)}
+  .shelf-row .p{font-size:11px;color:var(--muted)}
+  .shelf-row .prog{height:4px;border-radius:2px;background:rgba(148,120,255,.15);width:70px;overflow:hidden}
+  .shelf-row .prog i{display:block;height:100%;background:linear-gradient(90deg,var(--violet),var(--cyan))}
+
+  /* 背景切换提示 */
+  .bg-toggle{position:fixed;right:18px;bottom:18px;z-index:70;display:flex;gap:6px;
+    background:rgba(12,10,26,.9);border:1px solid var(--line);border-radius:12px;padding:7px;backdrop-filter:blur(10px);
+    box-shadow:0 10px 30px rgba(0,0,0,.5)}
+  .bg-toggle button{padding:6px 11px;border:0;border-radius:8px;background:transparent;color:var(--muted);font-size:12px;font-weight:600}
+  .bg-toggle button.on{background:linear-gradient(135deg,rgba(167,139,250,.3),rgba(34,211,238,.2));color:#fff}
+  .hint{position:fixed;left:18px;bottom:18px;z-index:70;font-size:11px;color:var(--muted);
+    background:rgba(12,10,26,.8);border:1px solid var(--line);border-radius:8px;padding:7px 11px;backdrop-filter:blur(8px)}
+
+  footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:var(--muted);font-size:12px}
+  footer .q{color:var(--orange-2);font-size:14px;margin-bottom:8px}
+  footer .links{margin-top:10px;display:flex;gap:18px;justify-content:center;flex-wrap:wrap}
+  footer a:hover{color:var(--cyan)}
+
+
+  /* --- 功能节点样式（登录/分页/隐藏兼容） --- */
+  .hint-mini{margin-left:auto;font-size:11px;color:var(--muted)}
+  #authModal{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.6);padding:16px}
+  #authModal.hidden{display:none}
+  .auth-box{width:100%;max-width:380px;border-radius:16px;background:var(--surface-solid);border:1px solid var(--line);padding:24px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+  .auth-box h3{font-size:18px;font-weight:800;margin-bottom:16px}
+  .auth-box input{width:100%;margin-bottom:12px;padding:10px 12px;border-radius:9px;background:rgba(7,6,16,.7);border:1px solid var(--line);color:var(--text);font-size:13px;outline:0}
+  .auth-box input:focus{border-color:var(--line-hi)}
+  .auth-box button{cursor:pointer}
+  .auth-tabs{display:flex;gap:8px;margin-bottom:14px}
+  .auth-tabs button{flex:1;padding:8px;border-radius:9px;border:1px solid var(--line);background:transparent;color:var(--muted);font-size:13px;font-weight:700}
+  .auth-tabs button.on{background:linear-gradient(135deg,var(--orange),var(--orange-2));color:#1a1206;border-color:transparent}
+  .auth-submit{width:100%;padding:11px;border-radius:10px;border:0;background:linear-gradient(135deg,var(--orange),var(--orange-2));color:#1a1206;font-weight:800;font-size:14px}
+  .auth-msg{font-size:12px;color:#f87171;min-height:1rem;margin:4px 0 8px}
+  .auth-close{float:right;border:0;background:transparent;color:var(--muted);font-size:20px;line-height:1;cursor:pointer}
+  /* 顶栏分类按钮：核心 JS 生成 .cat-btn（含分类小图），统一成原型 chip 观感 */
+  .cat-strip .cat-btn{padding:6px 14px!important;border:1px solid var(--line)!important;border-radius:999px!important;background:rgba(148,120,255,.05)!important;color:var(--text-2)!important;font-size:12.5px!important;font-weight:600!important;white-space:nowrap;gap:5px!important}
+  .cat-strip .cat-btn img,.cat-strip .cat-btn [onerror]{display:none!important}
+  .cat-strip .cat-btn.bg-\\[\\#ff9500\\]{background:linear-gradient(135deg,rgba(167,139,250,.28),rgba(34,211,238,.16))!important;border-color:var(--line-hi)!important;color:#fff!important}
+  .cat-strip .cat-btn:hover{border-color:var(--line-hi)!important;color:#fff!important}
+  #pagination{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:28px}
+  #pagination.hidden{display:none}
+  #pagination button,#pagination input,#pagination span{font-family:inherit}
+  #pagination button:not(.pg){min-width:36px;padding:7px 12px;border-radius:8px;border:1px solid var(--line)!important;background:rgba(148,120,255,.06)!important;color:var(--text-2)!important;font-size:13px}
+  #pagination button.bg-\\[\\#ff9500\\]{background:linear-gradient(135deg,var(--orange),var(--orange-2))!important;color:#1a1206!important;font-weight:800}
+  #pagination input{width:64px;padding:7px 8px;border-radius:8px;border:1px solid var(--line);background:rgba(7,6,16,.7);color:var(--text);font-size:13px;text-align:center}
+  .pg{min-width:36px;padding:7px 12px;border-radius:8px;border:1px solid var(--line);background:rgba(148,120,255,.06);color:var(--text-2);font-size:13px;cursor:pointer;transition:.18s}
+  .pg:hover{border-color:var(--line-hi);color:#fff}
+  .pg.on{background:linear-gradient(135deg,var(--orange),var(--orange-2));color:#1a1206;border-color:transparent;font-weight:800}
+  .pg:disabled{opacity:.4;cursor:not-allowed}
+
+</style>
 </head>
-<body class="bg-gray-50 text-gray-800 dark:bg-[#0d0d0d] dark:text-gray-200 transition-colors min-h-screen">
+<body data-bg="soft">
+<div id="bgCharacter"></div>
 
-  <!-- 顶部导航栏 -->
-  <header class="sticky top-0 z-20 bg-white/90 dark:bg-[#0d0d0d]/95 backdrop-blur border-b border-gray-200 dark:border-[#262626]">
-    <div class="max-w-7xl mx-auto px-4 h-14 flex items-center gap-3">
-      <a href="index.html" class="font-bold text-lg shrink-0 flex items-center gap-1 text-[#ff9500]">🌙 深夜文库</a>
-      <div class="flex-1 max-w-xl mx-auto flex items-center gap-2">
-        <input id="search" type="search" placeholder="搜索书名 / 作者 / 分类"
-          class="flex-1 px-3 py-1.5 rounded-lg bg-gray-100 dark:bg-[#1a1a1a] border border-transparent dark:border-[#333] focus:border-[#ff9500] outline-none text-sm text-gray-800 dark:text-gray-100 placeholder-gray-400" />
-        <button id="searchBtn" title="搜索" class="shrink-0 w-9 h-9 rounded-lg bg-[#ff9500] text-black flex items-center justify-center text-sm hover:opacity-90 transition">🔍</button>
+<header>
+  <div class="wrap">
+    <div class="head-row">
+      <a href="/" class="logo"><span class="moon">🌙</span>深夜文库</a>
+      <div class="search">
+        <input id="search" type="search" placeholder="搜索书名 / 作者 / 分类" />
+        <button id="searchBtn" title="搜索">🔍</button>
       </div>
-      <button id="authBtn" title="登录 / 注册"
-        class="shrink-0 flex items-center gap-2 px-3 h-9 rounded-full bg-[#ff9500]/15 text-[#ff9500] hover:bg-[#ff9500]/25 transition text-sm font-medium">
-        <span>👤</span><span id="authLabel">登录</span>
-      </button>
-      <button id="themeToggle" title="切换主题"
-        class="shrink-0 w-9 h-9 rounded-lg bg-gray-100 dark:bg-[#1a1a1a] dark:border dark:border-[#333] flex items-center justify-center text-gray-700 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-[#222] transition">
-        <span id="themeIcon">☀️</span>
-      </button>
+      <div class="head-actions">
+        <button class="hbtn" id="catBtn"><span class="ic">☰</span>分类</button>
+        <button class="hbtn" id="shelfBtn"><span class="ic">📚</span>书架 <span class="badge" id="favCount">0</span></button>
+        <button class="hbtn primary" id="authBtn"><span class="ic">👤</span><span id="authLabel">登录</span></button>
+        <button id="themeToggle" style="display:none"><span id="themeIcon">☀️</span></button>
+      </div>
     </div>
-  </header>
-
-  <main class="max-w-7xl mx-auto px-4 py-6 flex items-start gap-6">
-
-    <!-- 左侧：分类侧栏（桌面） -->
-    <aside class="hidden lg:block shrink-0 sticky top-20 max-h-[calc(100vh-6rem)] overflow-y-auto" style="width:300px;flex:0 0 300px">
-      <div class="rounded-xl bg-white dark:bg-[#141414] border border-gray-200 dark:border-[#262626] p-3">
-        <h3 class="text-sm font-medium text-gray-700 dark:text-gray-200 mb-3 px-1">分类</h3>
-        <div id="catList" class="space-y-1"></div>
-      </div>
-      <!-- 左侧分类栏下方：C 版广告网格（后台 /admin-ads 配置，可增删，未启用自动隐藏） -->
-      <div data-ad-zone="cat" class="ad-grid ad-grid-cat mt-3"></div>
-    </aside>
-
-    <!-- 中间：主内容 -->
-    <div class="flex-1 min-w-0">
-
-      <!-- 移动端：分类横向滚动 -->
-      <div id="catBar" class="lg:hidden flex gap-2 overflow-x-auto no-scrollbar pb-2 mb-1"></div>
-
-      <!-- 首页顶部广告网格：C 版 hero 区（后台 /admin-ads 配置，可增删，自适应排列） -->
-      <div data-ad-zone="hero" class="ad-grid ad-grid-hero mb-5"></div>
-
-      <!-- Tabs：最新 / 精华 / 热门 -->
-      <div class="flex gap-1 mb-5 border-b border-gray-200 dark:border-[#262626]">
-        <button id="sortLatest" class="tab flex-1 sm:flex-none px-4 py-2 text-sm font-medium border-b-2 -mb-px transition border-[#ff9500] text-[#ff9500] dark:text-[#ffb84d]">最新</button>
-        <button id="sortBest" class="tab flex-1 sm:flex-none px-4 py-2 text-sm font-medium border-b-2 -mb-px transition border-transparent text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200">精华</button>
-        <button id="sortHot" class="tab flex-1 sm:flex-none px-4 py-2 text-sm font-medium border-b-2 -mb-px transition border-transparent text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200">热门</button>
-        <button id="sortFav" class="hidden"></button>
-      </div>
-
-      <!-- 移动端：我的书架（可折叠，lg 以上改用右侧侧栏） -->
-      <section id="mobileShelf" class="lg:hidden mb-6 card-shadow rounded-xl bg-white dark:bg-[#141414] border border-gray-200 dark:border-[#262626] p-4">
-        <button id="shelfToggle" class="flex items-center justify-between w-full text-left">
-          <span class="text-base font-medium text-gray-800 dark:text-gray-100">我的书架</span>
-          <span id="shelfArrow" class="text-gray-400 transition-transform">▸</span>
-        </button>
-        <div id="shelfBody" class="hidden mt-3 space-y-3"></div>
-      </section>
-
-      <!-- 今日推荐（数据来自 promo/out.json，由 GitHub Actions 每日更新；失败时前端同源降级） -->
-      <section id="dailyRec" class="hidden mb-8 rounded-xl bg-gradient-to-r from-[#ff9500]/5 to-transparent dark:from-[#ff9500]/10 border border-[#ff9500]/25 p-4">
-        <div class="flex items-center justify-between mb-3">
-          <h2 class="text-base font-medium text-gray-800 dark:text-gray-100 flex items-center gap-2">
-            <span class="text-[#ff9500]">✦</span> 今日推荐
-            <span id="dailyRecDate" class="text-[11px] font-normal text-gray-400"></span>
-          </h2>
-          <span class="text-[11px] text-gray-400">每日更新 · 编辑精选</span>
+    <div class="nav-row">
+      <div class="cat-row"><div class="cat-strip" id="catStrip"></div><button class="more-cat" id="moreCat">全部分类 ▾</button></div>
+      <div class="chan-row">
+        <div class="channels">
+          <button class="chan on" id="sortBest">推荐</button>
+          <button class="chan" id="sortHot">最热</button>
+          <button class="chan" id="sortLatest">最新</button>
         </div>
-        <div id="dailyRecGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5"></div>
-      </section>
-
-      <!-- 随机推荐区块已移除（2026-11-22）：原 #randomSection，JS 侧以空节点兜底避免空引用 -->
-
-      <!-- 加载提示 -->
-      <div id="loading" class="hidden ">
-        <div class="spinner mb-3"></div><span class="text-sm">加载中…</span>
+        <span class="hint-mini">按你的口味发现今晚的故事</span>
       </div>
-
-      <!-- 书籍列表（紧凑文字行，无封面，两列） -->
-      <div id="bookGrid" class="grid grid-cols-1 md:grid-cols-2 gap-2.5">
-      <!-- FIRST_PAGE_STATIC:START -->
-        <div class="card relative block rounded-lg bg-white dark:bg-[#1a1a1a] border border-gray-200 dark:border-[#2a2a2a] hover:border-[#ff9500]/70 dark:hover:border-[#ff9500]/70 transition px-3 py-2.5 group cursor-pointer" data-read="read.html?id=1503&u=book%2Flo%25E5%25A8%2598%25E5%25A5%25B3%25E5%258F%258B%25E5%25B8%25AE%25E6%2588%2591%25E6%258A%258A%25E5%25A5%25B9%25E9%2597%25BA%25E8%259C%259C%25E9%25AA%2597%25E4%25B8%258A%25E5%25BA%258A.txt&t=lo%E5%A8%98%E5%A5%B3%E5%8F%8B%E5%B8%AE%E6%88%91%E6%8A%8A%E5%A5%B9%E9%97%BA%E8%9C%9C%E9%AA%97%E4%B8%8A%E5%BA%8A"><div class="flex items-start justify-between gap-2"><h3 class="font-medium text-[14px] leading-snug text-gray-800 dark:text-gray-100 truncate min-w-0"><a href="read.html?id=1503&u=book%2Flo%25E5%25A8%2598%25E5%25A5%25B3%25E5%258F%258B%25E5%25B8%25AE%25E6%2588%2591%25E6%258A%258A%25E5%25A5%25B9%25E9%2597%25BA%25E8%259C%259C%25E9%25AA%2597%25E4%25B8%258A%25E5%25BA%258A.txt&t=lo%E5%A8%98%E5%A5%B3%E5%8F%8B%E5%B8%AE%E6%88%91%E6%8A%8A%E5%A5%B9%E9%97%BA%E8%9C%9C%E9%AA%97%E4%B8%8A%E5%BA%8A" class="hover:text-[#ff9500] dark:hover:text-[#ffb84d]">lo娘女友帮我把她闺蜜骗上床</a></h3><div class="flex items-center gap-1.5 shrink-0"><button class="fav-btn w-6 h-6 rounded-full flex items-center justify-center text-xs bg-gray-100 dark:bg-[#2a2a2a] text-gray-400 hover:text-rose-400" data-id="1503" title="收藏">♥</button><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold text-white bg-emerald-500">免费</span><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold text-white bg-sky-600">TXT</span></div></div><div class="mt-1.5 flex items-center gap-2.5 text-[11px] text-gray-500 dark:text-gray-400"><span class="flex items-center gap-1 truncate max-w-[7rem]">👤 </span><span class="flex items-center gap-1 shrink-0">🕐 2026-07-24</span><span class="flex items-center gap-1 shrink-0">👁 7596</span><span class="ml-auto shrink-0 flex items-center gap-0.5 select-none"><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1503" data-val="1">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1503" data-val="2">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1503" data-val="3">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1503" data-val="4">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1503" data-val="5">★</span></span><a href="book/1503" class="detail-link shrink-0 text-[#ff9500] hover:underline" title="lo娘女友帮我把她闺蜜骗上床 详情 / 章节目录" aria-label="查看 lo娘女友帮我把她闺蜜骗上床 详情">详情›</a></div></div>
-        <div class="card relative block rounded-lg bg-white dark:bg-[#1a1a1a] border border-gray-200 dark:border-[#2a2a2a] hover:border-[#ff9500]/70 dark:hover:border-[#ff9500]/70 transition px-3 py-2.5 group cursor-pointer" data-read="read.html?id=1502&u=book%2FY%25E6%259F%2593%25E8%2589%25B2%25E4%25BD%2593%25E7%259A%2584%25E6%25B6%2588%25E4%25BA%25A1__%25E4%25BD%259C%25E8%2580%2585%25EF%25BC%259Areinn.txt&t=Y%E6%9F%93%E8%89%B2%E4%BD%93%E7%9A%84%E6%B6%88%E4%BA%A1__"><div class="flex items-start justify-between gap-2"><h3 class="font-medium text-[14px] leading-snug text-gray-800 dark:text-gray-100 truncate min-w-0"><a href="read.html?id=1502&u=book%2FY%25E6%259F%2593%25E8%2589%25B2%25E4%25BD%2593%25E7%259A%2584%25E6%25B6%2588%25E4%25BA%25A1__%25E4%25BD%259C%25E8%2580%2585%25EF%25BC%259Areinn.txt&t=Y%E6%9F%93%E8%89%B2%E4%BD%93%E7%9A%84%E6%B6%88%E4%BA%A1__" class="hover:text-[#ff9500] dark:hover:text-[#ffb84d]">Y染色体的消亡__</a></h3><div class="flex items-center gap-1.5 shrink-0"><button class="fav-btn w-6 h-6 rounded-full flex items-center justify-center text-xs bg-gray-100 dark:bg-[#2a2a2a] text-gray-400 hover:text-rose-400" data-id="1502" title="收藏">♥</button><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold text-white bg-emerald-500">免费</span><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold text-white bg-sky-600">TXT</span></div></div><div class="mt-1.5 flex items-center gap-2.5 text-[11px] text-gray-500 dark:text-gray-400"><span class="flex items-center gap-1 truncate max-w-[7rem]">👤 reinn</span><span class="flex items-center gap-1 shrink-0">🕐 2026-09-25</span><span class="flex items-center gap-1 shrink-0">👁 5913</span><span class="ml-auto shrink-0 flex items-center gap-0.5 select-none"><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1502" data-val="1">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1502" data-val="2">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1502" data-val="3">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1502" data-val="4">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1502" data-val="5">★</span></span><a href="book/1502" class="detail-link shrink-0 text-[#ff9500] hover:underline" title="Y染色体的消亡__ 详情 / 章节目录" aria-label="查看 Y染色体的消亡__ 详情">详情›</a></div></div>
-        <div class="card relative block rounded-lg bg-white dark:bg-[#1a1a1a] border border-gray-200 dark:border-[#2a2a2a] hover:border-[#ff9500]/70 dark:hover:border-[#ff9500]/70 transition px-3 py-2.5 group cursor-pointer" data-read="read.html?id=1501&u=book%2FW%25E7%259A%2584%25E6%2595%2585%25E4%25BA%258B.txt&t=W%E7%9A%84%E6%95%85%E4%BA%8B"><div class="flex items-start justify-between gap-2"><h3 class="font-medium text-[14px] leading-snug text-gray-800 dark:text-gray-100 truncate min-w-0"><a href="read.html?id=1501&u=book%2FW%25E7%259A%2584%25E6%2595%2585%25E4%25BA%258B.txt&t=W%E7%9A%84%E6%95%85%E4%BA%8B" class="hover:text-[#ff9500] dark:hover:text-[#ffb84d]">W的故事</a></h3><div class="flex items-center gap-1.5 shrink-0"><button class="fav-btn w-6 h-6 rounded-full flex items-center justify-center text-xs bg-gray-100 dark:bg-[#2a2a2a] text-gray-400 hover:text-rose-400" data-id="1501" title="收藏">♥</button><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold text-white bg-emerald-500">免费</span><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold text-white bg-sky-600">TXT</span></div></div><div class="mt-1.5 flex items-center gap-2.5 text-[11px] text-gray-500 dark:text-gray-400"><span class="flex items-center gap-1 truncate max-w-[7rem]">👤 </span><span class="flex items-center gap-1 shrink-0">🕐 2026-07-30</span><span class="flex items-center gap-1 shrink-0">👁 6745</span><span class="ml-auto shrink-0 flex items-center gap-0.5 select-none"><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1501" data-val="1">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1501" data-val="2">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1501" data-val="3">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1501" data-val="4">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1501" data-val="5">★</span></span><a href="book/1501" class="detail-link shrink-0 text-[#ff9500] hover:underline" title="W的故事 详情 / 章节目录" aria-label="查看 W的故事 详情">详情›</a></div></div>
-        <div class="card relative block rounded-lg bg-white dark:bg-[#1a1a1a] border border-gray-200 dark:border-[#2a2a2a] hover:border-[#ff9500]/70 dark:hover:border-[#ff9500]/70 transition px-3 py-2.5 group cursor-pointer" data-read="read.html?id=1500&u=book%2FUnfaithful_%25E7%25BA%25B5%25E6%2583%2585%25E5%25BF%2598%25E7%2588%25B1__.txt&t=Unfaithful_%E7%BA%B5%E6%83%85%E5%BF%98%E7%88%B1__&free=1"><div class="flex items-start justify-between gap-2"><h3 class="font-medium text-[14px] leading-snug text-gray-800 dark:text-gray-100 truncate min-w-0"><a href="read.html?id=1500&u=book%2FUnfaithful_%25E7%25BA%25B5%25E6%2583%2585%25E5%25BF%2598%25E7%2588%25B1__.txt&t=Unfaithful_%E7%BA%B5%E6%83%85%E5%BF%98%E7%88%B1__&free=1" class="hover:text-[#ff9500] dark:hover:text-[#ffb84d]">Unfaithful_纵情忘爱__</a></h3><div class="flex items-center gap-1.5 shrink-0"><button class="fav-btn w-6 h-6 rounded-full flex items-center justify-center text-xs bg-gray-100 dark:bg-[#2a2a2a] text-gray-400 hover:text-rose-400" data-id="1500" title="收藏">♥</button><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold text-white bg-emerald-500">免费</span><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold text-white bg-sky-600">TXT</span></div></div><div class="mt-1.5 flex items-center gap-2.5 text-[11px] text-gray-500 dark:text-gray-400"><span class="flex items-center gap-1 truncate max-w-[7rem]">👤 </span><span class="flex items-center gap-1 shrink-0">🕐 2026-10-01</span><span class="flex items-center gap-1 shrink-0">👁 524</span><span class="ml-auto shrink-0 flex items-center gap-0.5 select-none"><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1500" data-val="1">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1500" data-val="2">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1500" data-val="3">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1500" data-val="4">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1500" data-val="5">★</span></span><a href="book/1500" class="detail-link shrink-0 text-[#ff9500] hover:underline" title="Unfaithful_纵情忘爱__ 详情 / 章节目录" aria-label="查看 Unfaithful_纵情忘爱__ 详情">详情›</a></div></div>
-        <div class="card relative block rounded-lg bg-white dark:bg-[#1a1a1a] border border-gray-200 dark:border-[#2a2a2a] hover:border-[#ff9500]/70 dark:hover:border-[#ff9500]/70 transition px-3 py-2.5 group cursor-pointer" data-read="read.html?id=1499&u=book%2FSM%25E7%25BE%258E%25E5%25A5%25B3%25E9%25AD%2594%25E6%259C%25AF%25E5%25B8%2588%25E7%25B3%25BB%25E5%2588%2597.txt&t=SM%E7%BE%8E%E5%A5%B3%E9%AD%94%E6%9C%AF%E5%B8%88%E7%B3%BB%E5%88%97"><div class="flex items-start justify-between gap-2"><h3 class="font-medium text-[14px] leading-snug text-gray-800 dark:text-gray-100 truncate min-w-0"><a href="read.html?id=1499&u=book%2FSM%25E7%25BE%258E%25E5%25A5%25B3%25E9%25AD%2594%25E6%259C%25AF%25E5%25B8%2588%25E7%25B3%25BB%25E5%2588%2597.txt&t=SM%E7%BE%8E%E5%A5%B3%E9%AD%94%E6%9C%AF%E5%B8%88%E7%B3%BB%E5%88%97" class="hover:text-[#ff9500] dark:hover:text-[#ffb84d]">SM美女魔术师系列</a></h3><div class="flex items-center gap-1.5 shrink-0"><button class="fav-btn w-6 h-6 rounded-full flex items-center justify-center text-xs bg-gray-100 dark:bg-[#2a2a2a] text-gray-400 hover:text-rose-400" data-id="1499" title="收藏">♥</button><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold text-white bg-emerald-500">免费</span><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold text-white bg-sky-600">TXT</span></div></div><div class="mt-1.5 flex items-center gap-2.5 text-[11px] text-gray-500 dark:text-gray-400"><span class="flex items-center gap-1 truncate max-w-[7rem]">👤 </span><span class="flex items-center gap-1 shrink-0">🕐 2026-08-05</span><span class="flex items-center gap-1 shrink-0">👁 8447</span><span class="ml-auto shrink-0 flex items-center gap-0.5 select-none"><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1499" data-val="1">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1499" data-val="2">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1499" data-val="3">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1499" data-val="4">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1499" data-val="5">★</span></span><a href="book/1499" class="detail-link shrink-0 text-[#ff9500] hover:underline" title="SM美女魔术师系列 详情 / 章节目录" aria-label="查看 SM美女魔术师系列 详情">详情›</a></div></div>
-        <div class="card relative block rounded-lg bg-white dark:bg-[#1a1a1a] border border-gray-200 dark:border-[#2a2a2a] hover:border-[#ff9500]/70 dark:hover:border-[#ff9500]/70 transition px-3 py-2.5 group cursor-pointer" data-read="read.html?id=1498&u=book%2FM%25E8%2580%2581%25E5%25A9%2586%25E7%259A%2584%25E5%2588%25BA%25E6%25BF%2580%25E6%25B8%25B8%25E6%2588%258F.txt&t=M%E8%80%81%E5%A9%86%E7%9A%84%E5%88%BA%E6%BF%80%E6%B8%B8%E6%88%8F"><div class="flex items-start justify-between gap-2"><h3 class="font-medium text-[14px] leading-snug text-gray-800 dark:text-gray-100 truncate min-w-0"><a href="read.html?id=1498&u=book%2FM%25E8%2580%2581%25E5%25A9%2586%25E7%259A%2584%25E5%2588%25BA%25E6%25BF%2580%25E6%25B8%25B8%25E6%2588%258F.txt&t=M%E8%80%81%E5%A9%86%E7%9A%84%E5%88%BA%E6%BF%80%E6%B8%B8%E6%88%8F" class="hover:text-[#ff9500] dark:hover:text-[#ffb84d]">M老婆的刺激游戏</a></h3><div class="flex items-center gap-1.5 shrink-0"><button class="fav-btn w-6 h-6 rounded-full flex items-center justify-center text-xs bg-gray-100 dark:bg-[#2a2a2a] text-gray-400 hover:text-rose-400" data-id="1498" title="收藏">♥</button><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold text-white bg-emerald-500">免费</span><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold text-white bg-sky-600">TXT</span></div></div><div class="mt-1.5 flex items-center gap-2.5 text-[11px] text-gray-500 dark:text-gray-400"><span class="flex items-center gap-1 truncate max-w-[7rem]">👤 </span><span class="flex items-center gap-1 shrink-0">🕐 2026-10-07</span><span class="flex items-center gap-1 shrink-0">👁 5634</span><span class="ml-auto shrink-0 flex items-center gap-0.5 select-none"><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1498" data-val="1">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1498" data-val="2">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1498" data-val="3">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1498" data-val="4">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1498" data-val="5">★</span></span><a href="book/1498" class="detail-link shrink-0 text-[#ff9500] hover:underline" title="M老婆的刺激游戏 详情 / 章节目录" aria-label="查看 M老婆的刺激游戏 详情">详情›</a></div></div>
-        <div class="card relative block rounded-lg bg-white dark:bg-[#1a1a1a] border border-gray-200 dark:border-[#2a2a2a] hover:border-[#ff9500]/70 dark:hover:border-[#ff9500]/70 transition px-3 py-2.5 group cursor-pointer" data-read="read.html?id=1497&u=book%2FF%25E5%25A5%25B6%25E5%258F%258C%25E9%25A9%25AC%25E5%25B0%25BE%25E5%25A9%258A%25E5%25AD%2590%25E8%25B4%25B1%25E8%25B4%25A7%25E5%2581%25B7%25E6%2583%2585%25E5%25AE%25A4%25E5%258F%258B%25E5%25B7%25A8%25E6%25A0%25B9.txt&t=F%E5%A5%B6%E5%8F%8C%E9%A9%AC%E5%B0%BE%E5%A9%8A%E5%AD%90%E8%B4%B1%E8%B4%A7%E5%81%B7%E6%83%85%E5%AE%A4%E5%8F%8B%E5%B7%A8%E6%A0%B9"><div class="flex items-start justify-between gap-2"><h3 class="font-medium text-[14px] leading-snug text-gray-800 dark:text-gray-100 truncate min-w-0"><a href="read.html?id=1497&u=book%2FF%25E5%25A5%25B6%25E5%258F%258C%25E9%25A9%25AC%25E5%25B0%25BE%25E5%25A9%258A%25E5%25AD%2590%25E8%25B4%25B1%25E8%25B4%25A7%25E5%2581%25B7%25E6%2583%2585%25E5%25AE%25A4%25E5%258F%258B%25E5%25B7%25A8%25E6%25A0%25B9.txt&t=F%E5%A5%B6%E5%8F%8C%E9%A9%AC%E5%B0%BE%E5%A9%8A%E5%AD%90%E8%B4%B1%E8%B4%A7%E5%81%B7%E6%83%85%E5%AE%A4%E5%8F%8B%E5%B7%A8%E6%A0%B9" class="hover:text-[#ff9500] dark:hover:text-[#ffb84d]">F奶双马尾婊子贱货偷情室友巨根</a></h3><div class="flex items-center gap-1.5 shrink-0"><button class="fav-btn w-6 h-6 rounded-full flex items-center justify-center text-xs bg-gray-100 dark:bg-[#2a2a2a] text-gray-400 hover:text-rose-400" data-id="1497" title="收藏">♥</button><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold text-white bg-emerald-500">免费</span><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold text-white bg-sky-600">TXT</span></div></div><div class="mt-1.5 flex items-center gap-2.5 text-[11px] text-gray-500 dark:text-gray-400"><span class="flex items-center gap-1 truncate max-w-[7rem]">👤 </span><span class="flex items-center gap-1 shrink-0">🕐 2026-08-11</span><span class="flex items-center gap-1 shrink-0">👁 5589</span><span class="ml-auto shrink-0 flex items-center gap-0.5 select-none"><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1497" data-val="1">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1497" data-val="2">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1497" data-val="3">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1497" data-val="4">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1497" data-val="5">★</span></span><a href="book/1497" class="detail-link shrink-0 text-[#ff9500] hover:underline" title="F奶双马尾婊子贱货偷情室友巨根 详情 / 章节目录" aria-label="查看 F奶双马尾婊子贱货偷情室友巨根 详情">详情›</a></div></div>
-        <div class="card relative block rounded-lg bg-white dark:bg-[#1a1a1a] border border-gray-200 dark:border-[#2a2a2a] hover:border-[#ff9500]/70 dark:hover:border-[#ff9500]/70 transition px-3 py-2.5 group cursor-pointer" data-read="read.html?id=1496&u=book%2FAV%25E6%2591%2584%25E5%25BD%25B1%25E7%2588%25B1%25E5%25A5%25BD%25E7%25A4%25BE_.txt&t=AV%E6%91%84%E5%BD%B1%E7%88%B1%E5%A5%BD%E7%A4%BE_"><div class="flex items-start justify-between gap-2"><h3 class="font-medium text-[14px] leading-snug text-gray-800 dark:text-gray-100 truncate min-w-0"><a href="read.html?id=1496&u=book%2FAV%25E6%2591%2584%25E5%25BD%25B1%25E7%2588%25B1%25E5%25A5%25BD%25E7%25A4%25BE_.txt&t=AV%E6%91%84%E5%BD%B1%E7%88%B1%E5%A5%BD%E7%A4%BE_" class="hover:text-[#ff9500] dark:hover:text-[#ffb84d]">AV摄影爱好社_</a></h3><div class="flex items-center gap-1.5 shrink-0"><button class="fav-btn w-6 h-6 rounded-full flex items-center justify-center text-xs bg-gray-100 dark:bg-[#2a2a2a] text-gray-400 hover:text-rose-400" data-id="1496" title="收藏">♥</button><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold text-white bg-emerald-500">免费</span><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold text-white bg-sky-600">TXT</span></div></div><div class="mt-1.5 flex items-center gap-2.5 text-[11px] text-gray-500 dark:text-gray-400"><span class="flex items-center gap-1 truncate max-w-[7rem]">👤 </span><span class="flex items-center gap-1 shrink-0">🕐 2026-10-13</span><span class="flex items-center gap-1 shrink-0">👁 2545</span><span class="ml-auto shrink-0 flex items-center gap-0.5 select-none"><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1496" data-val="1">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1496" data-val="2">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1496" data-val="3">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1496" data-val="4">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1496" data-val="5">★</span></span><a href="book/1496" class="detail-link shrink-0 text-[#ff9500] hover:underline" title="AV摄影爱好社_ 详情 / 章节目录" aria-label="查看 AV摄影爱好社_ 详情">详情›</a></div></div>
-        <div class="card relative block rounded-lg bg-white dark:bg-[#1a1a1a] border border-gray-200 dark:border-[#2a2a2a] hover:border-[#ff9500]/70 dark:hover:border-[#ff9500]/70 transition px-3 py-2.5 group cursor-pointer" data-read="read.html?id=1495&u=book%2F%25E9%25BE%2599%25E9%25AD%2582%25E4%25BE%25A0%25E5%25BD%25B1%25E5%2590%258C%25E4%25BA%25BA%25E6%2594%25B9.txt&t=%E9%BE%99%E9%AD%82%E4%BE%A0%E5%BD%B1%E5%90%8C%E4%BA%BA%E6%94%B9"><div class="flex items-start justify-between gap-2"><h3 class="font-medium text-[14px] leading-snug text-gray-800 dark:text-gray-100 truncate min-w-0"><a href="read.html?id=1495&u=book%2F%25E9%25BE%2599%25E9%25AD%2582%25E4%25BE%25A0%25E5%25BD%25B1%25E5%2590%258C%25E4%25BA%25BA%25E6%2594%25B9.txt&t=%E9%BE%99%E9%AD%82%E4%BE%A0%E5%BD%B1%E5%90%8C%E4%BA%BA%E6%94%B9" class="hover:text-[#ff9500] dark:hover:text-[#ffb84d]">龙魂侠影同人改</a></h3><div class="flex items-center gap-1.5 shrink-0"><button class="fav-btn w-6 h-6 rounded-full flex items-center justify-center text-xs bg-gray-100 dark:bg-[#2a2a2a] text-gray-400 hover:text-rose-400" data-id="1495" title="收藏">♥</button><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold text-white bg-emerald-500">免费</span><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold text-white bg-sky-600">TXT</span></div></div><div class="mt-1.5 flex items-center gap-2.5 text-[11px] text-gray-500 dark:text-gray-400"><span class="flex items-center gap-1 truncate max-w-[7rem]">👤 </span><span class="flex items-center gap-1 shrink-0">🕐 2026-08-17</span><span class="flex items-center gap-1 shrink-0">👁 3618</span><span class="ml-auto shrink-0 flex items-center gap-0.5 select-none"><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1495" data-val="1">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1495" data-val="2">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1495" data-val="3">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1495" data-val="4">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1495" data-val="5">★</span></span><a href="book/1495" class="detail-link shrink-0 text-[#ff9500] hover:underline" title="龙魂侠影同人改 详情 / 章节目录" aria-label="查看 龙魂侠影同人改 详情">详情›</a></div></div>
-        <div class="card relative block rounded-lg bg-white dark:bg-[#1a1a1a] border border-gray-200 dark:border-[#2a2a2a] hover:border-[#ff9500]/70 dark:hover:border-[#ff9500]/70 transition px-3 py-2.5 group cursor-pointer" data-read="read.html?id=1494&u=book%2F%25E9%25BE%2599%25E7%258B%25BC%25E4%25BC%25A0%25E5%2590%258C%25E4%25BA%25BA.txt&t=%E9%BE%99%E7%8B%BC%E4%BC%A0%E5%90%8C%E4%BA%BA"><div class="flex items-start justify-between gap-2"><h3 class="font-medium text-[14px] leading-snug text-gray-800 dark:text-gray-100 truncate min-w-0"><a href="read.html?id=1494&u=book%2F%25E9%25BE%2599%25E7%258B%25BC%25E4%25BC%25A0%25E5%2590%258C%25E4%25BA%25BA.txt&t=%E9%BE%99%E7%8B%BC%E4%BC%A0%E5%90%8C%E4%BA%BA" class="hover:text-[#ff9500] dark:hover:text-[#ffb84d]">龙狼传同人</a></h3><div class="flex items-center gap-1.5 shrink-0"><button class="fav-btn w-6 h-6 rounded-full flex items-center justify-center text-xs bg-gray-100 dark:bg-[#2a2a2a] text-gray-400 hover:text-rose-400" data-id="1494" title="收藏">♥</button><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold text-white bg-emerald-500">免费</span><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold text-white bg-sky-600">TXT</span></div></div><div class="mt-1.5 flex items-center gap-2.5 text-[11px] text-gray-500 dark:text-gray-400"><span class="flex items-center gap-1 truncate max-w-[7rem]">👤 </span><span class="flex items-center gap-1 shrink-0">🕐 2026-10-19</span><span class="flex items-center gap-1 shrink-0">👁 2007</span><span class="ml-auto shrink-0 flex items-center gap-0.5 select-none"><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1494" data-val="1">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1494" data-val="2">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1494" data-val="3">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1494" data-val="4">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1494" data-val="5">★</span></span><a href="book/1494" class="detail-link shrink-0 text-[#ff9500] hover:underline" title="龙狼传同人 详情 / 章节目录" aria-label="查看 龙狼传同人 详情">详情›</a></div></div>
-        <div class="card relative block rounded-lg bg-white dark:bg-[#1a1a1a] border border-gray-200 dark:border-[#2a2a2a] hover:border-[#ff9500]/70 dark:hover:border-[#ff9500]/70 transition px-3 py-2.5 group cursor-pointer" data-read="read.html?id=1493&u=book%2F%25E9%25BE%2599%25E6%2588%2598%25E5%25A3%25AB%25E4%25BC%25A0%25E8%25AF%25B4.txt&t=%E9%BE%99%E6%88%98%E5%A3%AB%E4%BC%A0%E8%AF%B4"><div class="flex items-start justify-between gap-2"><h3 class="font-medium text-[14px] leading-snug text-gray-800 dark:text-gray-100 truncate min-w-0"><a href="read.html?id=1493&u=book%2F%25E9%25BE%2599%25E6%2588%2598%25E5%25A3%25AB%25E4%25BC%25A0%25E8%25AF%25B4.txt&t=%E9%BE%99%E6%88%98%E5%A3%AB%E4%BC%A0%E8%AF%B4" class="hover:text-[#ff9500] dark:hover:text-[#ffb84d]">龙战士传说</a></h3><div class="flex items-center gap-1.5 shrink-0"><button class="fav-btn w-6 h-6 rounded-full flex items-center justify-center text-xs bg-gray-100 dark:bg-[#2a2a2a] text-gray-400 hover:text-rose-400" data-id="1493" title="收藏">♥</button><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold text-white bg-emerald-500">免费</span><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold text-white bg-sky-600">TXT</span></div></div><div class="mt-1.5 flex items-center gap-2.5 text-[11px] text-gray-500 dark:text-gray-400"><span class="flex items-center gap-1 truncate max-w-[7rem]">👤 </span><span class="flex items-center gap-1 shrink-0">🕐 2026-08-23</span><span class="flex items-center gap-1 shrink-0">👁 6952</span><span class="ml-auto shrink-0 flex items-center gap-0.5 select-none"><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1493" data-val="1">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1493" data-val="2">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1493" data-val="3">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1493" data-val="4">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1493" data-val="5">★</span></span><a href="book/1493" class="detail-link shrink-0 text-[#ff9500] hover:underline" title="龙战士传说 详情 / 章节目录" aria-label="查看 龙战士传说 详情">详情›</a></div></div>
-        <div class="card relative block rounded-lg bg-white dark:bg-[#1a1a1a] border border-gray-200 dark:border-[#2a2a2a] hover:border-[#ff9500]/70 dark:hover:border-[#ff9500]/70 transition px-3 py-2.5 group cursor-pointer" data-read="read.html?id=1492&u=book%2F%25E9%25BD%2590%25E5%25A4%25A9%25E9%2598%2599.txt&t=%E9%BD%90%E5%A4%A9%E9%98%99"><div class="flex items-start justify-between gap-2"><h3 class="font-medium text-[14px] leading-snug text-gray-800 dark:text-gray-100 truncate min-w-0"><a href="read.html?id=1492&u=book%2F%25E9%25BD%2590%25E5%25A4%25A9%25E9%2598%2599.txt&t=%E9%BD%90%E5%A4%A9%E9%98%99" class="hover:text-[#ff9500] dark:hover:text-[#ffb84d]">齐天阙</a></h3><div class="flex items-center gap-1.5 shrink-0"><button class="fav-btn w-6 h-6 rounded-full flex items-center justify-center text-xs bg-gray-100 dark:bg-[#2a2a2a] text-gray-400 hover:text-rose-400" data-id="1492" title="收藏">♥</button><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold text-white bg-emerald-500">免费</span><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold text-white bg-sky-600">TXT</span></div></div><div class="mt-1.5 flex items-center gap-2.5 text-[11px] text-gray-500 dark:text-gray-400"><span class="flex items-center gap-1 truncate max-w-[7rem]">👤 </span><span class="flex items-center gap-1 shrink-0">🕐 2026-10-25</span><span class="flex items-center gap-1 shrink-0">👁 7917</span><span class="ml-auto shrink-0 flex items-center gap-0.5 select-none"><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1492" data-val="1">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1492" data-val="2">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1492" data-val="3">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1492" data-val="4">★</span><span class="star cursor-pointer text-gray-400 dark:text-gray-600" data-id="1492" data-val="5">★</span></span><a href="book/1492" class="detail-link shrink-0 text-[#ff9500] hover:underline" title="齐天阙 详情 / 章节目录" aria-label="查看 齐天阙 详情">详情›</a></div></div>
-      <!-- FIRST_PAGE_STATIC:END -->
-      </div>
-
-      <!-- 空状态 -->
-      <div id="empty" class="hidden flex-col items-center justify-center py-20 text-gray-400">
-        <div class="text-4xl mb-3">🔍</div><p class="text-sm">没有找到匹配的书籍</p>
-      </div>
-
-      <!-- 分页 -->
-      <div id="pagination" class="hidden flex flex-wrap justify-center items-center gap-1.5 mt-8"></div>
-    </div>
-
-    <!-- 右侧：桌面侧栏容器（书架与广告各自独立，不再连成一体） -->
-    <div class="hidden lg:block shrink-0 sticky top-20 max-h-[calc(100vh-6rem)] overflow-y-auto space-y-4" style="width:300px;flex:0 0 300px">
-      <!-- 我的书架卡片 -->
-      <aside id="deskShelf" class="card-shadow rounded-xl bg-white dark:bg-[#141414] border border-gray-200 dark:border-[#262626] p-4">
-        <h3 class="text-sm font-medium mb-3 text-gray-800 dark:text-gray-100">我的书架</h3>
-        <div id="deskShelfBody" class="space-y-4 text-sm"></div>
-      </aside>
-      <!-- shelf 广告网格：独立于书架卡片之外，留出间距，不与书架连在一起（后台 /admin-ads 配置，可增删） -->
-      <div data-ad-zone="shelf" class="ad-grid ad-grid-shelf"></div>
-    </div>
-  </main>
-
-  <footer class="max-w-7xl mx-auto px-4 py-8 text-center text-xs text-gray-400 lg:pr-[15rem]">
-    <p class="text-[#ff9500] text-sm mb-2">每一个夜晚，都有一个值得读完的故事。</p>
-    <p class="font-medium text-gray-500 dark:text-gray-400">🌙 深夜文库 · 原创中文成人文学</p>
-    <p class="mt-2">本站仅面向成年读者。电子书文件存储于外部链接，请仅上传拥有版权的作品。</p>
-    <p class="mt-2 space-x-3">
-      <a href="/privacy" class="hover:text-[#ff9500]">隐私政策</a>
-      <a href="/dmca" class="hover:text-[#ff9500]">版权投诉</a>
-      <a href="/report" class="hover:text-[#ff9500]">内容举报/审核</a>
-    </p>
-    <p class="mt-2">本机访问 <span id="visitCount">0</span> 次</p>
-  </footer>
-
-  <!-- 登录 / 注册 模态框 -->
-  <div id="authModal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-black/40 px-4">
-    <div class="w-full max-w-sm card-shadow rounded-xl bg-white dark:bg-[#1a1a1a] border border-gray-200 dark:border-[#262626] p-6">
-      <div class="flex items-center justify-between mb-4">
-        <h3 id="authTitle" class="text-base font-medium text-gray-800 dark:text-gray-100">登录</h3>
-        <button id="authClose" class="text-gray-400 hover:text-gray-600 dark:hover:text-gray-200 text-lg leading-none">✕</button>
-      </div>
-      <div class="flex gap-2 mb-4 text-sm">
-        <button id="tabLogin" class="auth-tab flex-1 py-1.5 rounded-lg border border-gray-200 dark:border-[#333] bg-gray-800 text-white dark:bg-gray-200 dark:text-gray-900">登录</button>
-        <button id="tabReg" class="auth-tab flex-1 py-1.5 rounded-lg border border-gray-200 dark:border-[#333] bg-white dark:bg-[#1a1a1a] text-gray-600 dark:text-gray-300">注册</button>
-      </div>
-      <input id="authUser" type="text" placeholder="用户名（中英文/数字，1-32）" autocomplete="username"
-        class="w-full px-3 py-2 mb-3 rounded-lg bg-gray-100 dark:bg-[#2a2a2a] border border-transparent focus:border-gray-300 dark:focus:border-gray-600 outline-none text-sm text-gray-800 dark:text-gray-100" />
-      <input id="authPwd" type="password" placeholder="密码（至少6位）" autocomplete="current-password"
-        class="w-full px-3 py-2 mb-3 rounded-lg bg-gray-100 dark:bg-[#2a2a2a] border border-transparent focus:border-gray-300 dark:focus:border-gray-600 outline-none text-sm text-gray-800 dark:text-gray-100" />
-      <p id="authMsg" class="text-xs text-red-500 min-h-[1rem] mb-2"></p>
-      <button id="authSubmit" class="w-full py-2 rounded-lg bg-gray-800 text-white dark:bg-gray-200 dark:text-gray-900 text-sm hover:opacity-90 transition">登录</button>
-      <p class="text-xs text-gray-400 mt-3 text-center">登录后收藏 / 评分 / 阅读进度将云端同步，可跨设备。</p>
     </div>
   </div>
+</header>
+
+<main class="wrap">
+  <section class="hero" id="dailyRec" style="display:none">
+    <div class="section-head"><h2>今日推荐</h2><span class="en">Editor's Pick</span><span class="line"></span><span class="meta" id="dailyRecDate">每日更新</span></div>
+    <div class="hero-grid" id="dailyRecGrid"></div>
+  </section>
+  <section>
+    <div class="section-head"><h1 id="listTitle" style="font-size:18px;font-weight:800;letter-spacing:.3px">推荐书单</h1><span class="en">Library</span><span class="line"></span><span class="meta" id="listMeta">共 0 本</span></div>
+    <div class="book-grid" id="bookGrid"></div>
+    <div class="empty hidden" id="empty">没有找到匹配的书籍</div>
+    <div id="loading" class="hidden" style="text-align:center;padding:40px;color:var(--muted)">加载中…</div>
+    <div id="pagination" class="hidden"></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="q">每一个夜晚，都有一个值得读完的故事。</div>
+    <div>🌙 深夜文库 · 原创中文成人文学 · 仅面向成年读者</div>
+    <div class="links" style="margin-top:10px">
+      <a href="/privacy">隐私政策</a><a href="/dmca">版权投诉</a><a href="/report">内容举报</a><a href="/advertising">广告合作</a><a href="/contact">联系我们</a><a href="/terms">使用条款</a>
+    </div>
+    <div style="margin-top:8px">本机访问 <span id="visitCount">0</span> 次</div>
+  </div>
+</footer>
+
+<!-- 抽屉 -->
+<div class="overlay" id="overlay"></div>
+<aside class="drawer left" id="catDrawer">
+  <div class="drawer-head"><h3>全部分类</h3><button class="x" data-close>✕</button></div>
+  <div class="drawer-body"><div class="drawer-section"><h4>题材分类</h4><div id="catListFull"></div></div></div>
+</aside>
+<aside class="drawer right" id="shelfDrawer">
+  <div class="drawer-head"><h3>我的书架</h3><button class="x" data-close>✕</button></div>
+  <div class="drawer-body"><div class="drawer-section"><h4>收藏 / 评分</h4><div id="shelfFav"></div></div></div>
+</aside>
+
+<!-- 兼容功能节点（供核心 JS 使用，隐藏或空） -->
+<div id="catBar" class="cat-strip" style="display:none"></div>
+<div id="catList" style="display:none"></div>
+<div id="shelfBody" style="display:none"></div>
+<div id="deskShelfBody" style="display:none"></div>
+<button id="shelfToggle" style="display:none"></button>
+<span id="shelfArrow" style="display:none"></span>
+<button id="sortFav" class="hidden" style="display:none"></button>
+
+<!-- 登录/注册模态框 -->
+<div id="authModal" class="hidden">
+  <div class="auth-box">
+    <button class="auth-close" id="authClose">✕</button>
+    <h3 id="authTitle">登录</h3>
+    <div class="auth-tabs"><button id="tabLogin" class="on">登录</button><button id="tabReg">注册</button></div>
+    <input id="authUser" type="text" placeholder="用户名（中英文/数字，1-32）" autocomplete="username" />
+    <input id="authPwd" type="password" placeholder="密码（至少6位）" autocomplete="current-password" />
+    <p id="authMsg" class="auth-msg"></p>
+    <button id="authSubmit" class="auth-submit">登录</button>
+    <p style="font-size:11px;color:var(--muted);margin-top:12px;text-align:center">登录后收藏 / 评分 / 阅读进度云端同步，可跨设备。</p>
+  </div>
+</div>
+
+<div class="bg-toggle" id="bgToggle">
+  <button data-bg="soft" class="on">弱化背景</button><button data-bg="off">无背景</button><button data-bg="full">原版背景</button>
+</div>
 
 <script>
 (function () {
@@ -211,7 +434,7 @@
   let activeCategory = '全部';
   let searchTerm = '';
   let currentPage = 1;
-  let sortMode = 'latest';
+  let sortMode = 'best';
   let currentRandom = [];
   let randomCat = '全部';
   let excludeRead = false;
@@ -394,29 +617,22 @@
     const fav = isFav(b.id);
     const rating = getRating(b.id);
     const stars = [1,2,3,4,5].map(v =>
-      '<span class="star cursor-pointer ' + (v <= rating ? 'text-amber-400' : 'text-gray-400 dark:text-gray-600') + '" data-id="' + b.id + '" data-val="' + v + '">★</span>'
+      '<span class="star cursor-pointer ' + (v <= rating ? '' : 'star-dim') + '" data-id="' + b.id + '" data-val="' + v + '">★</span>'
     ).join('');
     const t = ((b.type || '').toLowerCase());
-    const info = TYPE_BADGE[t] || { label: (b.type || '?').toUpperCase(), cls: 'bg-gray-600' };
-    const vipBadge = '<span class="px-1.5 py-0.5 rounded text-[10px] font-semibold text-white bg-emerald-500">免费</span>';
-    const readHref = 'read.html?id=' + b.id + '&u=' + encodeURIComponent(b.url || '') + '&t=' + encodeURIComponent(b.title || '') + (b.free ? '&free=1' : '');
-    return '<div class="card relative block rounded-lg bg-white dark:bg-[#1a1a1a] border border-gray-200 dark:border-[#2a2a2a] hover:border-[#ff9500]/70 dark:hover:border-[#ff9500]/70 transition px-3 py-2.5 group cursor-pointer" data-read="' + readHref.replace(/"/g, '&quot;') + '">' +
-      '<div class="flex items-start justify-between gap-2">' +
-        '<h3 class="font-medium text-[14px] leading-snug text-gray-800 dark:text-gray-100 truncate min-w-0"><a href="' + readHref + '" class="hover:text-[#ff9500] dark:hover:text-[#ffb84d]">' + b.title + '</a></h3>' +
-        '<div class="flex items-center gap-1.5 shrink-0">' +
-          '<button class="fav-btn w-6 h-6 rounded-full flex items-center justify-center text-xs ' + (fav ? 'bg-rose-500 text-white' : 'bg-gray-100 dark:bg-[#2a2a2a] text-gray-400 hover:text-rose-400') + '" data-id="' + b.id + '" title="收藏">♥</button>' +
-          vipBadge +
-          '<span class="px-1.5 py-0.5 rounded text-[10px] font-semibold text-white ' + info.cls + '">' + info.label + '</span>' +
-        '</div>' +
-      '</div>' +
-      '<div class="mt-1.5 flex items-center gap-2.5 text-[11px] text-gray-500 dark:text-gray-400">' +
-        '<span class="flex items-center gap-1 truncate max-w-[7rem]">👤 ' + (b.author || '未知') + '</span>' +
-        '<span class="flex items-center gap-1 shrink-0">🕐 ' + fakeDate(b.id) + '</span>' +
-        '<span class="flex items-center gap-1 shrink-0">👁 ' + fakeViews(b.id) + '</span>' +
-        '<span class="ml-auto shrink-0 flex items-center gap-0.5 select-none">' + stars + '</span>' +
-        '<a href="book/' + b.id + '" class="detail-link shrink-0 text-[#ff9500] hover:underline" title="' + (b.title || '').replace(/"/g, '&quot;') + ' 详情 / 章节目录" aria-label="查看 ' + (b.title || '').replace(/"/g, '&quot;') + ' 详情">详情›</a>' +
-      '</div>' +
-    '</div>';
+    const info = TYPE_BADGE[t] || { label: (b.type || '?').toUpperCase() };
+    const detailHref = 'book/' + b.id;
+    const num = String(b.id).slice(-2);
+    const hot = b.hot ? ' hot' : '';
+    return '<article class="card book" data-read="' + detailHref + '">' +
+      '<div class="book-top"><span class="num' + hot + '">' + num + '</span><div class="labels">' +
+        '<span class="lb free">免费</span><span class="lb txt">' + info.label + '</span>' +
+      '</div><button class="fav-btn fav' + (fav ? ' on' : '') + '" data-id="' + b.id + '" title="收藏">♥</button></div>' +
+      '<h3><a href="' + detailHref + '">' + escapeHtml(b.title || '') + '</a></h3>' +
+      '<div class="by"><span>👤 ' + escapeHtml(b.author || '佚名') + '</span><span class="cat-tag">' + escapeHtml(b.category || '') + '</span></div>' +
+      '<div class="book-foot"><span>🕐 ' + fakeDate(b.id) + '</span><span>👁 ' + fakeViews(b.id) + '</span>' +
+        '<span class="grow"></span><span class="stars">' + stars + '</span></div>' +
+    '</article>';
   }
 
   // 事件委托：收藏 / 评分 / 卡片空白点击阅读（详情链接与标题链接走各自 href）
@@ -495,7 +711,7 @@
     const listEl = $('catList'); if (listEl) listEl.innerHTML = html;
 
     // 移动端横滑：平铺全部分类（图片 + 名称）
-    const barEl = $('catBar');
+    const barEl = $('catStrip') || $('catBar');
     if (barEl) barEl.innerHTML = FIXED_CATEGORIES.map(n => {
       const active = (n === activeCategory);
       return '<button data-cat="' + n + '" class="cat-btn shrink-0 flex items-center gap-1 px-2.5 py-1 rounded-full text-sm border whitespace-nowrap ' +
@@ -724,12 +940,22 @@
   // 排序 Tabs：最新 / 精华 / 热门
   function setSort(mode) {
     sortMode = mode;
-    const on = 'tab flex-1 sm:flex-none px-4 py-2 text-sm font-medium border-b-2 -mb-px transition border-[#ff9500] text-[#ff9500] dark:text-[#ffb84d]';
-    const off = 'tab flex-1 sm:flex-none px-4 py-2 text-sm font-medium border-b-2 -mb-px transition border-transparent text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200';
-    if ($('sortLatest')) $('sortLatest').className = mode === 'latest' ? on : off;
-    if ($('sortBest')) $('sortBest').className = mode === 'best' ? on : off;
-    if ($('sortHot')) $('sortHot').className = mode === 'hot' ? on : off;
+    // 原型频道样式：只切换 .on，保留 .chan 结构
+    const map = { latest: 'sortLatest', hot: 'sortHot', best: 'sortBest' };
+    ['sortLatest','sortHot','sortBest'].forEach(function(id){
+      var el = $(id); if (!el) return;
+      el.classList.toggle('on', map[mode] === id);
+    });
     applyFilter();
+    // 同步频道标题与今日推荐显示
+    try {
+      var lt = $('listTitle');
+      if (lt) lt.textContent = ({ latest:'最新更新', hot:'热门榜单', best:'推荐书单' })[mode] || '推荐书单';
+      var lm = $('listMeta');
+      if (lm) lm.textContent = '共 ' + books.length + ' 本';
+      var hero = $('dailyRec');
+      if (hero) hero.style.display = (mode === 'best' && !searchTerm && activeCategory === '全部') ? '' : 'none';
+    } catch (e) {}
   }
   $('sortLatest').addEventListener('click', () => setSort('latest'));
   $('sortBest').addEventListener('click', () => setSort('best'));
@@ -812,6 +1038,7 @@
     renderCategories();
     renderShelf();
     applyFilter();
+    setSort('best');
     initDailyRec();
   }).catch(err => {
     $('loading').classList.add('hidden');
@@ -825,8 +1052,48 @@
   if (getToken()) syncPull();
 })();
 </script>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  // 抽屉开关
+  function openD(id){$('overlay').classList.add('show');$(id).classList.add('show')}
+  function closeAll(){$('overlay').classList.remove('show');$('catDrawer').classList.remove('show');$('shelfDrawer').classList.remove('show')}
+  var cb=$('catBtn'),sb=$('shelfBtn'),mc=$('moreCat');
+  if(cb)cb.onclick=function(){renderCatFull();openD('catDrawer')};
+  if(mc)mc.onclick=function(){renderCatFull();openD('catDrawer')};
+  if(sb)sb.onclick=function(){renderShelfFull();openD('shelfDrawer')};
+  if($('overlay'))$('overlay').onclick=closeAll;
+  document.querySelectorAll('[data-close]').forEach(function(b){b.onclick=closeAll});
+  // 全部分类抽屉：从 catBar 的按钮克隆
+  function renderCatFull(){
+    var src=$('catStrip')||$('catBar'),dst=$('catListFull');if(!src||!dst)return;
+    dst.innerHTML=src.innerHTML;
+    dst.querySelectorAll('.cat-btn').forEach(function(b){b.onclick=function(){
+      var c=b.getAttribute('data-cat');if(typeof activeCategory!=='undefined'){}b.click&&0;
+      // 复用核心逻辑：触发同 data-cat 的 catBar 按钮
+      var target=[].slice.call(src.querySelectorAll('.cat-btn')).find(function(x){return x.getAttribute('data-cat')===c});
+      if(target)target.click();closeAll();
+    }});
+  }
+  // 书架抽屉：从 shelfBody 克隆
+  function renderShelfFull(){
+    var src=$('shelfBody'),dst=$('shelfFav');if(!src||!dst)return;
+    dst.innerHTML=src.innerHTML||'<p style="font-size:12px;color:var(--muted)">还没有收藏。点击书卡右上角 ♥ 收藏书籍。</p>';
+  }
+  // 背景三档
+  try{var bg=localStorage.getItem('sy_home_bg')||'soft';document.body.setAttribute('data-bg',bg)}catch(e){}
+  document.querySelectorAll('#bgToggle button').forEach(function(x){x.onclick=function(){
+    document.querySelectorAll('#bgToggle button').forEach(function(y){y.classList.remove('on')});
+    x.classList.add('on');document.body.setAttribute('data-bg',x.getAttribute('data-bg'));
+    try{localStorage.setItem('sy_home_bg',x.getAttribute('data-bg'))}catch(e){}
+  }});
+  // 收藏数徽标：定时同步（核心 JS 存在 localStorage）
+  function syncBadge(){try{var f=JSON.parse(localStorage.getItem('ebook_favs')||'[]');var el=$('favCount');if(el)el.textContent=f.length}catch(e){}}
+  syncBadge();setInterval(syncBadge,1500);
+})();
+</script>
 <script src="/agegate.js" defer></script>
-<!-- 首页 C 版广告网格：body 末尾同步加载，确保三区容器已解析且不受 defer 排队影响 -->
-<script src="/adslots.js?v=2"></script>
+<script src="/adslots.js?v=6"></script>
 </body>
 </html>
