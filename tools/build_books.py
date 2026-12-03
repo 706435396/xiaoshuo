@@ -78,13 +78,33 @@ def main():
                     help='保留现有 books.json 前 N 条作为演示条目（默认 3，0=不保留）')
     args = ap.parse_args()
 
-    # 现有演示条目（转为 key 形态）
+    # 读取现有 books.json：按 url 建索引，保留已分配的 id / custom_cover / cover 等字段，
+    # 避免每次重建都重新编号、把新书的专属封面标记冲掉。
+    existing = {}
+    if os.path.exists(args.out):
+        try:
+            with open(args.out, encoding='utf-8') as f:
+                for d in json.load(f):
+                    if d.get('url'):
+                        existing[url_to_key(d['url'])] = d
+        except Exception as e:
+            print('读取现有 books.json 失败：', e)
+
+    # 读取直链
+    with open(args.urls, encoding='utf-8') as f:
+        urls = [l.strip() for l in f if l.strip()]
+    url_keys = [url_to_key(u) for u in urls]
+    url_set = set(url_keys)
+
+    # 演示条目：原有前 N 条，且不在这次的 txt 清单里，避免重复
     demos = []
     if args.keep_demos > 0 and os.path.exists(args.out):
         try:
             with open(args.out, encoding='utf-8') as f:
                 cur = json.load(f)
             for d in cur[:args.keep_demos]:
+                if url_to_key(d.get('url') or '') in url_set:
+                    continue
                 nd = dict(d)
                 if d.get('url'):
                     nd['url'] = url_to_key(d['url'])
@@ -94,20 +114,19 @@ def main():
         except Exception as e:
             print('读取现有 books.json 失败，跳过演示保留：', e)
 
-    # 读取直链
-    with open(args.urls, encoding='utf-8') as f:
-        urls = [l.strip() for l in f if l.strip()]
-
     entries = list(demos)
-    next_id = 1
-    # 演示条目占用前若干 id
-    for d in demos:
-        next_id = max(next_id, (d.get('id') or 0) + 1)
+    reused = 0
+    next_id = max([0] + [(d.get('id') or 0) for d in demos] +
+                  [(d.get('id') or 0) for d in existing.values()]) + 1
 
     authors_found = 0
     cat_counter = {}
-    for url in urls:
-        key = url_to_key(url)
+    for key in url_keys:
+        # 已有书：原样保留（含 id、custom_cover、封面），不重新编号、不重复采集
+        if key in existing:
+            entries.append(dict(existing[key]))
+            reused += 1
+            continue
         raw = urllib.parse.unquote(key.split('/')[-1])
         title0 = re.sub(r'\.(txt|TXT)$', '', raw)
         author = extract_author(title0)
@@ -132,8 +151,9 @@ def main():
     with open(args.out, 'w', encoding='utf-8') as f:
         json.dump(entries, f, ensure_ascii=False, indent=2)
 
-    print('生成条目总数:', len(entries), '(演示', len(demos), '+ txt', len(entries) - len(demos), ')')
-    print('成功提取 author:', authors_found, '/', len(entries) - len(demos))
+    print('生成条目总数:', len(entries), '(保留已有', reused, '+ 演示', len(demos),
+          '+ 新书', len(entries) - len(demos) - reused, ')')
+    print('成功提取 author:', authors_found, '/', len(entries) - len(demos) - reused)
     print('分类分布:', cat_counter)
     print('输出:', args.out, '大小:', os.path.getsize(args.out), '字节')
 

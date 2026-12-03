@@ -649,9 +649,11 @@
     const detailHref = 'book/' + b.id;
     const num = String(b.id).slice(-2);
     const hot = b.hot ? ' hot' : '';
-    // 封面：137 张实拍写真循环分配给 1503 本（稳定映射，按 id 取模）
+    // 封面：新书用按书名采集的专属封面；存量书回退到 137 张实拍写真取模映射
     const coverIdx = (parseInt(b.id, 10) - 1) % 137;
-    const coverSrc = '/pcover/' + String(coverIdx).padStart(3, '0') + '.jpg';
+    const coverSrc = b.custom_cover
+      ? '/' + String(b.custom_cover).replace(/^\/+/, '')
+      : '/pcover/' + String(coverIdx).padStart(3, '0') + '.jpg';
     return '<article class="card book" data-read="' + detailHref + '">' +
       '<a href="' + detailHref + '" class="book-cover" aria-label="查看详情"><img src="' + coverSrc + '" alt="' + escapeHtml(b.title || '') + ' 封面" loading="lazy" decoding="async" onerror="this.style.display=\'none\'"></a>' +
       '<div class="book-body">' +

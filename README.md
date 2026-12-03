@@ -90,6 +90,12 @@ npx serve .
 
 ## 如何新增 / 修改书籍
 
+> **推荐走统一构建入口**：`python tools/rebuild.py`。
+> 它会依次执行 `build_books.py`（新书入库）→ `auto_cover.py`（给新书按书名采集专属封面）→ `build_book_pages.js`（重建详情页/分类页/sitemap）。
+> 已有的 1388 本已打标记，不会被重复采集；新书字段里**不要**写 `custom_cover`，脚本会自动补。
+> 单独操作：`python tools/auto_cover.py --dry-run`（预览关键词）、`--limit 5`（小批量）、`--force`（重采）。
+> 依赖：Python 标准库 + Pillow（无需 requests）。封面存于 `pcover/book/<id>.jpg`，随仓库部署到 Pages。
+
 只编辑 `books.json`，保持数组结构，每条记录字段如下（**严格遵守**）：
 
 ```json

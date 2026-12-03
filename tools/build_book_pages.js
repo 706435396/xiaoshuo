@@ -280,7 +280,9 @@ function bookPageHtml(book, preview, chData) {
 
   // Open Graph / Twitter Card —— 社交平台分享卡片（Bluesky/Mastodon/微信/X 等抓这些标签）
   const pageUrl = SITE + '/book/' + id;
-  const coverUrl = book.cover ? (R2_BASE + String(book.cover).replace(/^\/+/, '')) : (R2_BASE + 'cat/all.jpg');
+  const coverUrl = book.custom_cover
+    ? (SITE + '/' + String(book.custom_cover).replace(/^\/+/, ''))
+    : (book.cover ? (R2_BASE + String(book.cover).replace(/^\/+/, '')) : (R2_BASE + 'cat/all.jpg'));
   const ogTags = [
     '<meta property="og:type" content="book" />',
     '<meta property="og:site_name" content="深夜文库" />',
@@ -471,7 +473,7 @@ footer a:hover{color:var(--cyan)}
   <div id="catStripData" data-cats="${escAttr(JSON.stringify(Object.keys(byCat).filter(c => c && CAT_SLUG[c]).slice(0, 11)))}" data-cur="${escAttr(category)}" style="display:none"></div>
 
   <section class="book-hero">
-    <div class="cover" style="background-image:linear-gradient(to top,rgba(8,6,18,.92) 0%,rgba(8,6,18,.5) 35%,transparent 72%),url('/pcover/${String(((Number(id)||1)-1)%137).padStart(3,'0')}.jpg')"><span class="crown">✦ 编辑推荐</span><div class="ct">${esc(title)}</div><div class="cb">深夜文库 · ${esc(catLabel)}</div></div>
+    <div class="cover" style="background-image:linear-gradient(to top,rgba(8,6,18,.92) 0%,rgba(8,6,18,.5) 35%,transparent 72%),url('${escAttr(book.custom_cover ? '/' + String(book.custom_cover).replace(/^\/+/, '') : '/pcover/' + String(((Number(id)||1)-1)%137).padStart(3,'0') + '.jpg')}')"><span class="crown">✦ 编辑推荐</span><div class="ct">${esc(title)}</div><div class="cb">深夜文库 · ${esc(catLabel)}</div></div>
     <div class="info">
       <h1>${esc(title)}</h1>
       <div class="labels">

@@ -21,3 +21,6 @@ r2_urls.txt
 __pycache__/
 *.pyc
 .env
+
+# 封面采集运行时翻译缓存
+tools/cover_translate_cache.json
