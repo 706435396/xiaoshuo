@@ -95,6 +95,11 @@ npx serve .
 > 已有的 1388 本已打标记，不会被重复采集；新书字段里**不要**写 `custom_cover`，脚本会自动补。
 > 单独操作：`python tools/auto_cover.py --dry-run`（预览关键词）、`--limit 5`（小批量）、`--force`（重采）。
 > 依赖：Python 标准库 + Pillow（无需 requests）。封面存于 `pcover/book/<id>.jpg`，随仓库部署到 Pages。
+>
+> **自动更新（无需手动跑）**：`.github/workflows/auto-cover.yml` 会在 `books.json` 推送后自动给新书补采封面，
+> 并每天北京时间 09:30 / 21:30 定时兜底重试失败的书；采集成功后只给对应详情页打封面补丁（不重建全书页，
+> 避免章节缓存缺失导致页面退化），提交后 CF Pages 自动部署。也可在 Actions 页手动触发。
+> 新书入库只需更新 `books.json` 并 push，封面会自动补齐。
 
 只编辑 `books.json`，保持数组结构，每条记录字段如下（**严格遵守**）：
 
