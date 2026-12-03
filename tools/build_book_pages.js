@@ -14,6 +14,7 @@
  * 用法：
  *   node tools/build_book_pages.js            # 元数据版（基线，必跑）
  *   node tools/build_book_pages.js --fetch    # 富化 txt 正文/章节
+ *   node tools/build_book_pages.js --fetch --only=12,34   # 只生成指定书页（增量入库，保留章节分片）
  */
 
 const fs = require('fs');
@@ -30,6 +31,9 @@ const SITE = 'https://shenye.72tool.com';
 const R2_BASE = 'https://pub-0286f9f1305243479f676d853bc3c827.r2.dev/';
 
 const DO_FETCH = process.argv.includes('--fetch');
+// --only=1,2,3 ：只生成指定书页（用于 Actions 增量入库，避免无章节缓存时全量重建退化）
+const ONLY_ARG = (process.argv.find(a => a.startsWith('--only=')) || '').slice(7);
+const ONLY_IDS = new Set(ONLY_ARG.split(',').map(s => s.trim()).filter(Boolean));
 const CONCURRENCY = 16;
 const RANGE_BYTES = 80 * 1024; // 每本 txt 只取前 80KB：足够拿到开头章节标题 + 首章试读
 const REQ_TIMEOUT = 20000;
@@ -726,6 +730,7 @@ function generatePages(previewMap) {
   let ok = 0, enriched = 0;
   for (const b of books) {
     const id = String(b.id);
+    if (ONLY_IDS.size && !ONLY_IDS.has(id)) continue;
     const preview = previewMap[id] || null;
     const chData = loadChapter(id);
     if (chData && chData.chapters && chData.chapters.length) enriched++;
@@ -746,7 +751,7 @@ function urlsetXml(urls) {
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + '\n</urlset>\n';
 }
 
-function writeSitemap() {
+function writeSitemap(withChapters) {
   // 主站地图：首页 / 阅读器 / 合规页 / 分类页 / 全部书页
   const main = [];
   main.push({ loc: SITE + '/', priority: '1.0', freq: 'weekly' });
@@ -761,6 +766,11 @@ function writeSitemap() {
     main.push({ loc: SITE + '/book/' + String(b.id), priority: '0.6', freq: 'weekly' });
   }
   fs.writeFileSync(path.join(ROOT, 'sitemap-main.xml'), urlsetXml(main), 'utf8');
+
+  // 增量模式：Actions 无章节缓存，绝不重写章节分片与 sitemap.xml 索引，保留仓库既有版本
+  if (withChapters === false) {
+    return { total: main.length, main: main.length, chapters: 0, shards: 0, incremental: true };
+  }
 
   // 章节分片：每片最多 45000 条（逐本读小文件，不一次载入内存）
   const chapterUrls = [];
@@ -824,7 +834,8 @@ async function fetchPreview(book) {
 
 async function enrich() {
   const cache = loadCache();
-  const todo = books.filter(b => b.type === 'txt' && !cache[String(b.id)]);
+  const todo = books.filter(b => b.type === 'txt' && !cache[String(b.id)] &&
+    (!ONLY_IDS.size || ONLY_IDS.has(String(b.id))));
   console.log('[fetch] 待抓取 txt 书页数：' + todo.length + '（已缓存 ' + Object.keys(cache).length + '）');
   let done = 0, fail = 0;
   let i = 0;
@@ -865,7 +876,11 @@ async function enrich() {
   console.log('[info] 全本章节缓存 ' + cacheCount + ' 本（逐本读取）。');
   const pages = generatePages(previewMap);
   const nCats = generateCategoryPages();
-  const sm = writeSitemap();
+  const sm = writeSitemap(ONLY_IDS.size ? false : true);
   console.log('[done] 生成书页 ' + pages.total + ' 个（其中 ' + pages.enriched + ' 本含章节链接），分类落地页 ' + nCats + ' 个。');
-  console.log('[done] sitemap：主站 ' + sm.main + ' + 章节 ' + sm.chapters + ' = ' + sm.total + ' URL，章节分片 ' + sm.shards + ' 个。');
+  if (sm.incremental) {
+    console.log('[done] 增量模式：仅重建主站 sitemap（' + sm.main + ' URL），章节分片保持原样。');
+  } else {
+    console.log('[done] sitemap：主站 ' + sm.main + ' + 章节 ' + sm.chapters + ' = ' + sm.total + ' URL，章节分片 ' + sm.shards + ' 个。');
+  }
 })();

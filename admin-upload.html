@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex,nofollow" />
+<title>批量上传小说 · 深夜文库</title>
+<link rel="stylesheet" href="/theme.css" />
+<style>
+  :root{
+    --adm-bg:rgba(12,10,26,.86);
+    --adm-card:rgba(20,17,40,.78);
+    --adm-line:rgba(167,139,250,.22);
+    --adm-txt:#e8e4f7;
+    --adm-dim:#9b93bd;
+    --adm-accent:#a78bfa;
+    --adm-accent2:#22d3ee;
+    --ok:#4ade80; --warn:#fbbf24; --err:#f87171;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:var(--adm-txt)}
+  a{color:var(--adm-accent2)}
+  .adm-wrap{max-width:1080px;margin:0 auto;padding:26px 18px 90px;position:relative;z-index:1}
+  .adm-head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:20px}
+  .adm-title{font-size:22px;font-weight:700;letter-spacing:.5px;background:linear-gradient(90deg,#ffb84d,#a78bfa 55%,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .adm-sub{font-size:12px;color:var(--adm-dim);margin-top:6px;line-height:1.6}
+  .adm-head a{font-size:12px;text-decoration:none;border:1px solid var(--adm-line);padding:6px 12px;border-radius:8px}
+  .panel{background:var(--adm-bg);border:1px solid var(--adm-line);border-radius:14px;padding:20px;backdrop-filter:blur(10px);box-shadow:0 8px 40px rgba(0,0,0,.35)}
+  .login-panel{max-width:420px;margin:60px auto}
+  .login-panel h2{margin:0 0 8px;font-size:18px}
+  .login-panel p{color:var(--adm-dim);font-size:13px;line-height:1.7;margin:0 0 18px}
+  .field{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
+  .field label{font-size:12px;color:var(--adm-dim)}
+  input[type=text],input[type=password]{width:100%;background:rgba(8,6,20,.72);color:var(--adm-txt);border:1px solid var(--adm-line);border-radius:8px;padding:9px 11px;font-size:13px;outline:none;font-family:inherit}
+  input:focus{border-color:var(--adm-accent);box-shadow:0 0 0 2px rgba(167,139,250,.15)}
+  .btn{border:1px solid var(--adm-line);background:rgba(167,139,250,.12);color:var(--adm-txt);padding:9px 16px;border-radius:8px;cursor:pointer;font-size:13px;transition:.15s}
+  .btn:hover{background:rgba(167,139,250,.24);border-color:var(--adm-accent)}
+  .btn.primary{background:linear-gradient(90deg,rgba(167,139,250,.9),rgba(34,211,238,.75));color:#0b0818;font-weight:700;border-color:transparent}
+  .btn.primary:hover{filter:brightness(1.12)}
+  .btn.sm{padding:6px 12px;font-size:12px}
+  .btn:disabled{opacity:.45;cursor:not-allowed}
+  .status{font-size:12px;color:var(--adm-dim)}
+  .status.err{color:var(--err)} .status.ok{color:var(--ok)}
+  .drop{border:1.5px dashed var(--adm-line);border-radius:12px;padding:34px 18px;text-align:center;cursor:pointer;transition:.15s;background:rgba(8,6,20,.35)}
+  .drop:hover,.drop.over{border-color:var(--adm-accent);background:rgba(167,139,250,.08)}
+  .drop h3{margin:0 0 8px;font-size:15px}
+  .drop p{margin:0;color:var(--adm-dim);font-size:12px;line-height:1.7}
+  .toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .spacer{flex:1}
+  .list{margin-top:14px;display:flex;flex-direction:column;gap:8px}
+  .row{display:flex;align-items:flex-start;gap:12px;padding:11px 13px;border:1px solid var(--adm-line);border-radius:9px;background:rgba(8,6,20,.5)}
+  .row .fname{flex:1;min-width:0;font-size:13px;word-break:break-all}
+  .row .meta{font-size:11px;color:var(--adm-dim);margin-top:4px;line-height:1.6}
+  .tag{font-size:11px;padding:3px 8px;border-radius:6px;border:1px solid var(--adm-line);white-space:nowrap}
+  .tag.ok{color:var(--ok);border-color:rgba(74,222,128,.4)}
+  .tag.err{color:var(--err);border-color:rgba(248,113,113,.4)}
+  .tag.warn{color:var(--warn);border-color:rgba(251,191,36,.4)}
+  .tag.wait{color:var(--adm-dim)}
+  .mini{font-size:11px;color:var(--adm-dim);margin-top:6px}
+  .mini b{color:var(--adm-txt);font-weight:600}
+  .bar{height:6px;border-radius:4px;background:rgba(255,255,255,.08);overflow:hidden;margin-top:8px}
+  .bar>i{display:block;height:100%;width:0;background:linear-gradient(90deg,#a78bfa,#22d3ee);transition:width .2s}
+  .tips{font-size:12px;color:var(--adm-dim);line-height:1.9;margin:0;padding-left:18px}
+  .tips code{background:rgba(167,139,250,.12);padding:1px 6px;border-radius:4px;color:var(--adm-accent)}
+</style>
+</head>
+<body>
+<div class="adm-wrap">
+  <div class="adm-head">
+    <div>
+      <div class="adm-title">批量上传小说</div>
+      <div class="adm-sub">选择 TXT → 自动自检编码/乱码 → 上传 R2 → 自动入库并生成书页与封面</div>
+    </div>
+    <div>
+      <a href="/admin-ads.html" target="_blank">广告后台 ↗</a>
+      <a href="/" target="_blank">查看首页 ↗</a>
+    </div>
+  </div>
+
+  <section id="loginView" class="panel login-panel">
+    <h2>输入管理密码</h2>
+    <p>与广告后台相同（CF 环境变量 <code>AD_PASS</code>，默认 <code>shenye2026</code>）。</p>
+    <div class="field"><label>管理密码</label><input type="password" id="passInput" placeholder="请输入管理密码" autocomplete="current-password" /></div>
+    <button class="btn primary" id="loginBtn">进入后台</button>
+    <div class="status" id="loginStatus" style="margin-top:12px"></div>
+  </section>
+
+  <main id="adminView" style="display:none">
+    <div class="panel">
+      <div class="toolbar">
+        <span class="status" id="pendingInfo">待入库加载中…</span>
+        <span class="spacer"></span>
+        <button class="btn sm" id="refreshBtn">刷新登记数</button>
+        <button class="btn sm" id="logoutBtn">退出</button>
+      </div>
+    </div>
+
+    <div class="panel" style="margin-top:12px">
+      <div class="drop" id="drop">
+        <h3>点击选择 TXT 文件，或把文件拖到这里</h3>
+        <p>可多选 / 全选整个文件夹 · 单个 ≤ 40MB · 单批 ≤ 60 本 · 支持 UTF-8 / UTF-16(BOM) / GBK</p>
+      </div>
+      <input type="file" id="fileInput" multiple accept=".txt" style="display:none" />
+      <div class="toolbar" style="margin-top:14px">
+        <button class="btn primary" id="uploadBtn" disabled>开始上传</button>
+        <button class="btn sm" id="clearBtn" disabled>清空列表</button>
+        <span class="status" id="upStatus"></span>
+      </div>
+      <div class="bar"><i id="upBar"></i></div>
+      <div class="list" id="list"></div>
+    </div>
+
+    <div class="panel" style="margin-top:12px">
+      <div style="font-size:13px;font-weight:600;margin-bottom:8px">上传须知</div>
+      <ul class="tips">
+        <li><b>编码</b>：推荐 UTF-8；GBK/GB18030 也支持；UTF-16 必须带 BOM。含不可恢复乱码的文件会被<strong>拒收</strong>，不会污染书库。</li>
+        <li><b>文件名</b>决定书名、作者、分类与封面关键词。推荐 <code>书名_作者：张三.txt</code>；章节标题请独立成行（如 <code>第1章 开始</code>）。</li>
+        <li><b>上传后不用管</b>：系统定时（约 10 分钟）自动把新书写入书库、采集封面、生成详情页并上线；急用可在 Actions 手动触发「自动入库」。</li>
+        <li>同名文件会覆盖正文，但不会重复入库。</li>
+      </ul>
+    </div>
+  </main>
+</div>
+
+<script>
+(function () {
+  var PASS_KEY = 'sy_ad_admin_pass';
+  var pass = '';
+  var $ = function (id) { return document.getElementById(id); };
+  var files = [];       // { file, name, size, check:null }
+
+  function setStatus(el, text, kind) {
+    el.textContent = text || '';
+    el.className = 'status' + (kind ? ' ' + kind : '');
+  }
+
+  // ---- 登录 ----
+  function login(p, silent) {
+    return fetch('/api/upload', { headers: p ? { 'X-Ad-Pass': p } : {}, cache: 'no-store' })
+      .then(function (r) { return r.json().then(function (d) { return { r: r, d: d }; }); })
+      .then(function (x) {
+        if (!x.r.ok || !x.d.ok) {
+          if (!silent) setStatus($('loginStatus'), '密码错误，请重试', 'err');
+          return false;
+        }
+        pass = p;
+        try { localStorage.setItem(PASS_KEY, p); } catch (e) {}
+        $('loginView').style.display = 'none';
+        $('adminView').style.display = '';
+        refreshPending();
+        return true;
+      })
+      .catch(function (e) {
+        if (!silent) setStatus($('loginStatus'), '网络错误：' + e.message, 'err');
+        return false;
+      });
+  }
+
+  $('loginBtn').addEventListener('click', function () {
+    var p = $('passInput').value.trim();
+    if (!p) { setStatus($('loginStatus'), '请输入密码', 'err'); return; }
+    login(p, false);
+  });
+  $('passInput').addEventListener('keydown', function (e) { if (e.key === 'Enter') $('loginBtn').click(); });
+  $('logoutBtn').addEventListener('click', function () {
+    pass = '';
+    try { localStorage.removeItem(PASS_KEY); } catch (e) {}
+    $('adminView').style.display = 'none';
+    $('loginView').style.display = '';
+    $('passInput').value = '';
+  });
+
+  // ---- 待入库数量 ----
+  function refreshPending() {
+    fetch('/api/upload', { headers: { 'X-Ad-Pass': pass }, cache: 'no-store' })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (d.ok) setStatus($('pendingInfo'), '已登记上传：' + d.pending + ' 本（自动去重入库，重复显示不代表重复入库）');
+        else setStatus($('pendingInfo'), '读取失败', 'err');
+      })
+      .catch(function () { setStatus($('pendingInfo'), '读取失败', 'err'); });
+  }
+  $('refreshBtn').addEventListener('click', refreshPending);
+
+  // ---- 文件选择 ----
+  function addFiles(list) {
+    Array.prototype.forEach.call(list, function (f) {
+      files.push({ file: f, name: f.name, size: f.size, check: null });
+    });
+    render();
+    checkAll();
+  }
+  $('drop').addEventListener('click', function () { $('fileInput').click(); });
+  $('drop').addEventListener('dragover', function (e) { e.preventDefault(); this.classList.add('over'); });
+  $('drop').addEventListener('dragleave', function () { this.classList.remove('over'); });
+  $('drop').addEventListener('drop', function (e) {
+    e.preventDefault(); this.classList.remove('over');
+    if (e.dataTransfer && e.dataTransfer.files) addFiles(e.dataTransfer.files);
+  });
+  $('fileInput').addEventListener('change', function () {
+    if (this.files) addFiles(this.files);
+    this.value = '';
+  });
+  $('clearBtn').addEventListener('click', function () {
+    files = []; render();
+  });
+
+  function fmtSize(n) { return n < 1048576 ? (n / 1024).toFixed(1) + ' KB' : (n / 1048576).toFixed(2) + ' MB'; }
+
+  function render() {
+    var box = $('list');
+    box.innerHTML = '';
+    files.forEach(function (it, i) {
+      var row = document.createElement('div');
+      row.className = 'row';
+      var tagCls = 'wait', tagTxt = '待检测';
+      if (it.check) {
+        if (!it.check.ok) { tagCls = 'err'; tagTxt = '禁止上传'; }
+        else if (it.check.warns && it.check.warns.length) { tagCls = 'warn'; tagTxt = '可上传'; }
+        else { tagCls = 'ok'; tagTxt = '检测通过'; }
+      }
+      if (it.status === 'ok') { tagCls = 'ok'; tagTxt = '已上传'; }
+      else if (it.status === 'fail') { tagCls = 'err'; tagTxt = '上传失败'; }
+      var meta = fmtSize(it.size);
+      if (it.check) meta += ' · 编码 ' + (it.check.encoding || '-') + ' · 常用字密度 ' + (it.check.ratio != null ? it.check.ratio : '-') + ' · 章节 ' + (it.check.chapters || 0);
+      var detail = '';
+      if (it.check) {
+        if (it.check.errors && it.check.errors.length) detail += '<div class="mini" style="color:var(--err)">' + it.check.errors.join('；') + '</div>';
+        if (it.check.warns && it.check.warns.length) detail += '<div class="mini" style="color:var(--warn)">' + it.check.warns.join('；') + '</div>';
+      }
+      if (it.reason) detail += '<div class="mini" style="color:var(--err)">' + it.reason + '</div>';
+      row.innerHTML =
+        '<div class="fname">' + esc(it.name) +
+          '<div class="meta">' + esc(meta) + '</div>' + detail +
+        '</div>' +
+        '<span class="tag ' + tagCls + '" data-tag="' + i + '">' + tagTxt + '</span>';
+      box.appendChild(row);
+    });
+    var uploadable = files.filter(function (it) { return it.check && it.check.ok && it.status !== 'ok'; }).length;
+    $('uploadBtn').disabled = !uploadable || !pass;
+    $('uploadBtn').textContent = '开始上传' + (uploadable ? '（' + uploadable + '）' : '');
+    $('clearBtn').disabled = !files.length;
+  }
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+    });
+  }
+
+  // ---- 前端预检（只做硬性拦截提示，最终以服务端为准）----
+  function checkAll() {
+    files.forEach(function (it) {
+      if (it.check) return;
+      var f = it.file;
+      if (!/\.txt$/i.test(it.name)) {
+        it.check = { ok: false, errors: ['扩展名不是 .txt'], warns: [], encoding: '-', ratio: 0, chapters: 0 };
+        return;
+      }
+      if (f.size > 40 * 1024 * 1024) {
+        it.check = { ok: false, errors: ['超过 40MB 上限'], warns: [], encoding: '-', ratio: 0, chapters: 0 };
+        return;
+      }
+      var reader = new FileReader();
+      reader.onload = function () {
+        var buf = new Uint8Array(reader.result);
+        var res = quickCheck(buf, it.name);
+        it.check = res;
+        render();
+      };
+      reader.readAsArrayBuffer(f.slice(0, 200 * 1024));
+    });
+    render();
+  }
+
+  // 轻量预检：与服务端同规则（抽样前 200KB，避免大文件卡顿）
+  function quickCheck(buf, name) {
+    var errors = [], warns = [];
+    var dec = null, enc = '-';
+    if (buf.length >= 3 && buf[0] === 0xef && buf[1] === 0xbb && buf[2] === 0xbf) {
+      dec = new TextDecoder('utf-8').decode(buf.subarray(3)); enc = 'UTF-8 BOM';
+    } else if (buf.length >= 2 && buf[0] === 0xff && buf[1] === 0xfe) {
+      dec = new TextDecoder('utf-16le').decode(buf.subarray(2)); enc = 'UTF-16LE BOM';
+    } else if (buf.length >= 2 && buf[0] === 0xfe && buf[1] === 0xff) {
+      dec = new TextDecoder('utf-16be').decode(buf.subarray(2)); enc = 'UTF-16BE BOM';
+    } else {
+      try { dec = new TextDecoder('utf-8', { fatal: true }).decode(buf); enc = 'UTF-8'; }
+      catch (e) {
+        try { dec = new TextDecoder('gb18030').decode(buf); enc = 'GB18030'; }
+        catch (e2) { dec = new TextDecoder('utf-8').decode(buf); enc = '未知'; }
+      }
+    }
+    var bad = (dec.match(/[\uE000-\uF8FF\uFFFD]/g) || []).length;
+    if (bad) errors.push('含 ' + bad + ' 个乱码字符（不可恢复），将被拒收');
+    var chapterRe = /^\s*(?:第\s*[0-9零一二三四五六七八九十百千万两]+\s*[章卷回部篇节集]|[Cc]hapter\s+\d+|序章|序言|前言|引言|后记|尾声|楔子|番外)/;
+    var marks = 0;
+    dec.split(/\r?\n/).forEach(function (l) { if (chapterRe.test(l)) marks++; });
+    if (!marks) warns.push('未识别到章节标题（建议每章独立成行）');
+    return { ok: errors.length === 0, errors: errors, warns: warns, encoding: enc, ratio: null, chapters: marks };
+  }
+
+  // ---- 上传 ----
+  $('uploadBtn').addEventListener('click', function () {
+    var todo = files.filter(function (it) { return it.check && it.check.ok && it.status !== 'ok'; });
+    if (!todo.length || !pass) return;
+    $('uploadBtn').disabled = true;
+    setStatus($('upStatus'), '上传中 0/' + todo.length, '');
+    var done = 0, ok = 0;
+    var BATCH = 10;
+    function next() {
+      if (done >= todo.length) {
+        $('upBar').style.width = '100%';
+        setStatus($('upStatus'), '完成：成功 ' + ok + ' 本，失败 ' + (todo.length - ok) + ' 本', ok === todo.length ? 'ok' : 'err');
+        refreshPending();
+        render();
+        return;
+      }
+      var chunk = todo.slice(done, done + BATCH);
+      var fd = new FormData();
+      chunk.forEach(function (it) { fd.append('files', it.file, it.name); });
+      fetch('/api/upload', { method: 'POST', headers: { 'X-Ad-Pass': pass }, body: fd })
+        .then(function (r) { return r.json().then(function (d) { return { r: r, d: d }; }); })
+        .then(function (x) {
+          var byName = {};
+          (x.d.results || []).forEach(function (rr) { byName[rr.name] = rr; });
+          chunk.forEach(function (it) {
+            var rr = byName[it.name];
+            if (rr && rr.status === 'ok') { it.status = 'ok'; ok++; }
+            else { it.status = 'fail'; it.reason = rr && rr.reason ? rr.reason : (x.d.error || '失败'); }
+          });
+          done += chunk.length;
+          $('upBar').style.width = Math.round(done / todo.length * 100) + '%';
+          setStatus($('upStatus'), '上传中 ' + done + '/' + todo.length, '');
+          render();
+          next();
+        })
+        .catch(function (e) {
+          chunk.forEach(function (it) { it.status = 'fail'; it.reason = e.message; });
+          done += chunk.length;
+          render();
+          next();
+        });
+    }
+    next();
+  });
+
+  // 启动：有缓存密码则静默登录
+  try { pass = localStorage.getItem(PASS_KEY) || ''; } catch (e) { pass = ''; }
+  if (pass) login(pass, true).catch(function () {});
+})();
+</script>
+</body>
+</html>

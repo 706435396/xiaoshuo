@@ -1,0 +1,99 @@
+name: 新书自动入库
+
+# 后台批量上传（admin-upload.html）→ TXT 写入 R2 → 待入库清单写入 R2 公开对象
+# 本 workflow 每 10 分钟读一次清单：更新 books.json → 采集封面 → 只生成新书详情页
+# → 提交推送 → CF Pages 自动部署。全程只用 Actions 内置 GITHUB_TOKEN，无需额外凭证。
+#
+# 关键约束：Actions 里没有 book/chapters/ 章节缓存，禁止全量重建详情页，
+# 否则 1388 本已有书页会丢失章节链接。故 build_book_pages.js 必须用 --only=<新书 id>。
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-import
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Pillow
+        run: pip install Pillow
+
+      - name: 拉取待入库清单并合并 URL
+        id: pending
+        run: |
+          curl -fsSL -H 'Cache-Control: no-cache' "https://pub-0286f9f1305243479f676d853bc3c827.r2.dev/_pending/uploads.json?t=$(date +%s)" -o /tmp/pending.json || echo '[]' > /tmp/pending.json
+          python - <<'PY'
+          import json
+          pending = json.load(open('/tmp/pending.json', encoding='utf-8'))
+          if not isinstance(pending, list): pending = []
+          cur = json.load(open('books.json', encoding='utf-8'))
+          keys = [b['url'] for b in cur if b.get('url')]
+          added = 0
+          for p in pending:
+              k = p.get('key', '') if isinstance(p, dict) else ''
+              if k.startswith('book/') and k not in keys:
+                  keys.append(k); added += 1
+          with open('/tmp/urls.txt', 'w', encoding='utf-8') as f:
+              f.write('\n'.join(keys) + '\n')
+          print('现有书', len(cur), '清单条目', len(pending), '新增待入库', added)
+          PY
+
+      - name: 更新 books.json 并识别新书
+        id: books
+        run: |
+          cp books.json /tmp/books_before.json
+          python tools/build_books.py --urls /tmp/urls.txt --out books.json --keep-demos 3
+          NEW=$(python - <<'PY'
+          import json
+          before = {str(b['id']) for b in json.load(open('/tmp/books_before.json', encoding='utf-8'))}
+          after = [b for b in json.load(open('books.json', encoding='utf-8')) if str(b['id']) not in before]
+          ids = [str(b['id']) for b in after]
+          print(','.join(ids))
+          PY
+          )
+          echo "ids=$NEW" >> "$GITHUB_OUTPUT"
+          echo "新书 id: ${NEW:-（无）}"
+
+      - name: 采集新书专属封面
+        if: steps.books.outputs.ids != ''
+        run: python tools/auto_cover.py --delay 0.3
+
+      - name: 只生成新书详情页
+        if: steps.books.outputs.ids != ''
+        run: node tools/build_book_pages.js --fetch --only=${{ steps.books.outputs.ids }}
+
+      - name: 提交并推送
+        if: steps.books.outputs.ids != ''
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          if git diff --cached --quiet; then
+            echo '无变更，跳过提交'
+          else
+            git commit -m "chore: 自动入库新书并生成封面/详情页 [skip ci]"
+            for i in 1 2 3; do
+              git push && break
+              echo "push 失败，重试 $i/3"
+              git fetch origin main
+              git rebase origin/main || { git rebase --abort; echo 'rebase 冲突，放弃本次推送'; exit 1; }
+            done
+            echo '已提交并推送，CF Pages 将自动部署'
+          fi

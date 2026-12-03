@@ -107,6 +107,14 @@ npx serve .
 > 并每天北京时间 09:30 / 21:30 定时兜底重试失败的书；采集成功后只给对应详情页打封面补丁（不重建全书页，
 > 避免章节缓存缺失导致页面退化），提交后 CF Pages 自动部署。也可在 Actions 页手动触发。
 > 新书入库只需更新 `books.json` 并 push，封面会自动补齐。
+>
+> **后台批量上传（最省事）**：打开 `/admin-upload.html`，输入管理密码（`AD_PASS`，默认 `shenye2026`），
+> 拖拽/多选 TXT 即可。前端先做硬规则预检，服务端再做完整自检（拒收不可恢复乱码），
+> 通过后写入 R2 `book/<中文文件名>.txt`，并登记到公开对象 `_pending/uploads.json`。
+> `.github/workflows/auto-import.yml` 每 10 分钟读取清单：更新 `books.json` → 采集封面 →
+> **只生成新书详情页** → 提交部署。全程只用 Actions 内置 `GITHUB_TOKEN`，无需额外凭证。
+> Pages 项目需在 `deployment_configs.*.r2_buckets` 里配置绑定 `EBOOK → ebook`（已配置）。
+> 清单为追加式日志，后台显示的登记数不会因入库而清零，重复条目会自动去重，不会重复入库。
 
 只编辑 `books.json`，保持数组结构，每条记录字段如下（**严格遵守**）：
 
