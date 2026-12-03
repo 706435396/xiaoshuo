@@ -93,8 +93,9 @@ export async function onRequest(context) {
       '.search{max-width:none}.search input{padding:9px 10px;font-size:13px}' +
       '.head-actions{gap:5px}.hbtn{height:34px;padding:0 9px;font-size:12px}.hbtn .ic{display:none}' +
       '#bgCharacter{width:100%!important;opacity:.08!important}.wrap{padding:0 14px}' +
+      '.head-actions .hbtn:not(.primary){display:none!important}' +
       '}' +
-      '@media(max-width:420px){#catBtn,#shelfBtn{display:none}}' +
+      '@media(max-width:520px){.head-actions .hbtn:not(.primary){display:none}.head-actions{display:flex;gap:0}.hbtn.primary{padding:0 8px;font-size:12px}.logo{font-size:0;gap:0}.logo .moon{font-size:20px}.search{margin-left:0;max-width:none}}' +
       '<\/style>';
     if (html.includes('name="sy-skip"') && !html.includes('data-sy-redesign-mobile') && /<\/head>/i.test(html)) {
       html = html.replace(/<\/head>/i, REDESIGN_MOBILE_CSS + '\n</head>');
