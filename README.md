@@ -115,6 +115,19 @@ npx serve .
 > **只生成新书详情页** → 提交部署。全程只用 Actions 内置 `GITHUB_TOKEN`，无需额外凭证。
 > Pages 项目需在 `deployment_configs.*.r2_buckets` 里配置绑定 `EBOOK → ebook`（已配置）。
 > 清单为追加式日志，后台显示的登记数不会因入库而清零，重复条目会自动去重，不会重复入库。
+>
+> **每日定时采集（通用爬虫）**：`tools/crawler/` 是一套配置驱动的通用爬虫，按
+> 列表页 → 书籍页 → 章节页抓取并组装成合规 TXT，再经 `upload.py` 上传走上面的入库流水线。
+> 默认 `sources.json` 的 `sources` 为空（不抓任何站），需先复制 `sources.example.json`
+> 按目标站 HTML 结构改写选择器并设 `enabled: true`。启用前务必用
+> `python tools/crawler/run.py --dry-run` 验证规则。
+> - 依赖：`pip install requests beautifulsoup4`
+> - 手动抓：`python tools/crawler/run.py --limit 5`（小批量）→ `python tools/crawler/upload.py`
+> - 自动抓：`.github/workflows/auto-crawl.yml` 每天北京时间 02:17 抓 20 本并上传，
+>   随后由 `auto-import.yml` 每 10 分钟自动入库、采封面、生成详情页。
+> - 内置合规护栏：默认遵守 `robots.txt`、限速（`request_delay`）、明确 User-Agent、
+>   按书名+URL 去重（与 `books.json` 已有书比对）；采集状态存 `state.json` 提交到仓库续跑。
+> - 请遵守目标站服务条款与著作权法规，仅采集你有权使用的内容。
 
 只编辑 `books.json`，保持数组结构，每条记录字段如下（**严格遵守**）：
 
