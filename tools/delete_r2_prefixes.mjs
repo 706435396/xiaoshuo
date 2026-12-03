@@ -25,7 +25,7 @@ function sign(method, key, query = '') {
   const now = new Date();
   const amz = now.toISOString().replace(/[:-]|\.\d{3}/g, '');
   const day = amz.slice(0, 8);
-  const uri = '/' + BUCKET + '/' + key.split('/').map(encodeURIComponent).join('/');
+  const uri = '/' + BUCKET + (key ? '/' + key.split('/').map(encodeURIComponent).join('/') : '');
   const payload = sha('');
   const canonicalHeaders =
     'host:' + HOST + '\n' +
@@ -50,8 +50,14 @@ async function listKeys(prefix) {
   const keys = [];
   let token = '';
   do {
-    const q = 'list-type=2&prefix=' + encodeURIComponent(prefix) + '&max-keys=1000' +
-      (token ? '&continuation-token=' + encodeURIComponent(token) : '');
+    const params = {
+      'list-type': '2',
+      'max-keys': '1000',
+      prefix
+    };
+    if (token) params['continuation-token'] = token;
+    const q = Object.keys(params).sort()
+      .map(k => encodeURIComponent(k) + '=' + encodeURIComponent(params[k])).join('&');
     const res = await fetch(ENDPOINT + '/' + BUCKET + '?' + q, { headers: sign('GET', '', q) });
     if (!res.ok) throw new Error('LIST ' + res.status + ' ' + (await res.text()).slice(0, 200));
     const xml = await res.text();
