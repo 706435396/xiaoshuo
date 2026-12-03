@@ -193,11 +193,20 @@
 
   .book{
     position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
-    padding:18px 18px 16px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    padding:14px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
     box-shadow:inset 0 1px 0 rgba(255,255,255,.045),0 10px 28px rgba(0,0,0,.36);
     transition:transform .2s,border-color .2s,box-shadow .2s;cursor:pointer;
+    display:flex;gap:14px;align-items:stretch;
   }
   .book:hover{transform:translateY(-3px);border-color:var(--line-hi);box-shadow:var(--glow),0 16px 36px rgba(0,0,0,.5)}
+  /* 书卡封面：左侧竖版 3:4 缩略图 */
+  .book-cover{
+    flex:0 0 92px;width:92px;aspect-ratio:3/4;border-radius:9px;overflow:hidden;position:relative;
+    background:linear-gradient(155deg,#2b1b4d,#1a2a4d);border:1px solid var(--line-hi);
+  }
+  .book-cover img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+  .book:hover .book-cover img{transform:scale(1.05)}
+  .book-body{flex:1;min-width:0;display:flex;flex-direction:column}
   .book-top{display:flex;align-items:center;gap:8px;margin-bottom:11px}
   .num{
     font-size:11px;font-weight:800;color:var(--muted);background:rgba(148,120,255,.1);
@@ -640,7 +649,12 @@
     const detailHref = 'book/' + b.id;
     const num = String(b.id).slice(-2);
     const hot = b.hot ? ' hot' : '';
+    // 封面：137 张实拍写真循环分配给 1503 本（稳定映射，按 id 取模）
+    const coverIdx = (parseInt(b.id, 10) - 1) % 137;
+    const coverSrc = '/pcover/' + String(coverIdx).padStart(3, '0') + '.jpg';
     return '<article class="card book" data-read="' + detailHref + '">' +
+      '<a href="' + detailHref + '" class="book-cover" aria-label="查看详情"><img src="' + coverSrc + '" alt="' + escapeHtml(b.title || '') + ' 封面" loading="lazy" decoding="async" onerror="this.style.display=\'none\'"></a>' +
+      '<div class="book-body">' +
       '<div class="book-top"><span class="num' + hot + '">' + num + '</span><div class="labels">' +
         '<span class="lb free">免费</span><span class="lb txt">' + info.label + '</span>' +
       '</div><button class="fav-btn fav' + (fav ? ' on' : '') + '" data-id="' + b.id + '" title="收藏">♥</button></div>' +
@@ -648,6 +662,7 @@
       '<div class="by"><span>👤 ' + escapeHtml(b.author || '佚名') + '</span><span class="cat-tag">' + escapeHtml(b.category || '') + '</span></div>' +
       '<div class="book-foot"><span>🕐 ' + fakeDate(b.id) + '</span><span>👁 ' + fakeViews(b.id) + '</span>' +
         '<span class="grow"></span><span class="stars">' + stars + '</span></div>' +
+      '</div>' +
     '</article>';
   }
 
