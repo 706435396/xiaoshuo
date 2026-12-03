@@ -84,6 +84,22 @@ export async function onRequest(context) {
       html = html.replace(/<\/body>/i, CONTROLLED_TAG + '\n</body>');
     }
 
+    // 暗色重构版式手机端防溢出：仅命中新版首页/详情页（自带 sy-skip 标记），
+    // 精简顶栏按钮组并收敛横向滚动，避免 head-actions 把 body 撑宽。
+    const REDESIGN_MOBILE_CSS = '<style data-sy-redesign-mobile="1">' +
+      'html,body{overflow-x:hidden}' +
+      '@media(max-width:760px){' +
+      '.head-row{gap:8px}.logo{font-size:16px}.logo .moon{font-size:18px}' +
+      '.search{max-width:none}.search input{padding:9px 10px;font-size:13px}' +
+      '.head-actions{gap:5px}.hbtn{height:34px;padding:0 9px;font-size:12px}.hbtn .ic{display:none}' +
+      '#bgCharacter{width:100%!important;opacity:.08!important}.wrap{padding:0 14px}' +
+      '}' +
+      '@media(max-width:420px){#catBtn,#shelfBtn{display:none}}' +
+      '<\/style>';
+    if (html.includes('name="sy-skip"') && !html.includes('data-sy-redesign-mobile') && /<\/head>/i.test(html)) {
+      html = html.replace(/<\/head>/i, REDESIGN_MOBILE_CSS + '\n</head>');
+    }
+
     const headers = new Headers(original.headers);
     headers.set('content-type', 'text/html; charset=utf-8');
 

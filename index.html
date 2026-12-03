@@ -21,7 +21,7 @@
   <meta name="twitter:image" content="https://pub-0286f9f1305243479f676d853bc3c827.r2.dev/cat/all.jpg" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='7'%20fill='%234b5563'/%3E%3Crect%20x='9'%20y='8'%20width='3'%20height='16'%20rx='1'%20fill='white'/%3E%3Crect%20x='14'%20y='8'%20width='9'%20height='16'%20rx='1'%20fill='white'%20opacity='.85'/%3E%3C/svg%3E" />
 <!-- 自带完整暗色重构样式；跳过全局 theme.css / mobile-adapt.css 注入避免背景冲突 -->
-<meta name="sy-skip" content="theme" data-sy-theme="1" data-sy-mobile="1" data-sy-home="1" />
+<meta name="sy-skip" content="theme" data-sy-theme="1" data-sy-mobile="1" data-sy-home="1" data-sy-redesign-mobile="1" />
 <script>(function(){try{var t=localStorage.getItem('theme');if(t==='light')document.documentElement.classList.remove('dark');else document.documentElement.classList.add('dark')}catch(e){document.documentElement.classList.add('dark')}})();</script>
 <script src="/analytics.js" defer></script>
 <style>
@@ -241,6 +241,23 @@
   .empty{padding:60px;text-align:center;color:var(--muted)}
   #empty.hidden,#loading.hidden{display:none}
   #empty.flex{display:block}
+  /* 手机端防横向溢出：顶栏精简 + 背景层收敛 */
+  html,body{overflow-x:hidden}
+  @media(max-width:760px){
+    .head-row{gap:8px}
+    .logo{font-size:16px}
+    .logo .moon{font-size:18px}
+    .search{max-width:none}
+    .search input{padding:9px 10px;font-size:13px}
+    .head-actions{gap:5px}
+    .hbtn{height:34px;padding:0 9px;font-size:12px}
+    .hbtn .ic{display:none}
+    #bgCharacter{width:100%!important;opacity:.08!important}
+    .wrap{padding:0 14px}
+  }
+  @media(max-width:420px){
+    #catBtn,#shelfBtn{display:none}
+  }
 
   /* ---------- 抽屉 ---------- */
   .overlay{
