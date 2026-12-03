@@ -13,6 +13,8 @@ rebuild.py — 小说站统一构建入口
   python tools/rebuild.py --skip-books       # 跳过入库，只采集封面 + 重建页面
   python tools/rebuild.py --skip-cover       # 跳过封面采集
   python tools/rebuild.py --books-only       # 只跑入库
+
+上传 TXT 前请单独跑自检：python tools/precheck_txt.py <目录>
 """
 
 import os

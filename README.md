@@ -90,6 +90,13 @@ npx serve .
 
 ## 如何新增 / 修改书籍
 
+> **上传 TXT 前先自检**：`python tools/precheck_txt.py "<待上传目录>"`。
+> 会检查编码（UTF-8/BOM/UTF-16/GB18030）、不可恢复乱码（PUA/U+FFFD 直接判禁止）、
+> 双重编码、章节标记、文件名；有禁止项就不要入库（否则会被当乱码删书）。
+> **推荐编码：UTF-8（带或不带 BOM 均可）**，其次 GB18030/GBK，或带 BOM 的 UTF-16；
+> 无 BOM 的 UTF-16 站点识别不了。章节标题独立成行（如「第1章 标题」），不要写在一行里。
+> 文件名决定书名/作者/分类/封面关键词，建议 `书名_作者：xxx.txt`，且不要写 `custom_cover` 字段。
+>
 > **推荐走统一构建入口**：`python tools/rebuild.py`。
 > 它会依次执行 `build_books.py`（新书入库）→ `auto_cover.py`（给新书按书名采集专属封面）→ `build_book_pages.js`（重建详情页/分类页/sitemap）。
 > 已有的 1388 本已打标记，不会被重复采集；新书字段里**不要**写 `custom_cover`，脚本会自动补。
