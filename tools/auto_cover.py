@@ -9,7 +9,8 @@ auto_cover.py — 按书名从 danryoku 采集专属封面（只处理新书）
      翻译失败或搜不到时，按分类回退到通用关键词，最后再回退到取模图库。
   3. NSFW 过滤：搜索结果文章带 category-nsfw 类目直接跳过；标题/图片 alt 命中敏感词跳过。
   4. 图片裁成 450x600（3:4）JPEG，存到 pcover/book/<id>.jpg，并写回 books.json 的 custom_cover 字段。
-  5. 全程只依赖 Python 标准库 + Pillow（无需 requests），适合本地构建流程调用。
+  5. 采集失败不写标记（保留无字段状态），供定时任务下次重试；成功后才写 custom_cover。
+  6. 全程只依赖 Python 标准库 + Pillow（无需 requests），适合本地构建流程与 GitHub Actions。
 
 用法：
   python tools/auto_cover.py --mark-existing # 首次使用：给存量书打标记（空 custom_cover），之后只采新书
@@ -335,9 +336,9 @@ def main():
             stats['ok'] += 1
             changed += 1
         else:
-            book['custom_cover'] = ''   # 标记已尝试，失败不反复重试；可用 --force 重采
+            # 失败不写标记：保留「无字段」状态，供下次定时任务重试。
+            # 只有采集成功的书才写 custom_cover，避免网络波动导致永久跳过。
             stats[note] = stats.get(note, 0) + 1
-            changed += 1
         if i % 10 == 0:
             save_cache(cache)
 

@@ -1,0 +1,74 @@
+name: 新书封面自动补采
+
+# 新书入库（books.json 变化）→ 自动按书名采集专属封面 → 给新书详情页打封面补丁 → 提交。
+# 定时兜底：每天北京时间 09:30 / 21:30 检查一次，补采之前失败的书。
+# 采集失败的书不写标记，下次会重试；已有封面的书不会重复采集。
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'books.json'
+  schedule:
+    - cron: '30 1 * * *'   # 北京时间 09:30
+    - cron: '30 13 * * *'  # 北京时间 21:30
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-cover
+  cancel-in-progress: false
+
+jobs:
+  cover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Pillow
+        run: pip install Pillow
+
+      - name: 检查待采集新书
+        id: check
+        run: |
+          COUNT=$(python - <<'PY'
+          import json
+          with open('books.json', encoding='utf-8') as f:
+              books = json.load(f)
+          print(sum(1 for b in books if 'custom_cover' not in b))
+          PY
+          )
+          echo "count=$COUNT" >> "$GITHUB_OUTPUT"
+          echo "待采集新书: $COUNT 本"
+
+      - name: 采集封面
+        if: steps.check.outputs.count != '0'
+        run: python tools/auto_cover.py --delay 0.3
+
+      - name: 给新书详情页打封面补丁
+        if: steps.check.outputs.count != '0'
+        run: node tools/patch_detail_covers.js
+
+      - name: 提交变更
+        if: steps.check.outputs.count != '0'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add books.json pcover/book/ book/
+          if git diff --cached --quiet; then
+            echo '无变更，跳过提交'
+          else
+            # [skip ci] 防止本次提交再次触发 workflow 形成循环
+            git commit -m "chore: 自动补采新书封面 [skip ci]"
+            git push
+            echo '已提交并推送，CF Pages 将自动部署'
+          fi
