@@ -16725,5 +16725,17 @@
     "url": "book/lo%E5%A8%98%E5%A5%B3%E5%8F%8B%E5%B8%AE%E6%88%91%E6%8A%8A%E5%A5%B9%E9%97%BA%E8%9C%9C%E9%AA%97%E4%B8%8A%E5%BA%8A.txt",
     "hot": false,
     "custom_cover": ""
+  },
+  {
+    "id": 1504,
+    "title": "端到端测试小说",
+    "author": "",
+    "category": "小说",
+    "cover": "",
+    "intro": "",
+    "type": "txt",
+    "url": "book/%E7%AB%AF%E5%88%B0%E7%AB%AF%E6%B5%8B%E8%AF%95%E5%B0%8F%E8%AF%B4.txt",
+    "hot": false,
+    "custom_cover": "pcover/book/1504.jpg"
   }
 ]
