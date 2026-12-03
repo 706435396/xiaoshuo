@@ -1,9 +1,11 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" class="dark">
 <head>
 <meta name="juicyads-site-verification" content="a57a2d3763d0bc82cc042c5cd227057a" />
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!-- 本页自带完整样式，跳过全局 theme.css / mobile-adapt.css 注入（避免背景与布局冲突） -->
+<meta name="sy-skip" content="theme" data-sy-theme="1" data-sy-mobile="1" />
 <title>大淫侠_作者七分醉 - 佚名 - 在线阅读 | 深夜文库</title>
 <meta name="description" content="大淫侠_作者七分醉，作者佚名，古典武侠类TXT电子书。提供在线阅读、章节目录与正文预览。" />
 <meta name="keywords" content="大淫侠_作者七分醉,佚名,古典武侠,在线阅读,小说,TXT" />
@@ -23,75 +25,274 @@
 <meta name="twitter:description" content="大淫侠_作者七分醉，作者佚名，古典武侠类TXT电子书。提供在线阅读、章节目录与正文预览。" />
 <meta name="twitter:image" content="https://pub-0286f9f1305243479f676d853bc3c827.r2.dev/cover/612.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Book","name":"大淫侠_作者七分醉","author":{"@type":"Person","name":"佚名"},"genre":"古典武侠","bookFormat":"EBook","inLanguage":"zh-CN","url":"https://shenye.72tool.com/book/612","description":"大淫侠_作者七分醉，作者佚名，古典武侠类TXT电子书。提供在线阅读、章节目录与正文预览。","numberOfPages":52}</script>
-<script src="/ads.js" defer></script>
+<script src="/analytics.js" defer></script>
 <style>
-  :root{ --bg:#0d0d0d; --card:#161616; --fg:#e5e5e5; --muted:#9a9a9a; --orange:#ff9500; --line:#262626; }
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8}
-  a{color:var(--orange);text-decoration:none}
-  a:hover{text-decoration:underline}
-  .wrap{max-width:820px;margin:0 auto;padding:24px 18px 60px}
-  .crumb{font-size:13px;color:var(--muted);margin-bottom:18px}
-  h1{font-size:26px;margin:0 0 6px}
-  .sub{color:var(--muted);font-size:14px;margin-bottom:18px}
-  .badge{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:2px 10px;font-size:12px;margin-right:8px;color:#cfcfcf}
-  .btn{display:inline-block;background:var(--orange);color:#111;font-weight:600;padding:12px 26px;border-radius:10px;margin:18px 0;font-size:15px}
-  .block{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:18px 0}
-  .sec-title{font-size:17px;margin:0 0 12px;color:#fff;border-left:3px solid var(--orange);padding-left:10px}
-  .meta-row{font-size:14px;color:var(--muted);margin:4px 0}
-  .meta-row b{color:#ddd;font-weight:600}
-  .intro{font-size:15px;color:#cfcfcf;margin-top:6px}
-  .ch-list{list-style:none;padding:0;margin:0;columns:2;column-gap:24px}
-  .ch-list li{font-size:14px;color:#cfcfcf;padding:3px 0;break-inside:avoid}
-  .ch-no{color:var(--orange);margin-right:4px}
-  .ch-count{font-size:13px;color:var(--muted);margin-top:10px}
-  .preview-text{font-size:15px;color:#d8d8d8;text-indent:2em;white-space:pre-wrap}
-  .rel-list{list-style:none;padding:0;margin:0}
-  .rel-list li{padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
-  .rel-meta{color:var(--muted);font-size:12px}
-  .foot{margin-top:30px;font-size:13px;color:var(--muted);text-align:center}
-  @media(max-width:600px){ .ch-list{columns:1} }
+:root{--bg:#08070f;--bg2:#0d0b1a;--surface:rgba(20,17,38,.72);--surface-2:rgba(28,24,50,.82);--surface-solid:#141124;--line:rgba(148,120,255,.18);--line-hi:rgba(148,120,255,.45);--text:#ece9ff;--text-2:#bfb9e0;--muted:#8b85ad;--orange:#ff9500;--orange-2:#ffb84d;--violet:#a78bfa;--cyan:#22d3ee;--pink:#f472b6;--green:#34d399;--glow:0 0 22px rgba(167,139,250,.20);--radius:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);min-height:100vh;line-height:1.5;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-3;background:radial-gradient(1px 1px at 12% 18%,rgba(255,255,255,.55),transparent),radial-gradient(1px 1px at 34% 72%,rgba(199,210,254,.45),transparent),radial-gradient(1.5px 1.5px at 58% 32%,rgba(34,211,238,.5),transparent),radial-gradient(ellipse 78% 52% at 8% -8%,rgba(107,52,205,.30),transparent 62%),radial-gradient(ellipse 68% 48% at 92% 2%,rgba(14,116,164,.20),transparent 58%),linear-gradient(180deg,#08070f,#0d0b1a 55%,#08070f)}
+body::after{content:"";position:fixed;top:0;left:0;right:0;height:2px;z-index:120;pointer-events:none;background:linear-gradient(90deg,transparent,rgba(167,139,250,.85),rgba(34,211,238,.85),rgba(240,171,252,.85),transparent);box-shadow:0 0 14px rgba(167,139,250,.55)}
+#bgCharacter{position:fixed;inset:0 0 0 auto;width:62%;z-index:-2;pointer-events:none;background-image:url('/bg-character.jpg');background-repeat:no-repeat;background-position:right top;background-size:cover;opacity:.16;transition:opacity .35s ease,width .35s ease;-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.25) 38%,rgba(0,0,0,.75) 100%);mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.25) 38%,rgba(0,0,0,.75) 100%)}
+body[data-bg="off"] #bgCharacter{opacity:0}
+body[data-bg="full"] #bgCharacter{width:100%;opacity:.5;-webkit-mask-image:none;mask-image:none}
+a{color:var(--violet);text-decoration:none}
+button,input{font-family:inherit}
+button{cursor:pointer;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:80;background:linear-gradient(90deg,rgba(9,7,20,.94),rgba(19,14,40,.92));border-bottom:1px solid var(--line);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 8px 30px rgba(0,0,0,.45),inset 0 -1px 0 rgba(167,139,250,.12)}
+.head-row{height:64px;display:flex;align-items:center;gap:18px}
+.logo{display:flex;align-items:center;gap:8px;flex-shrink:0;font-size:19px;font-weight:800;letter-spacing:.5px;color:var(--orange);text-shadow:0 0 16px rgba(255,149,0,.35);white-space:nowrap}
+.logo .moon{font-size:22px}
+.search{flex:1;max-width:620px;margin:0 auto;position:relative;display:flex;align-items:center;background:rgba(7,6,16,.85);border:1px solid var(--line);border-radius:12px;transition:border-color .2s,box-shadow .2s}
+.search:focus-within{border-color:var(--line-hi);box-shadow:0 0 0 3px rgba(167,139,250,.12)}
+.search input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:var(--text);padding:11px 14px;font-size:14px}
+.search input::placeholder{color:#6f6a8c}
+.search button{margin:4px;width:38px;height:36px;border:0;border-radius:9px;background:linear-gradient(135deg,var(--orange),var(--orange-2));color:#1a1206;font-size:16px;font-weight:700}
+.head-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.hbtn{display:flex;align-items:center;gap:6px;height:38px;padding:0 13px;background:rgba(148,120,255,.08);border:1px solid var(--line);border-radius:10px;color:var(--text-2);font-size:13px;font-weight:600;transition:.2s;white-space:nowrap}
+.hbtn:hover{background:rgba(148,120,255,.16);border-color:var(--line-hi);color:var(--text)}
+.hbtn.primary{background:linear-gradient(135deg,rgba(255,149,0,.18),rgba(255,149,0,.08));border-color:rgba(255,149,0,.35);color:var(--orange-2)}
+.nav-row{display:flex;flex-direction:column;border-top:1px solid rgba(148,120,255,.08);padding-top:3px}
+.cat-row{display:flex;align-items:center;gap:10px;padding:5px 0 8px;border-bottom:1px solid rgba(148,120,255,.12)}
+.cat-strip{flex:1;display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;padding:3px 0;-webkit-mask-image:linear-gradient(90deg,#000 94%,transparent);mask-image:linear-gradient(90deg,#000 94%,transparent)}
+.cat-strip::-webkit-scrollbar{display:none}
+.chip{padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(148,120,255,.05);color:var(--text-2);font-size:12.5px;white-space:nowrap;transition:.2s}
+.chip.on{background:linear-gradient(135deg,rgba(167,139,250,.28),rgba(34,211,238,.16));border-color:var(--line-hi);color:#fff}
+.chan-row{display:flex;align-items:center;height:44px;gap:4px}
+.channels{display:flex;gap:8px}
+.chan{padding:7px 20px;border:0;border-radius:9px;background:transparent;color:var(--muted);font-size:15px;font-weight:700;position:relative}
+.chan.on{color:var(--orange-2);background:rgba(255,149,0,.10)}
+.chan.on::after{content:"";position:absolute;left:20px;right:20px;bottom:-2px;height:2px;border-radius:2px;background:var(--orange);box-shadow:0 0 10px var(--orange)}
+main{padding:24px 0 60px}
+.crumb{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted);margin-bottom:20px;flex-wrap:wrap}
+.crumb a{color:var(--muted)}
+.crumb a:hover{color:var(--cyan)}
+.crumb .sep{opacity:.5}
+.book-hero{display:grid;grid-template-columns:200px 1fr;gap:30px;padding:28px;border-radius:20px;background:var(--surface);border:1px solid var(--line);backdrop-filter:blur(16px);box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 18px 44px rgba(0,0,0,.45);margin-bottom:24px}
+@media(max-width:760px){.book-hero{grid-template-columns:1fr;gap:18px;padding:20px}}
+.cover{position:relative;aspect-ratio:3/4;border-radius:14px;overflow:hidden;background:linear-gradient(155deg,#2b1b4d 0%,#1a2a4d 45%,#3d1f3a 100%);border:1px solid var(--line-hi);box-shadow:0 12px 30px rgba(0,0,0,.5),var(--glow);display:flex;flex-direction:column;justify-content:flex-end;padding:18px}
+.cover::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,rgba(167,139,250,.35),transparent 55%),radial-gradient(circle at 80% 80%,rgba(34,211,238,.22),transparent 55%)}
+.cover .ct{position:relative;font-size:17px;font-weight:900;line-height:1.35;letter-spacing:.5px;text-shadow:0 2px 12px rgba(0,0,0,.7);display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.cover .cb{position:relative;font-size:11px;color:var(--text-2);margin-top:8px;opacity:.85}
+.cover .crown{position:absolute;top:14px;left:14px;font-size:11px;font-weight:800;color:var(--orange-2);padding:3px 8px;border-radius:6px;background:rgba(255,149,0,.15);border:1px solid rgba(255,149,0,.35)}
+.info h1{font-size:28px;font-weight:900;line-height:1.3;margin-bottom:12px;letter-spacing:.3px}
+.labels{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:18px}
+.lb{font-size:11px;font-weight:800;color:#fff;padding:3px 9px;border-radius:6px;letter-spacing:.3px}
+.lb.txt{background:linear-gradient(135deg,#0284c7,#0369a1)}
+.lb.cat{background:rgba(167,139,250,.16);color:var(--text-2);border:1px solid var(--line)}
+.lb.free{background:linear-gradient(135deg,#10b981,#059669)}
+.lb.done{background:rgba(148,120,255,.2);color:var(--text-2);border:1px solid var(--line)}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 20px;margin-bottom:18px}
+@media(max-width:520px){.facts{grid-template-columns:1fr}}
+.fact{font-size:13px;color:var(--muted);display:flex;align-items:center;gap:6px}
+.fact b{color:var(--text-2);font-weight:600}
+.fact .orange{color:var(--orange-2)}
+.intro{padding:14px 16px;margin-bottom:20px;border-radius:12px;background:rgba(7,6,16,.5);border:1px solid var(--line);font-size:13.5px;color:var(--text-2);line-height:1.85}
+.intro .ilabel{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:800;color:var(--cyan);margin-bottom:6px}
+.intro .ilabel::before{content:"✦"}
+.intro .auto{color:var(--muted);font-size:11px;margin-left:8px}
+.cta-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.btn-read{display:inline-flex;align-items:center;gap:10px;padding:13px 30px;border:0;border-radius:12px;font-size:15px;font-weight:800;color:#1a1206;background:linear-gradient(135deg,var(--orange),var(--orange-2));box-shadow:0 8px 24px rgba(255,149,0,.28);transition:.2s}
+.btn-read:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(255,149,0,.4)}
+.btn-fav{display:inline-flex;align-items:center;gap:7px;padding:12px 18px;border-radius:12px;background:rgba(148,120,255,.08);border:1px solid var(--line);color:var(--text-2);font-size:13.5px;font-weight:700;transition:.2s}
+.btn-fav:hover{border-color:var(--line-hi);color:var(--text)}
+.btn-fav.on{color:#fff;background:linear-gradient(135deg,#f43f5e,#e11d48);border-color:transparent}
+.rating{display:flex;align-items:center;gap:6px;margin-left:auto;font-size:12px;color:var(--muted)}
+.rating .stars{color:#fbbf24;font-size:16px;letter-spacing:2px;cursor:pointer}
+.rating .stars span.dim{color:#3f3a56}
+.ad-slot{margin:16px 0;text-align:center;min-height:1px}
+.catalog{border-radius:18px;background:var(--surface);border:1px solid var(--line);backdrop-filter:blur(14px);box-shadow:inset 0 1px 0 rgba(255,255,255,.04),0 14px 36px rgba(0,0,0,.4);padding:24px;margin-bottom:24px}
+.cat-head{display:flex;align-items:center;gap:12px;margin-bottom:20px;flex-wrap:wrap}
+.cat-head h2{font-size:19px;font-weight:800;display:flex;align-items:center;gap:9px}
+.cat-head h2::before{content:"";width:4px;height:18px;border-radius:2px;background:var(--orange);box-shadow:0 0 12px var(--orange)}
+.cat-head .count{font-size:12px;color:var(--muted)}
+.cat-tools{margin-left:auto;display:flex;gap:8px;align-items:center}
+.cat-search{width:180px;padding:8px 12px;border-radius:9px;background:rgba(7,6,16,.7);border:1px solid var(--line);color:var(--text);font-size:12.5px;outline:0}
+.cat-search:focus{border-color:var(--line-hi)}
+.cat-sort{padding:8px 12px;border-radius:9px;background:rgba(148,120,255,.08);border:1px solid var(--line);color:var(--text-2);font-size:12.5px}
+.ch-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px 14px}
+@media(max-width:960px){.ch-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.ch-grid{grid-template-columns:1fr}.cat-search{width:120px}}
+.ch{display:flex;align-items:center;gap:9px;padding:9px 11px;border-radius:9px;background:rgba(148,120,255,.045);border:1px solid rgba(148,120,255,.1);font-size:13px;color:var(--text-2);transition:.18s}
+.ch:hover{background:rgba(167,139,250,.14);border-color:var(--line-hi);color:#fff;transform:translateX(2px)}
+.ch .no{color:var(--muted);font-size:11px;min-width:22px;text-align:right}
+.ch .t{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ch.read{color:var(--muted)}
+.ch.read .t{text-decoration:line-through;opacity:.6}
+.ch.progress{border-color:rgba(255,149,0,.45);background:rgba(255,149,0,.08);color:var(--orange-2)}
+.ch .now{font-size:10px;font-weight:800;color:var(--orange-2);padding:1px 6px;border-radius:5px;background:rgba(255,149,0,.15)}
+.prev-box{border-radius:16px;background:var(--surface);border:1px solid var(--line);padding:20px 22px;margin-bottom:24px}
+.prev-box h2{font-size:17px;font-weight:800;margin-bottom:12px;display:flex;align-items:center;gap:9px}
+.prev-box h2::before{content:"";width:4px;height:16px;border-radius:2px;background:var(--cyan)}
+.prev-text{font-size:14px;color:var(--text-2);line-height:1.95;text-indent:2em;white-space:pre-wrap;max-height:260px;overflow:hidden}
+.rel-head{display:flex;align-items:baseline;gap:12px;margin:8px 0 16px}
+.rel-head h2{font-size:18px;font-weight:800}
+.rel-head .line{flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+.rel-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:960px){.rel-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.rel-grid{grid-template-columns:1fr}}
+.rel{display:block;padding:16px 16px 14px;border-radius:14px;background:var(--surface);border:1px solid var(--line);transition:.2s}
+.rel:hover{transform:translateY(-3px);border-color:var(--line-hi);box-shadow:var(--glow)}
+.rel .lb{margin-bottom:9px;display:inline-block}
+.rel h3{font-size:14.5px;font-weight:700;line-height:1.45;margin-bottom:11px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.rel .m{font-size:11px;color:var(--muted);display:flex;gap:10px}
+.blk{border-radius:16px;background:var(--surface);border:1px solid var(--line);padding:20px 22px;margin-bottom:24px}
+.blk h2{font-size:17px;font-weight:800;margin-bottom:12px;display:flex;align-items:center;gap:9px}
+.blk h2::before{content:"";width:4px;height:16px;border-radius:2px;background:var(--violet)}
+.blk ul{list-style:none}
+.blk li{padding:6px 0;border-bottom:1px solid var(--line);font-size:13.5px}
+.blk li:last-child{border-bottom:0}
+.blk .meta{color:var(--muted);font-size:12px}
+footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:var(--muted);font-size:12px}
+footer .q{color:var(--orange-2);font-size:14px;margin-bottom:8px}
+footer a{color:var(--muted);margin:0 6px}
+footer a:hover{color:var(--cyan)}
+.bg-toggle{position:fixed;right:18px;bottom:18px;z-index:70;display:flex;gap:6px;background:rgba(12,10,26,.9);border:1px solid var(--line);border-radius:12px;padding:7px;backdrop-filter:blur(10px);box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.bg-toggle button{padding:6px 11px;border:0;border-radius:8px;background:transparent;color:var(--muted);font-size:12px;font-weight:600}
+.bg-toggle button.on{background:linear-gradient(135deg,rgba(167,139,250,.3),rgba(34,211,238,.2));color:#fff}
+.layout-note{position:fixed;left:18px;bottom:18px;z-index:70;font-size:11px;color:var(--muted);background:rgba(12,10,26,.8);border:1px solid var(--line);border-radius:8px;padding:7px 11px;backdrop-filter:blur(8px)}
+@media(max-width:640px){.layout-note{display:none}}
 </style>
 </head>
-<body>
-<div class="wrap">
-  <div class="crumb"><a href="../">深夜文库</a> &gt; <a href="../category/gudian">古典武侠</a> &gt; <span>大淫侠_作者七分醉</span></div>
-
-  <h1>大淫侠_作者七分醉</h1>
-  <div class="sub">
-    <span class="badge">TXT</span>
-    <span class="badge">古典武侠</span>
-    <span class="badge" style="color:#5ad48a;border-color:#2c7a4b">全本免费</span>
-    
+<body data-bg="soft">
+<div id="bgCharacter"></div>
+<header>
+  <div class="wrap">
+    <div class="head-row">
+      <a href="/" class="logo"><span class="moon">🌙</span>深夜文库</a>
+      <form class="search" id="searchForm" action="/" method="get">
+        <input id="q" name="q" type="search" placeholder="搜索书名 / 作者 / 分类" />
+        <button type="submit" title="搜索">🔍</button>
+      </form>
+      <div class="head-actions">
+        <a class="hbtn" href="/">☰ 分类</a>
+        <a class="hbtn" href="/">📚 书架</a>
+        <a class="hbtn primary" href="/">👤 登录</a>
+      </div>
+    </div>
+    <div class="nav-row">
+      <div class="cat-row"><div class="cat-strip" id="catStrip"></div></div>
+      <div class="chan-row"><div class="channels">
+        <a class="chan on" href="/">推荐</a><a class="chan" href="/">最热</a><a class="chan" href="/">最新</a>
+      </div></div>
+    </div>
   </div>
+</header>
+<main class="wrap">
+  <div class="crumb"><a href="/">深夜文库</a><span class="sep">›</span><a href="/category/gudian">古典武侠</a><span class="sep">›</span><span>大淫侠_作者七分醉</span></div>
+  <div id="catStripData" data-cats="[&quot;都市激情&quot;,&quot;真实体验&quot;,&quot;人妻熟女&quot;,&quot;经验故事&quot;,&quot;古典武侠&quot;,&quot;校园之恋&quot;,&quot;家庭乱伦&quot;,&quot;猎奇另类&quot;]" data-cur="古典武侠" style="display:none"></div>
 
-  <div class="meta-row"><b>作者：</b>佚名</div>
-  <div class="meta-row"><b>分类：</b>古典武侠</div>
-  <div class="meta-row"><b>格式：</b>TXT</div>
-  <div class="meta-row"><b>状态：</b><span style="color:var(--orange)">已完结</span> <b style="margin-left:12px">字数：</b>121.7 万字 <b style="margin-left:12px">章节：</b>207 章 <b style="margin-left:12px">更新：</b>2024-09-13</div>
-  <div class="meta-row"><b>主要人物：</b>本书主要角色及人物关系详见正文（由作者原创塑造）</div>
-  
-
-  <div data-ad-slot="content-top" style="margin:14px 0;text-align:center"></div>
-  <a class="btn" href="../read?id=612&amp;u=book%2F%25E5%25A4%25A7%25E6%25B7%25AB%25E4%25BE%25A0_%25E4%25BD%259C%25E8%2580%2585%25E4%25B8%2583%25E5%2588%2586%25E9%2586%2589.txt&amp;t=%E5%A4%A7%E6%B7%AB%E4%BE%A0_%E4%BD%9C%E8%80%85%E4%B8%83%E5%88%86%E9%86%89">▶ 开始阅读</a>
-  <p class="meta-row">TXT 格式，已自动切分章节，支持逐章阅读、进度记忆。</p>
-
-  <section class="block"><h2 class="sec-title">章节目录</h2><ul class="ch-list"><li><span class="ch-no">1.</span> <a href="https://shenye.72tool.com/chapter/612/1">正文</a></li><li><span class="ch-no">2.</span> <a href="https://shenye.72tool.com/chapter/612/2">第01章：少年齐飞</a></li><li><span class="ch-no">3.</span> <a href="https://shenye.72tool.com/chapter/612/3">第02章：师娘</a></li><li><span class="ch-no">4.</span> <a href="https://shenye.72tool.com/chapter/612/4">第03章：洗澡</a></li><li><span class="ch-no">5.</span> <a href="https://shenye.72tool.com/chapter/612/5">第04章：丝袜</a></li><li><span class="ch-no">6.</span> <a href="https://shenye.72tool.com/chapter/612/6">第05章：迷烟</a></li><li><span class="ch-no">7.</span> <a href="https://shenye.72tool.com/chapter/612/7">第06章：鸡汤</a></li><li><span class="ch-no">8.</span> <a href="https://shenye.72tool.com/chapter/612/8">第07章：搓澡</a></li><li><span class="ch-no">9.</span> <a href="https://shenye.72tool.com/chapter/612/9">第08章：访客</a></li><li><span class="ch-no">10.</span> <a href="https://shenye.72tool.com/chapter/612/10">第09章：纵情</a></li><li><span class="ch-no">11.</span> <a href="https://shenye.72tool.com/chapter/612/11">第10章：同床</a></li><li><span class="ch-no">12.</span> <a href="https://shenye.72tool.com/chapter/612/12">第11章：合欢</a></li><li><span class="ch-no">13.</span> <a href="https://shenye.72tool.com/chapter/612/13">第12章：缘起</a></li><li><span class="ch-no">14.</span> <a href="https://shenye.72tool.com/chapter/612/14">第13章：下山</a></li><li><span class="ch-no">15.</span> <a href="https://shenye.72tool.com/chapter/612/15">第14章：山庄</a></li><li><span class="ch-no">16.</span> <a href="https://shenye.72tool.com/chapter/612/16">第15章：贾府</a></li><li><span class="ch-no">17.</span> <a href="https://shenye.72tool.com/chapter/612/17">第16章：夜色</a></li><li><span class="ch-no">18.</span> <a href="https://shenye.72tool.com/chapter/612/18">第17章：媚儿</a></li><li><span class="ch-no">19.</span> <a href="https://shenye.72tool.com/chapter/612/19">第18章：局面</a></li><li><span class="ch-no">20.</span> <a href="https://shenye.72tool.com/chapter/612/20">第19章：离手剑</a></li><li><span class="ch-no">21.</span> <a href="https://shenye.72tool.com/chapter/612/21">第20章：冷美人</a></li><li><span class="ch-no">22.</span> <a href="https://shenye.72tool.com/chapter/612/22">第21章：九千岁</a></li><li><span class="ch-no">23.</span> <a href="https://shenye.72tool.com/chapter/612/23">第22章：血战长街</a></li><li><span class="ch-no">24.</span> <a href="https://shenye.72tool.com/chapter/612/24">第23章脱身“大家小心，他要拼命了！”贾跃提醒了一句，缓缓后退。</a></li><li><span class="ch-no">25.</span> <a href="https://shenye.72tool.com/chapter/612/25">第24章：千层蜜雪</a></li><li><span class="ch-no">26.</span> <a href="https://shenye.72tool.com/chapter/612/26">第25章：中秋</a></li><li><span class="ch-no">27.</span> <a href="https://shenye.72tool.com/chapter/612/27">第26章：土炕</a></li><li><span class="ch-no">28.</span> <a href="https://shenye.72tool.com/chapter/612/28">第27章：春三月</a></li><li><span class="ch-no">29.</span> <a href="https://shenye.72tool.com/chapter/612/29">第28章：夜袭</a></li><li><span class="ch-no">30.</span> <a href="https://shenye.72tool.com/chapter/612/30">第29章：姐姐</a></li><li><span class="ch-no">31.</span> <a href="https://shenye.72tool.com/chapter/612/31">第30章：五仙教主</a></li><li><span class="ch-no">32.</span> <a href="https://shenye.72tool.com/chapter/612/32">第31章：药浴</a></li><li><span class="ch-no">33.</span> <a href="https://shenye.72tool.com/chapter/612/33">第32章：黑白妖使</a></li><li><span class="ch-no">34.</span> <a href="https://shenye.72tool.com/chapter/612/34">第33章：阴阳教</a></li><li><span class="ch-no">35.</span> <a href="https://shenye.72tool.com/chapter/612/35">第34章：冷舒雪</a></li><li><span class="ch-no">36.</span> <a href="https://shenye.72tool.com/chapter/612/36">第35章：地牢</a></li><li><span class="ch-no">37.</span> <a href="https://shenye.72tool.com/chapter/612/37">第36章阴阳散齐飞连忙再度冲入地牢，进去之后松了口气，只见顾引章正用盘龙剑将地牢</a></li><li><span class="ch-no">38.</span> <a href="https://shenye.72tool.com/chapter/612/38">第37章：杀叛徒</a></li><li><span class="ch-no">39.</span> <a href="https://shenye.72tool.com/chapter/612/39">第38章：大战妖夜</a></li><li><span class="ch-no">40.</span> <a href="https://shenye.72tool.com/chapter/612/40">第39章：落崖</a></li><li><span class="ch-no">41.</span> <a href="https://shenye.72tool.com/chapter/612/41">第40章原始欲望当晚，齐飞、顾引章和黎慧语三人在火堆旁入睡，直至第二天上午才醒来</a></li><li><span class="ch-no">42.</span> <a href="https://shenye.72tool.com/chapter/612/42">第41章：重见天日</a></li><li><span class="ch-no">43.</span> <a href="https://shenye.72tool.com/chapter/612/43">第42章：得救</a></li><li><span class="ch-no">44.</span> <a href="https://shenye.72tool.com/chapter/612/44">第43章：洞房</a></li><li><span class="ch-no">45.</span> <a href="https://shenye.72tool.com/chapter/612/45">第44章：阉贼</a></li><li><span class="ch-no">46.</span> <a href="https://shenye.72tool.com/chapter/612/46">第45章：沈香香</a></li><li><span class="ch-no">47.</span> <a href="https://shenye.72tool.com/chapter/612/47">第46章：深谷幽香</a></li><li><span class="ch-no">48.</span> <a href="https://shenye.72tool.com/chapter/612/48">第47章：偶遇</a></li><li><span class="ch-no">49.</span> <a href="https://shenye.72tool.com/chapter/612/49">第48章：女帝</a></li><li><span class="ch-no">50.</span> <a href="https://shenye.72tool.com/chapter/612/50">第49章：舌浴</a></li><li><span class="ch-no">51.</span> <a href="https://shenye.72tool.com/chapter/612/51">第50章：九层蜜雪</a></li><li><span class="ch-no">52.</span> <a href="https://shenye.72tool.com/chapter/612/52">第51章共枕眠风里瑶见状，连忙喊道：“绕指柔——”</a></li><li><span class="ch-no">53.</span> <a href="https://shenye.72tool.com/chapter/612/53">第52章：茶水</a></li><li><span class="ch-no">54.</span> <a href="https://shenye.72tool.com/chapter/612/54">第54章：武林大会</a></li><li><span class="ch-no">55.</span> <a href="https://shenye.72tool.com/chapter/612/55">第56章：潜入皇宫</a></li><li><span class="ch-no">56.</span> <a href="https://shenye.72tool.com/chapter/612/56">第58章神功初成花震北继续道：“我们花家历代先辈虽然都很出色，却都不如老夫，为父</a></li><li><span class="ch-no">57.</span> <a href="https://shenye.72tool.com/chapter/612/57">第59章：花王陨落</a></li><li><span class="ch-no">58.</span> <a href="https://shenye.72tool.com/chapter/612/58">第60章各显神通一旁的花玉书看见齐飞如此神勇，不由两眼发呆，随即一阵欣喜，转身就</a></li><li><span class="ch-no">59.</span> <a href="https://shenye.72tool.com/chapter/612/59">第61章：大闹皇宫（上）</a></li><li><span class="ch-no">60.</span> <a href="https://shenye.72tool.com/chapter/612/60">第62章：大闹皇宫（中）</a></li><li><span class="ch-no">61.</span> <a href="https://shenye.72tool.com/chapter/612/61">第63章：大闹皇宫（下）</a></li><li><span class="ch-no">62.</span> <a href="https://shenye.72tool.com/chapter/612/62">第64章：茶棚</a></li><li><span class="ch-no">63.</span> <a href="https://shenye.72tool.com/chapter/612/63">第65章：重逢</a></li><li><span class="ch-no">64.</span> <a href="https://shenye.72tool.com/chapter/612/64">第66章：“刀尊”叶红衣</a></li><li><span class="ch-no">65.</span> <a href="https://shenye.72tool.com/chapter/612/65">第67章：双修</a></li><li><span class="ch-no">66.</span> <a href="https://shenye.72tool.com/chapter/612/66">第68章：会谈</a></li><li><span class="ch-no">67.</span> <a href="https://shenye.72tool.com/chapter/612/67">第69章：结盟</a></li><li><span class="ch-no">68.</span> <a href="https://shenye.72tool.com/chapter/612/68">第70章：圣水</a></li><li><span class="ch-no">69.</span> <a href="https://shenye.72tool.com/chapter/612/69">第71章：石岗山寨</a></li><li><span class="ch-no">70.</span> <a href="https://shenye.72tool.com/chapter/612/70">第72章：反客为主</a></li><li><span class="ch-no">71.</span> <a href="https://shenye.72tool.com/chapter/612/71">第73章：审问</a></li><li><span class="ch-no">72.</span> <a href="https://shenye.72tool.com/chapter/612/72">第74章：劫狱</a></li><li><span class="ch-no">73.</span> <a href="https://shenye.72tool.com/chapter/612/73">第75章：大杀四方</a></li><li><span class="ch-no">74.</span> <a href="https://shenye.72tool.com/chapter/612/74">第76章：合欢</a></li><li><span class="ch-no">75.</span> <a href="https://shenye.72tool.com/chapter/612/75">第77章你绿我？天亮之后，一男五女六人离开客栈，在风州城吃了早点，是猪肉馅的大包</a></li><li><span class="ch-no">76.</span> <a href="https://shenye.72tool.com/chapter/612/76">第78章：齐人之福</a></li><li><span class="ch-no">77.</span> <a href="https://shenye.72tool.com/chapter/612/77">第79章：花海欢愉</a></li><li><span class="ch-no">78.</span> <a href="https://shenye.72tool.com/chapter/612/78">第80章：出发</a></li><li><span class="ch-no">79.</span> <a href="https://shenye.72tool.com/chapter/612/79">第81章：武林盛会</a></li><li><span class="ch-no">80.</span> <a href="https://shenye.72tool.com/chapter/612/80">第83章：叶红衣VS白西风</a></li><li><span class="ch-no">81.</span> <a href="https://shenye.72tool.com/chapter/612/81">第84章：巅峰对决</a></li><li><span class="ch-no">82.</span> <a href="https://shenye.72tool.com/chapter/612/82">第85章：惨烈之战</a></li><li><span class="ch-no">83.</span> <a href="https://shenye.72tool.com/chapter/612/83">第86章：四大宗师</a></li><li><span class="ch-no">84.</span> <a href="https://shenye.72tool.com/chapter/612/84">第87章：临终传功</a></li><li><span class="ch-no">85.</span> <a href="https://shenye.72tool.com/chapter/612/85">第88章：尘埃落定</a></li><li><span class="ch-no">86.</span> <a href="https://shenye.72tool.com/chapter/612/86">第90章：点苍风情</a></li><li><span class="ch-no">87.</span> <a href="https://shenye.72tool.com/chapter/612/87">第91章：催乳汤</a></li><li><span class="ch-no">88.</span> <a href="https://shenye.72tool.com/chapter/612/88">第93章：悠悠我心</a></li><li><span class="ch-no">89.</span> <a href="https://shenye.72tool.com/chapter/612/89">第94章：平定匪患</a></li><li><span class="ch-no">90.</span> <a href="https://shenye.72tool.com/chapter/612/90">第95章：再入大乾</a></li><li><span class="ch-no">91.</span> <a href="https://shenye.72tool.com/chapter/612/91">第96章：姜元公</a></li><li><span class="ch-no">92.</span> <a href="https://shenye.72tool.com/chapter/612/92">第97章少岳七真见到这一幕，掌柜的和店小二都有些不知所措，他们没想到还有人敢在大</a></li><li><span class="ch-no">93.</span> <a href="https://shenye.72tool.com/chapter/612/93">第98章：野合</a></li><li><span class="ch-no">94.</span> <a href="https://shenye.72tool.com/chapter/612/94">第99章：群英汇聚（上）</a></li><li><span class="ch-no">95.</span> <a href="https://shenye.72tool.com/chapter/612/95">第100章：群英汇聚（下）</a></li><li><span class="ch-no">96.</span> <a href="https://shenye.72tool.com/chapter/612/96">第101章：比武招亲</a></li><li><span class="ch-no">97.</span> <a href="https://shenye.72tool.com/chapter/612/97">第102章：无为道卷</a></li><li><span class="ch-no">98.</span> <a href="https://shenye.72tool.com/chapter/612/98">第103章：年轻翘楚</a></li><li><span class="ch-no">99.</span> <a href="https://shenye.72tool.com/chapter/612/99">第104章：技惊四座</a></li><li><span class="ch-no">100.</span> <a href="https://shenye.72tool.com/chapter/612/100">第105章：惊闻变故</a></li><li><span class="ch-no">101.</span> <a href="https://shenye.72tool.com/chapter/612/101">第106章：散去</a></li><li><span class="ch-no">102.</span> <a href="https://shenye.72tool.com/chapter/612/102">第107章：阴谋</a></li><li><span class="ch-no">103.</span> <a href="https://shenye.72tool.com/chapter/612/103">第108章：栽赃</a></li><li><span class="ch-no">104.</span> <a href="https://shenye.72tool.com/chapter/612/104">第109章：大事不妙</a></li><li><span class="ch-no">105.</span> <a href="https://shenye.72tool.com/chapter/612/105">第110章：讨伐</a></li><li><span class="ch-no">106.</span> <a href="https://shenye.72tool.com/chapter/612/106">第111章：以力服人</a></li><li><span class="ch-no">107.</span> <a href="https://shenye.72tool.com/chapter/612/107">第112章：夜黑风高</a></li><li><span class="ch-no">108.</span> <a href="https://shenye.72tool.com/chapter/612/108">第113章：武林公敌</a></li><li><span class="ch-no">109.</span> <a href="https://shenye.72tool.com/chapter/612/109">第114章：共度春宵</a></li><li><span class="ch-no">110.</span> <a href="https://shenye.72tool.com/chapter/612/110">第115章：夜袭</a></li><li><span class="ch-no">111.</span> <a href="https://shenye.72tool.com/chapter/612/111">第116章：神秘女子</a></li><li><span class="ch-no">112.</span> <a href="https://shenye.72tool.com/chapter/612/112">第117章：淫辱</a></li><li><span class="ch-no">113.</span> <a href="https://shenye.72tool.com/chapter/612/113">第118章：追入皇宫</a></li><li><span class="ch-no">114.</span> <a href="https://shenye.72tool.com/chapter/612/114">第119章：大发淫威</a></li><li><span class="ch-no">115.</span> <a href="https://shenye.72tool.com/chapter/612/115">第120章：全身而退</a></li><li><span class="ch-no">116.</span> <a href="https://shenye.72tool.com/chapter/612/116">第121章：凯歌归来</a></li><li><span class="ch-no">117.</span> <a href="https://shenye.72tool.com/chapter/612/117">第122章：听竹苑</a></li><li><span class="ch-no">118.</span> <a href="https://shenye.72tool.com/chapter/612/118">第123章：月诞日</a></li><li><span class="ch-no">119.</span> <a href="https://shenye.72tool.com/chapter/612/119">第04章</a></li><li><span class="ch-no">120.</span> <a href="https://shenye.72tool.com/chapter/612/120">第124章：锻炼阳具</a></li></ul><p class="ch-count">仅显示前 120 章，全文共 207 章。</p></section>
-  <section class="block"><h2 class="sec-title">正文预览</h2><div class="preview-text">锘跨敱TG 鎴愪汉灏忚 棰戦亾 鏁寸悊 鈥斺€斺€斺€� t.me/xiaoshuoyellow 浣滆€咃細涓冨垎閱� 灏戝勾淇偧绁炲姛锛岃笍鍏ユ睙婀栵紝澶ч椆姝︽灄锛屽媷闂瓟绐燂紒鍦ㄦ杩囩▼涓紝涓庝竴浼楃孩棰滅煡宸辩粨涓嬩簡涓嶈В涔嬬紭銆傛俯濠夌殑甯堝锛屾竻绾殑甯堝锛屽Ι濯氱殑榄斿コ锛屽喎鑹崇殑濂充緺锛岀澘鏅虹殑鍏富锛岄珮鍐风殑濂冲笣锛屽湥娲佺殑涓婂＋鈥︹€﹀崈濞囩櫨濯氾紝涓颁钩鑲ヨ噣锛岄厭姹犺倝鏋楋紝娣贡澶╀笅锛佽劚鍏夎。鏈嶏紝璧よ８鐨勬槸鑲変綋锛屾彮寮€闈㈠叿锛屾毚闇茬殑鏄汉鎬э紒涔惧潳澶ч檰锛岃皝涓绘矇娴紵 绗竴鍗蜂含鍩庨浜� 绗�01绔狅細灏戝勾榻愰 鐐硅媿娲句綅浜庣偣鑻嶅北涓紝鍦ㄥぇ涔剧帇鏈濆拰鍧ゅ浗浜ょ晫涔嬪湴锛岃繖閲岄鏅嫭绉€锛屽洓瀛ｅ父闈掞紝鏄吇鐢熼伩鏆戠殑鑳滃湴銆� 姹熸箹浼犻椈锛屽湪涓夌櫨澶氬勾鍓嶏紝鏈夊ぉ缃′笁鍗佸叚銆佸湴鐓炰竷鍗佷簩锛屼竴鍏变竴鐧惧崟鍏釜榄斿ご锛岄€冨嚭浠欑晫锛岃繘鍏ヤ汉闂达紝绁镐贡澶╀笅銆� 鑷偅鏃惰捣锛屾湰鏉ュぇ涓€缁熺殑涔惧潳澶ч檰琚墦鏁ｄ负澶氫釜鍥藉害锛屽叾涓渶涓哄己澶х殑涓や釜鍥藉害锛屼究鏄咕鏈濆拰鍧ゅ浗锛屽墠鑰呭琛岀敺灏婂コ鍗戯紝鍚庤€呭磭灏氬コ鏉冧箣閬撱€� 涔熷氨鏄湪閭ｄ釜鏃跺€欙紝涓€浠ｅぇ渚犳潕鏃犳瀬褰掗殣灞辨灄锛屼簬鐐硅媿灞卞垱绔嬬偣鑻嶆淳锛屽苟绔嬩笅瑙勭煩锛屼笉璁╅棬浜哄紵瀛愬弬涓庣帇鏈濅箣浜夈€傜偣鑻嶆淳浼犳壙鑷充粖宸叉湁涓夌櫨澶氬勾浜嗭紝鍒板浠婃槸绗叚浠ｆ帉闂紝绗竷浠ｅ紵瀛愶紝浣嶅垪姝︽灄涔濆ぇ闂ㄦ淳涔嬩竴锛屽湪姹熸箹涓婇鍏峰▉鏈涳紝鍗犳嵁鐫€涓€甯箣鍦般€� 澶忔棩鐐庣値锛岀儓鏃ョ収鍦ㄧ偣鑻嶅北涓婏紝楦熼福澹板搷涓笉鍋溿€� 灞变腑鐨勪竴鏍弬澶╁彜鏉炬爲涓嬶紝榻愰鐩樿吙鍧愬湴锛屽紶鍙ｅ悙绾筹紝淇偧鐫€鐐硅媿娲剧殑鍐呭姛蹇冩硶銆婂お鍜…</div></section>
-
-  
-
-  <section class="block">
-    <h2 class="sec-title">同类推荐</h2>
-    <ul class="rel-list"><li><a href="./20" class="rel-link">《侠女的悲哀》</a> <span class="rel-meta">·  · 古典武侠</span></li><li><a href="./32" class="rel-link">《受辱侠女终极完整版》</a> <span class="rel-meta">· 欧也妮格朗_ · 古典武侠</span></li><li><a href="./33" class="rel-link">《古今奇缘后宫传》（全本）</a> <span class="rel-meta">· 半夜寻梦 · 古典武侠</span></li><li><a href="./34" class="rel-link">《后宫好乱》_</a> <span class="rel-meta">· 千里清秋 · 古典武侠</span></li><li><a href="./35" class="rel-link">《后宫淫乱史》</a> <span class="rel-meta">·  · 古典武侠</span></li><li><a href="./124" class="rel-link">《淫虐江湖志系列》</a> <span class="rel-meta">·  · 古典武侠</span></li><li><a href="./165" class="rel-link">《逍遥后宫猎美传》（全本）</a> <span class="rel-meta">· 我自逍遥向天笑 · 古典武侠</span></li><li><a href="./221" class="rel-link">【妖女复仇记】作者：shilei94945（小裸子）</a> <span class="rel-meta">· shilei94945 · 古典武侠</span></li></ul>
+  <section class="book-hero">
+    <div class="cover"><span class="crown">✦ 编辑推荐</span><div class="ct">大淫侠_作者七分醉</div><div class="cb">深夜文库 · 古典武侠</div></div>
+    <div class="info">
+      <h1>大淫侠_作者七分醉</h1>
+      <div class="labels">
+        <span class="lb txt">TXT</span>
+        <span class="lb cat">古典武侠</span>
+        <span class="lb free">全本免费</span>
+        <span class="lb done">已完结</span>
+      </div>
+      <div class="facts">
+        <div class="fact"><b>作者：</b>佚名</div>
+        <div class="fact"><b>分类：</b>古典武侠</div>
+        <div class="fact"><b>格式：</b>TXT · 自动切章</div>
+        <div class="fact"><b>状态：</b><span class="orange">已完结</span></div>
+        <div class="fact"><b>字数：</b>121.7 万字</div>
+        <div class="fact"><b>章节：</b>207 章</div>
+        <div class="fact"><b>更新：</b>2024-09-13</div>
+        <div class="fact"><b>阅读：</b>6,001 次</div>
+      </div>
+      <div class="intro"><div class="ilabel">内容简介 <span class="auto">· 系统自动生成的作品信息</span></div>《大淫侠_作者七分醉》是古典武侠类的TXT电子书，共 207 章，约 121.7 万字。作品由作者原创，人物与情节均属虚构，适合碎片时间连续阅读。</div>
+      <div class="cta-row">
+        <a class="btn-read" href="../read?id=612&amp;u=book%2F%25E5%25A4%25A7%25E6%25B7%25AB%25E4%25BE%25A0_%25E4%25BD%259C%25E8%2580%2585%25E4%25B8%2583%25E5%2588%2586%25E9%2586%2589.txt&amp;t=%E5%A4%A7%E6%B7%AB%E4%BE%A0_%E4%BD%9C%E8%80%85%E4%B8%83%E5%88%86%E9%86%89">▶ 开始阅读</a>
+        <button class="btn-fav" id="favBtn" type="button">♥ 加入书架</button>
+        <div class="rating"><span>评分</span><span class="stars" id="stars"></span></div>
+      </div>
+    </div>
   </section>
 
-  <div data-ad-slot="content-bottom" style="margin:18px 0;text-align:center"></div>
-  <div class="foot"><a href="../">返回深夜文库首页</a> · 共 1503 本在线小说<br />
-    <a href="../privacy">隐私政策</a> · <a href="../dmca">版权投诉</a> · <a href="../report">内容举报/审核</a></div>
+  <div class="ad-slot" data-ad-slot="content-top"></div>
+
+  <section class="catalog"><div class="cat-head"><h2>章节目录</h2><span class="count">共 207 章</span><div class="cat-tools"><input class="cat-search" id="chSearch" placeholder="搜索章节 / 输入序号" /><button class="cat-sort" id="chSort" type="button">正序 ⇅</button></div></div><div class="ch-grid" id="chGrid"></div></section>
+
+  <section class="prev-box"><h2 class="">正文预览</h2><div class="preview-text">锘跨敱TG 鎴愪汉灏忚 棰戦亾 鏁寸悊 鈥斺€斺€斺€� t.me/xiaoshuoyellow 浣滆€咃細涓冨垎閱� 灏戝勾淇偧绁炲姛锛岃笍鍏ユ睙婀栵紝澶ч椆姝︽灄锛屽媷闂瓟绐燂紒鍦ㄦ杩囩▼涓紝涓庝竴浼楃孩棰滅煡宸辩粨涓嬩簡涓嶈В涔嬬紭銆傛俯濠夌殑甯堝锛屾竻绾殑甯堝锛屽Ι濯氱殑榄斿コ锛屽喎鑹崇殑濂充緺锛岀澘鏅虹殑鍏富锛岄珮鍐风殑濂冲笣锛屽湥娲佺殑涓婂＋鈥︹€﹀崈濞囩櫨濯氾紝涓颁钩鑲ヨ噣锛岄厭姹犺倝鏋楋紝娣贡澶╀笅锛佽劚鍏夎。鏈嶏紝璧よ８鐨勬槸鑲変綋锛屾彮寮€闈㈠叿锛屾毚闇茬殑鏄汉鎬э紒涔惧潳澶ч檰锛岃皝涓绘矇娴紵 绗竴鍗蜂含鍩庨浜� 绗�01绔狅細灏戝勾榻愰 鐐硅媿娲句綅浜庣偣鑻嶅北涓紝鍦ㄥぇ涔剧帇鏈濆拰鍧ゅ浗浜ょ晫涔嬪湴锛岃繖閲岄鏅嫭绉€锛屽洓瀛ｅ父闈掞紝鏄吇鐢熼伩鏆戠殑鑳滃湴銆� 姹熸箹浼犻椈锛屽湪涓夌櫨澶氬勾鍓嶏紝鏈夊ぉ缃′笁鍗佸叚銆佸湴鐓炰竷鍗佷簩锛屼竴鍏变竴鐧惧崟鍏釜榄斿ご锛岄€冨嚭浠欑晫锛岃繘鍏ヤ汉闂达紝绁镐贡澶╀笅銆� 鑷偅鏃惰捣锛屾湰鏉ュぇ涓€缁熺殑涔惧潳澶ч檰琚墦鏁ｄ负澶氫釜鍥藉害锛屽叾涓渶涓哄己澶х殑涓や釜鍥藉害锛屼究鏄咕鏈濆拰鍧ゅ浗锛屽墠鑰呭琛岀敺灏婂コ鍗戯紝鍚庤€呭磭灏氬コ鏉冧箣閬撱€� 涔熷氨鏄湪閭ｄ釜鏃跺€欙紝涓€浠ｅぇ渚犳潕鏃犳瀬褰掗殣灞辨灄锛屼簬鐐硅媿灞卞垱绔嬬偣鑻嶆淳锛屽苟绔嬩笅瑙勭煩锛屼笉璁╅棬浜哄紵瀛愬弬涓庣帇鏈濅箣浜夈€傜偣鑻嶆淳浼犳壙鑷充粖宸叉湁涓夌櫨澶氬勾浜嗭紝鍒板浠婃槸绗叚浠ｆ帉闂紝绗竷浠ｅ紵瀛愶紝浣嶅垪姝︽灄涔濆ぇ闂ㄦ淳涔嬩竴锛屽湪姹熸箹涓婇鍏峰▉鏈涳紝鍗犳嵁鐫€涓€甯箣鍦般€� 澶忔棩鐐庣値锛岀儓鏃ョ収鍦ㄧ偣鑻嶅北涓婏紝楦熼福澹板搷涓笉鍋溿€� 灞变腑鐨勪竴鏍弬澶╁彜鏉炬爲涓嬶紝榻愰鐩樿吙鍧愬湴锛屽紶鍙ｅ悙绾筹紝淇偧鐫€鐐硅媿娲剧殑鍐呭姛蹇冩硶銆婂お鍜…</div></section>
+
+  
+
+  <section><div class="rel-head"><h2>同类推荐</h2><span class="line"></span></div><div class="rel-grid">
+    <a class="rel" href="./20"><span class="lb cat">古典武侠</span><h3>《侠女的悲哀》</h3><div class="m"><span>佚名</span><span>TXT</span></div></a><a class="rel" href="./32"><span class="lb cat">古典武侠</span><h3>《受辱侠女终极完整版》</h3><div class="m"><span>欧也妮格朗_</span><span>TXT</span></div></a><a class="rel" href="./33"><span class="lb cat">古典武侠</span><h3>《古今奇缘后宫传》（全本）</h3><div class="m"><span>半夜寻梦</span><span>TXT</span></div></a><a class="rel" href="./34"><span class="lb cat">古典武侠</span><h3>《后宫好乱》_</h3><div class="m"><span>千里清秋</span><span>TXT</span></div></a><a class="rel" href="./35"><span class="lb cat">古典武侠</span><h3>《后宫淫乱史》</h3><div class="m"><span>佚名</span><span>TXT</span></div></a><a class="rel" href="./124"><span class="lb cat">古典武侠</span><h3>《淫虐江湖志系列》</h3><div class="m"><span>佚名</span><span>TXT</span></div></a>
+  </div></section>
+
+  <div class="ad-slot" data-ad-slot="content-bottom"></div>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="q">每一个夜晚，都有一个值得读完的故事。</div>
+    <div>🌙 深夜文库 · 原创中文成人文学 · 仅面向成年读者</div>
+    <div style="margin-top:10px">
+      <a href="/privacy">隐私政策</a>·<a href="/dmca">版权投诉</a>·<a href="/report">内容举报</a>·<a href="/advertising">广告合作</a>·<a href="/contact">联系我们</a>·<a href="/terms">使用条款</a>
+    </div>
+  </div>
+</footer>
+<div class="bg-toggle" id="bgToggle">
+  <button data-bg="soft" class="on">弱化背景</button><button data-bg="off">无背景</button><button data-bg="full">原版背景</button>
 </div>
+<div class="layout-note">书籍详情页 · 点击「开始阅读」进入阅读页</div>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var id='612';
+  // 分类 chips
+  var cd=$('catStripData');
+  if(cd){
+    var cats=[];try{cats=JSON.parse(cd.getAttribute('data-cats'))||[]}catch(e){}
+    var cur=cd.getAttribute('data-cur');
+    $('catStrip').innerHTML=cats.map(function(c){return '<a class="chip'+(c===cur?' on':'')+'" href="/">' + c + '</a>'}).join('');
+  }
+  // 章节目录：搜索 + 正倒序 + 已读/进度
+  var chapters=[{"n":1,"t":"正文","u":"https://shenye.72tool.com/chapter/612/1"},{"n":2,"t":"第01章：少年齐飞","u":"https://shenye.72tool.com/chapter/612/2"},{"n":3,"t":"第02章：师娘","u":"https://shenye.72tool.com/chapter/612/3"},{"n":4,"t":"第03章：洗澡","u":"https://shenye.72tool.com/chapter/612/4"},{"n":5,"t":"第04章：丝袜","u":"https://shenye.72tool.com/chapter/612/5"},{"n":6,"t":"第05章：迷烟","u":"https://shenye.72tool.com/chapter/612/6"},{"n":7,"t":"第06章：鸡汤","u":"https://shenye.72tool.com/chapter/612/7"},{"n":8,"t":"第07章：搓澡","u":"https://shenye.72tool.com/chapter/612/8"},{"n":9,"t":"第08章：访客","u":"https://shenye.72tool.com/chapter/612/9"},{"n":10,"t":"第09章：纵情","u":"https://shenye.72tool.com/chapter/612/10"},{"n":11,"t":"第10章：同床","u":"https://shenye.72tool.com/chapter/612/11"},{"n":12,"t":"第11章：合欢","u":"https://shenye.72tool.com/chapter/612/12"},{"n":13,"t":"第12章：缘起","u":"https://shenye.72tool.com/chapter/612/13"},{"n":14,"t":"第13章：下山","u":"https://shenye.72tool.com/chapter/612/14"},{"n":15,"t":"第14章：山庄","u":"https://shenye.72tool.com/chapter/612/15"},{"n":16,"t":"第15章：贾府","u":"https://shenye.72tool.com/chapter/612/16"},{"n":17,"t":"第16章：夜色","u":"https://shenye.72tool.com/chapter/612/17"},{"n":18,"t":"第17章：媚儿","u":"https://shenye.72tool.com/chapter/612/18"},{"n":19,"t":"第18章：局面","u":"https://shenye.72tool.com/chapter/612/19"},{"n":20,"t":"第19章：离手剑","u":"https://shenye.72tool.com/chapter/612/20"},{"n":21,"t":"第20章：冷美人","u":"https://shenye.72tool.com/chapter/612/21"},{"n":22,"t":"第21章：九千岁","u":"https://shenye.72tool.com/chapter/612/22"},{"n":23,"t":"第22章：血战长街","u":"https://shenye.72tool.com/chapter/612/23"},{"n":24,"t":"第23章脱身“大家小心，他要拼命了！”贾跃提醒了一句，缓缓后退。","u":"https://shenye.72tool.com/chapter/612/24"},{"n":25,"t":"第24章：千层蜜雪","u":"https://shenye.72tool.com/chapter/612/25"},{"n":26,"t":"第25章：中秋","u":"https://shenye.72tool.com/chapter/612/26"},{"n":27,"t":"第26章：土炕","u":"https://shenye.72tool.com/chapter/612/27"},{"n":28,"t":"第27章：春三月","u":"https://shenye.72tool.com/chapter/612/28"},{"n":29,"t":"第28章：夜袭","u":"https://shenye.72tool.com/chapter/612/29"},{"n":30,"t":"第29章：姐姐","u":"https://shenye.72tool.com/chapter/612/30"},{"n":31,"t":"第30章：五仙教主","u":"https://shenye.72tool.com/chapter/612/31"},{"n":32,"t":"第31章：药浴","u":"https://shenye.72tool.com/chapter/612/32"},{"n":33,"t":"第32章：黑白妖使","u":"https://shenye.72tool.com/chapter/612/33"},{"n":34,"t":"第33章：阴阳教","u":"https://shenye.72tool.com/chapter/612/34"},{"n":35,"t":"第34章：冷舒雪","u":"https://shenye.72tool.com/chapter/612/35"},{"n":36,"t":"第35章：地牢","u":"https://shenye.72tool.com/chapter/612/36"},{"n":37,"t":"第36章阴阳散齐飞连忙再度冲入地牢，进去之后松了口气，只见顾引章正用盘龙剑将地牢","u":"https://shenye.72tool.com/chapter/612/37"},{"n":38,"t":"第37章：杀叛徒","u":"https://shenye.72tool.com/chapter/612/38"},{"n":39,"t":"第38章：大战妖夜","u":"https://shenye.72tool.com/chapter/612/39"},{"n":40,"t":"第39章：落崖","u":"https://shenye.72tool.com/chapter/612/40"},{"n":41,"t":"第40章原始欲望当晚，齐飞、顾引章和黎慧语三人在火堆旁入睡，直至第二天上午才醒来","u":"https://shenye.72tool.com/chapter/612/41"},{"n":42,"t":"第41章：重见天日","u":"https://shenye.72tool.com/chapter/612/42"},{"n":43,"t":"第42章：得救","u":"https://shenye.72tool.com/chapter/612/43"},{"n":44,"t":"第43章：洞房","u":"https://shenye.72tool.com/chapter/612/44"},{"n":45,"t":"第44章：阉贼","u":"https://shenye.72tool.com/chapter/612/45"},{"n":46,"t":"第45章：沈香香","u":"https://shenye.72tool.com/chapter/612/46"},{"n":47,"t":"第46章：深谷幽香","u":"https://shenye.72tool.com/chapter/612/47"},{"n":48,"t":"第47章：偶遇","u":"https://shenye.72tool.com/chapter/612/48"},{"n":49,"t":"第48章：女帝","u":"https://shenye.72tool.com/chapter/612/49"},{"n":50,"t":"第49章：舌浴","u":"https://shenye.72tool.com/chapter/612/50"},{"n":51,"t":"第50章：九层蜜雪","u":"https://shenye.72tool.com/chapter/612/51"},{"n":52,"t":"第51章共枕眠风里瑶见状，连忙喊道：“绕指柔——”","u":"https://shenye.72tool.com/chapter/612/52"},{"n":53,"t":"第52章：茶水","u":"https://shenye.72tool.com/chapter/612/53"},{"n":54,"t":"第54章：武林大会","u":"https://shenye.72tool.com/chapter/612/54"},{"n":55,"t":"第56章：潜入皇宫","u":"https://shenye.72tool.com/chapter/612/55"},{"n":56,"t":"第58章神功初成花震北继续道：“我们花家历代先辈虽然都很出色，却都不如老夫，为父","u":"https://shenye.72tool.com/chapter/612/56"},{"n":57,"t":"第59章：花王陨落","u":"https://shenye.72tool.com/chapter/612/57"},{"n":58,"t":"第60章各显神通一旁的花玉书看见齐飞如此神勇，不由两眼发呆，随即一阵欣喜，转身就","u":"https://shenye.72tool.com/chapter/612/58"},{"n":59,"t":"第61章：大闹皇宫（上）","u":"https://shenye.72tool.com/chapter/612/59"},{"n":60,"t":"第62章：大闹皇宫（中）","u":"https://shenye.72tool.com/chapter/612/60"},{"n":61,"t":"第63章：大闹皇宫（下）","u":"https://shenye.72tool.com/chapter/612/61"},{"n":62,"t":"第64章：茶棚","u":"https://shenye.72tool.com/chapter/612/62"},{"n":63,"t":"第65章：重逢","u":"https://shenye.72tool.com/chapter/612/63"},{"n":64,"t":"第66章：“刀尊”叶红衣","u":"https://shenye.72tool.com/chapter/612/64"},{"n":65,"t":"第67章：双修","u":"https://shenye.72tool.com/chapter/612/65"},{"n":66,"t":"第68章：会谈","u":"https://shenye.72tool.com/chapter/612/66"},{"n":67,"t":"第69章：结盟","u":"https://shenye.72tool.com/chapter/612/67"},{"n":68,"t":"第70章：圣水","u":"https://shenye.72tool.com/chapter/612/68"},{"n":69,"t":"第71章：石岗山寨","u":"https://shenye.72tool.com/chapter/612/69"},{"n":70,"t":"第72章：反客为主","u":"https://shenye.72tool.com/chapter/612/70"},{"n":71,"t":"第73章：审问","u":"https://shenye.72tool.com/chapter/612/71"},{"n":72,"t":"第74章：劫狱","u":"https://shenye.72tool.com/chapter/612/72"},{"n":73,"t":"第75章：大杀四方","u":"https://shenye.72tool.com/chapter/612/73"},{"n":74,"t":"第76章：合欢","u":"https://shenye.72tool.com/chapter/612/74"},{"n":75,"t":"第77章你绿我？天亮之后，一男五女六人离开客栈，在风州城吃了早点，是猪肉馅的大包","u":"https://shenye.72tool.com/chapter/612/75"},{"n":76,"t":"第78章：齐人之福","u":"https://shenye.72tool.com/chapter/612/76"},{"n":77,"t":"第79章：花海欢愉","u":"https://shenye.72tool.com/chapter/612/77"},{"n":78,"t":"第80章：出发","u":"https://shenye.72tool.com/chapter/612/78"},{"n":79,"t":"第81章：武林盛会","u":"https://shenye.72tool.com/chapter/612/79"},{"n":80,"t":"第83章：叶红衣VS白西风","u":"https://shenye.72tool.com/chapter/612/80"},{"n":81,"t":"第84章：巅峰对决","u":"https://shenye.72tool.com/chapter/612/81"},{"n":82,"t":"第85章：惨烈之战","u":"https://shenye.72tool.com/chapter/612/82"},{"n":83,"t":"第86章：四大宗师","u":"https://shenye.72tool.com/chapter/612/83"},{"n":84,"t":"第87章：临终传功","u":"https://shenye.72tool.com/chapter/612/84"},{"n":85,"t":"第88章：尘埃落定","u":"https://shenye.72tool.com/chapter/612/85"},{"n":86,"t":"第90章：点苍风情","u":"https://shenye.72tool.com/chapter/612/86"},{"n":87,"t":"第91章：催乳汤","u":"https://shenye.72tool.com/chapter/612/87"},{"n":88,"t":"第93章：悠悠我心","u":"https://shenye.72tool.com/chapter/612/88"},{"n":89,"t":"第94章：平定匪患","u":"https://shenye.72tool.com/chapter/612/89"},{"n":90,"t":"第95章：再入大乾","u":"https://shenye.72tool.com/chapter/612/90"},{"n":91,"t":"第96章：姜元公","u":"https://shenye.72tool.com/chapter/612/91"},{"n":92,"t":"第97章少岳七真见到这一幕，掌柜的和店小二都有些不知所措，他们没想到还有人敢在大","u":"https://shenye.72tool.com/chapter/612/92"},{"n":93,"t":"第98章：野合","u":"https://shenye.72tool.com/chapter/612/93"},{"n":94,"t":"第99章：群英汇聚（上）","u":"https://shenye.72tool.com/chapter/612/94"},{"n":95,"t":"第100章：群英汇聚（下）","u":"https://shenye.72tool.com/chapter/612/95"},{"n":96,"t":"第101章：比武招亲","u":"https://shenye.72tool.com/chapter/612/96"},{"n":97,"t":"第102章：无为道卷","u":"https://shenye.72tool.com/chapter/612/97"},{"n":98,"t":"第103章：年轻翘楚","u":"https://shenye.72tool.com/chapter/612/98"},{"n":99,"t":"第104章：技惊四座","u":"https://shenye.72tool.com/chapter/612/99"},{"n":100,"t":"第105章：惊闻变故","u":"https://shenye.72tool.com/chapter/612/100"},{"n":101,"t":"第106章：散去","u":"https://shenye.72tool.com/chapter/612/101"},{"n":102,"t":"第107章：阴谋","u":"https://shenye.72tool.com/chapter/612/102"},{"n":103,"t":"第108章：栽赃","u":"https://shenye.72tool.com/chapter/612/103"},{"n":104,"t":"第109章：大事不妙","u":"https://shenye.72tool.com/chapter/612/104"},{"n":105,"t":"第110章：讨伐","u":"https://shenye.72tool.com/chapter/612/105"},{"n":106,"t":"第111章：以力服人","u":"https://shenye.72tool.com/chapter/612/106"},{"n":107,"t":"第112章：夜黑风高","u":"https://shenye.72tool.com/chapter/612/107"},{"n":108,"t":"第113章：武林公敌","u":"https://shenye.72tool.com/chapter/612/108"},{"n":109,"t":"第114章：共度春宵","u":"https://shenye.72tool.com/chapter/612/109"},{"n":110,"t":"第115章：夜袭","u":"https://shenye.72tool.com/chapter/612/110"},{"n":111,"t":"第116章：神秘女子","u":"https://shenye.72tool.com/chapter/612/111"},{"n":112,"t":"第117章：淫辱","u":"https://shenye.72tool.com/chapter/612/112"},{"n":113,"t":"第118章：追入皇宫","u":"https://shenye.72tool.com/chapter/612/113"},{"n":114,"t":"第119章：大发淫威","u":"https://shenye.72tool.com/chapter/612/114"},{"n":115,"t":"第120章：全身而退","u":"https://shenye.72tool.com/chapter/612/115"},{"n":116,"t":"第121章：凯歌归来","u":"https://shenye.72tool.com/chapter/612/116"},{"n":117,"t":"第122章：听竹苑","u":"https://shenye.72tool.com/chapter/612/117"},{"n":118,"t":"第123章：月诞日","u":"https://shenye.72tool.com/chapter/612/118"},{"n":119,"t":"第04章","u":"https://shenye.72tool.com/chapter/612/119"},{"n":120,"t":"第124章：锻炼阳具","u":"https://shenye.72tool.com/chapter/612/120"},{"n":121,"t":"第125章：赏菊苑","u":"https://shenye.72tool.com/chapter/612/121"},{"n":122,"t":"第126章：礼经","u":"https://shenye.72tool.com/chapter/612/122"},{"n":123,"t":"第127章：礼物","u":"https://shenye.72tool.com/chapter/612/123"},{"n":124,"t":"第128章：闻兰苑","u":"https://shenye.72tool.com/chapter/612/124"},{"n":125,"t":"第129章：软体功","u":"https://shenye.72tool.com/chapter/612/125"},{"n":126,"t":"第130章：夜宴","u":"https://shenye.72tool.com/chapter/612/126"},{"n":127,"t":"第131章：夏日夜","u":"https://shenye.72tool.com/chapter/612/127"},{"n":128,"t":"第134章：想法","u":"https://shenye.72tool.com/chapter/612/128"},{"n":129,"t":"第135章：品脚大师","u":"https://shenye.72tool.com/chapter/612/129"},{"n":130,"t":"第136章：请教","u":"https://shenye.72tool.com/chapter/612/130"},{"n":131,"t":"第137章：品鉴性器","u":"https://shenye.72tool.com/chapter/612/131"},{"n":132,"t":"第138章：下山","u":"https://shenye.72tool.com/chapter/612/132"},{"n":133,"t":"第139章：刺杀","u":"https://shenye.72tool.com/chapter/612/133"},{"n":134,"t":"第140章：言幽若","u":"https://shenye.72tool.com/chapter/612/134"},{"n":135,"t":"第六章","u":"https://shenye.72tool.com/chapter/612/135"},{"n":136,"t":"第141章：夜色缠绵","u":"https://shenye.72tool.com/chapter/612/136"},{"n":137,"t":"第142章：战天位强者","u":"https://shenye.72tool.com/chapter/612/137"},{"n":138,"t":"第143章：风里瑶VS白西风","u":"https://shenye.72tool.com/chapter/612/138"},{"n":139,"t":"第144章：剑圣之死","u":"https://shenye.72tool.com/chapter/612/139"},{"n":140,"t":"第145章：混战","u":"https://shenye.72tool.com/chapter/612/140"},{"n":141,"t":"第146章：暗流","u":"https://shenye.72tool.com/chapter/612/141"},{"n":142,"t":"第147章：大乾的秘密","u":"https://shenye.72tool.com/chapter/612/142"},{"n":143,"t":"第148章：尸体不见了","u":"https://shenye.72tool.com/chapter/612/143"},{"n":144,"t":"第149章：臭味相投","u":"https://shenye.72tool.com/chapter/612/144"},{"n":145,"t":"第150章：龙战野","u":"https://shenye.72tool.com/chapter/612/145"},{"n":146,"t":"第151章：横刀立马","u":"https://shenye.72tool.com/chapter/612/146"},{"n":147,"t":"第152章：坤国六大高手","u":"https://shenye.72tool.com/chapter/612/147"},{"n":148,"t":"第153章：夜袭","u":"https://shenye.72tool.com/chapter/612/148"},{"n":149,"t":"第154章：江湖规矩","u":"https://shenye.72tool.com/chapter/612/149"},{"n":150,"t":"第155章：败露","u":"https://shenye.72tool.com/chapter/612/150"},{"n":151,"t":"第156章：决斗","u":"https://shenye.72tool.com/chapter/612/151"},{"n":152,"t":"第157章：黄雀在后","u":"https://shenye.72tool.com/chapter/612/152"},{"n":153,"t":"第158章：风里瑶VS姜元公","u":"https://shenye.72tool.com/chapter/612/153"},{"n":154,"t":"第159章：神秘轿子","u":"https://shenye.72tool.com/chapter/612/154"},{"n":155,"t":"第160章：花酒（上）","u":"https://shenye.72tool.com/chapter/612/155"},{"n":156,"t":"第161章：花酒（下）","u":"https://shenye.72tool.com/chapter/612/156"},{"n":157,"t":"第162章：温柔之乡（上）","u":"https://shenye.72tool.com/chapter/612/157"},{"n":158,"t":"第163章：温柔之乡（下）","u":"https://shenye.72tool.com/chapter/612/158"},{"n":159,"t":"第164章：九层蜜雪（上）","u":"https://shenye.72tool.com/chapter/612/159"},{"n":160,"t":"第165章：九层蜜雪（下）","u":"https://shenye.72tool.com/chapter/612/160"},{"n":161,"t":"第166章：奇功传说","u":"https://shenye.72tool.com/chapter/612/161"},{"n":162,"t":"第167章：坤德书院","u":"https://shenye.72tool.com/chapter/612/162"},{"n":163,"t":"第168章：无遮大会（上）","u":"https://shenye.72tool.com/chapter/612/163"},{"n":164,"t":"第169章：无遮大会（下）","u":"https://shenye.72tool.com/chapter/612/164"},{"n":165,"t":"第170章：山洞春情","u":"https://shenye.72tool.com/chapter/612/165"},{"n":166,"t":"第171章：京城重逢","u":"https://shenye.72tool.com/chapter/612/166"},{"n":167,"t":"第172章：江湖高手榜","u":"https://shenye.72tool.com/chapter/612/167"},{"n":168,"t":"第173章：天罡五雷轰","u":"https://shenye.72tool.com/chapter/612/168"},{"n":169,"t":"第174章：往事悠悠","u":"https://shenye.72tool.com/chapter/612/169"},{"n":170,"t":"第175章：过关斩将（上）","u":"https://shenye.72tool.com/chapter/612/170"},{"n":171,"t":"第176章：过关斩将（下）","u":"https://shenye.72tool.com/chapter/612/171"},{"n":172,"t":"第177章：混战","u":"https://shenye.72tool.com/chapter/612/172"},{"n":173,"t":"第178章：密室","u":"https://shenye.72tool.com/chapter/612/173"},{"n":174,"t":"第179章：淫乱（上）","u":"https://shenye.72tool.com/chapter/612/174"},{"n":175,"t":"第180章：淫乱（下）","u":"https://shenye.72tool.com/chapter/612/175"},{"n":176,"t":"第181章下山","u":"https://shenye.72tool.com/chapter/612/176"},{"n":177,"t":"第182章握手言和","u":"https://shenye.72tool.com/chapter/612/177"},{"n":178,"t":"第183章见面","u":"https://shenye.72tool.com/chapter/612/178"},{"n":179,"t":"第184章母女双飞 (上）","u":"https://shenye.72tool.com/chapter/612/179"},{"n":180,"t":"第185章母女双飞（下）","u":"https://shenye.72tool.com/chapter/612/180"},{"n":181,"t":"第186章误入大禅寺","u":"https://shenye.72tool.com/chapter/612/181"},{"n":182,"t":"第187章血战金顶山（上）","u":"https://shenye.72tool.com/chapter/612/182"},{"n":183,"t":"第188章血战金顶山（下）","u":"https://shenye.72tool.com/chapter/612/183"},{"n":184,"t":"第189章传功","u":"https://shenye.72tool.com/chapter/612/184"},{"n":185,"t":"第190章血虎","u":"https://shenye.72tool.com/chapter/612/185"},{"n":186,"t":"第191章无字天书","u":"https://shenye.72tool.com/chapter/612/186"},{"n":187,"t":"第192章无功有功","u":"https://shenye.72tool.com/chapter/612/187"},{"n":188,"t":"第193章我的心肝","u":"https://shenye.72tool.com/chapter/612/188"},{"n":189,"t":"第194章迷奸","u":"https://shenye.72tool.com/chapter/612/189"},{"n":190,"t":"第195章虎尾","u":"https://shenye.72tool.com/chapter/612/190"},{"n":191,"t":"第196章天位","u":"https://shenye.72tool.com/chapter/612/191"},{"n":192,"t":"第197章出谷","u":"https://shenye.72tool.com/chapter/612/192"},{"n":193,"t":"第198章回归","u":"https://shenye.72tool.com/chapter/612/193"},{"n":194,"t":"第199章温柔乡里","u":"https://shenye.72tool.com/chapter/612/194"},{"n":195,"t":"第200章凤床","u":"https://shenye.72tool.com/chapter/612/195"},{"n":196,"t":"第201章出宫","u":"https://shenye.72tool.com/chapter/612/196"},{"n":197,"t":"第202章奶奶","u":"https://shenye.72tool.com/chapter/612/197"},{"n":198,"t":"第203章 三位奶奶","u":"https://shenye.72tool.com/chapter/612/198"},{"n":199,"t":"第204章 力战七女","u":"https://shenye.72tool.com/chapter/612/199"},{"n":200,"t":"第205章 偷偷摸摸","u":"https://shenye.72tool.com/chapter/612/200"},{"n":201,"t":"第206章 我不是那种人","u":"https://shenye.72tool.com/chapter/612/201"},{"n":202,"t":"第207章 听雪、听雨、听云","u":"https://shenye.72tool.com/chapter/612/202"},{"n":203,"t":"第208章 恐怖的阵容","u":"https://shenye.72tool.com/chapter/612/203"},{"n":204,"t":"第209章 南蛮之行","u":"https://shenye.72tool.com/chapter/612/204"},{"n":205,"t":"第210章 蛮城","u":"https://shenye.72tool.com/chapter/612/205"},{"n":206,"t":"第211章 祭祀大典","u":"https://shenye.72tool.com/chapter/612/206"},{"n":207,"t":"第212章：凤凰涅槃","u":"https://shenye.72tool.com/chapter/612/207"}];
+  var asc=true,prog=0;
+  try{prog=parseInt(localStorage.getItem('ebook_progress_'+id)||'0',10)||0}catch(e){}
+  function render(filter){
+    var grid=$('chGrid');if(!grid)return;
+    var list=chapters.slice();
+    if(filter){var q=filter.trim().toLowerCase();list=list.filter(function(c){return ('第'+c.n+'段').indexOf(filter)>-1||String(c.n)===filter||(c.t||'').toLowerCase().indexOf(q)>-1})}
+    if(!asc)list=list.slice().reverse();
+    grid.innerHTML=list.map(function(c){
+      var cls='ch',tag='';var read=false;
+      try{read=parseInt(localStorage.getItem('ebook_progress_'+id)||'0',10)>c.n}catch(e){}
+      if(read){cls+=' read';tag='<span style="font-size:11px;opacity:.6">✓</span>'}
+      if(prog===c.n){cls+=' progress';tag='<span class="now">读到这</span>'}
+      var title=c.t||('第 '+c.n+' 段');
+      var inner='<span class="no">'+c.n+'.</span><span class="t">'+title+'</span>'+tag;
+      if(c.u){return '<a class="'+cls+'" href="'+c.u+'">'+inner+'</a>'}
+      return '<span class="'+cls+'">'+inner+'</span>';
+    }).join('')||'<div style="color:var(--muted);padding:20px">没有匹配的章节</div>';
+  }
+  render('');
+  var s=$('chSearch');if(s)s.addEventListener('input',function(){render(s.value)});
+  var b=$('chSort');if(b)b.addEventListener('click',function(){asc=!asc;b.textContent=(asc?'正序':'倒序')+' ⇅';render(s?s.value:'')});
+  // 收藏（与首页共用 ebook_favs）
+  function getFavs(){try{return new Set(JSON.parse(localStorage.getItem('ebook_favs')||'[]').map(String))}catch(e){return new Set()}}
+  function setFavs(set){try{localStorage.setItem('ebook_favs',JSON.stringify([...set]))}catch(e){}}
+  var favBtn=$('favBtn'),favs=getFavs();
+  function drawFav(){var on=favs.has(String(id));favBtn.classList.toggle('on',on);favBtn.textContent=on?'✓ 已在书架':'♥ 加入书架'}
+  drawFav();
+  favBtn.addEventListener('click',function(){if(favs.has(String(id)))favs.delete(String(id));else favs.add(String(id));setFavs(favs);drawFav()});
+  // 评分（与首页共用 ebook_rating_ID）
+  var stars=$('stars'),my=0;
+  try{my=parseInt(localStorage.getItem('ebook_rating_'+id)||'0',10)||0}catch(e){}
+  function drawStars(){var h='';for(var i=1;i<=5;i++)h+=(i<=my?'★':'<span class="dim">★</span>');stars.innerHTML=h}
+  drawStars();
+  stars.addEventListener('click',function(e){var r=stars.getBoundingClientRect();var x=e.clientX-r.left;my=Math.max(1,Math.min(5,Math.round(x/(r.width/5))));try{localStorage.setItem('ebook_rating_'+id,String(my))}catch(err){}drawStars()});
+  // 背景三档
+  try{var bg=localStorage.getItem('sy_detail_bg')||'soft';document.body.setAttribute('data-bg',bg)}catch(e){}
+  document.querySelectorAll('#bgToggle button').forEach(function(x){x.onclick=function(){document.querySelectorAll('#bgToggle button').forEach(function(y){y.classList.remove('on')});x.classList.add('on');document.body.setAttribute('data-bg',x.getAttribute('data-bg'));try{localStorage.setItem('sy_detail_bg',x.getAttribute('data-bg'))}catch(e){}}});
+})();
+</script>
 <script src="/agegate.js" defer></script>
-<!-- 广告：Adsterra（解析期写入，必须同步加载，勿加 defer/async） -->
+<script src="/ads.js" defer></script>
 <script src="/adboot.js"></script>
 <script src="/adfoot.js"></script>
 </body>

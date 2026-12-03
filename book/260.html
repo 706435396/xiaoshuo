@@ -1,9 +1,11 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" class="dark">
 <head>
 <meta name="juicyads-site-verification" content="a57a2d3763d0bc82cc042c5cd227057a" />
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!-- 本页自带完整样式，跳过全局 theme.css / mobile-adapt.css 注入（避免背景与布局冲突） -->
+<meta name="sy-skip" content="theme" data-sy-theme="1" data-sy-mobile="1" />
 <title>【挣扎的欲望】 - 佚名 - 在线阅读 | 深夜文库</title>
 <meta name="description" content="【挣扎的欲望】，作者佚名，都市激情类TXT电子书。提供在线阅读、章节目录与正文预览。" />
 <meta name="keywords" content="【挣扎的欲望】,佚名,都市激情,在线阅读,小说,TXT" />
@@ -23,75 +25,274 @@
 <meta name="twitter:description" content="【挣扎的欲望】，作者佚名，都市激情类TXT电子书。提供在线阅读、章节目录与正文预览。" />
 <meta name="twitter:image" content="https://pub-0286f9f1305243479f676d853bc3c827.r2.dev/cover/260.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Book","name":"【挣扎的欲望】","author":{"@type":"Person","name":"佚名"},"genre":"都市激情","bookFormat":"EBook","inLanguage":"zh-CN","url":"https://shenye.72tool.com/book/260","description":"【挣扎的欲望】，作者佚名，都市激情类TXT电子书。提供在线阅读、章节目录与正文预览。","numberOfPages":23}</script>
-<script src="/ads.js" defer></script>
+<script src="/analytics.js" defer></script>
 <style>
-  :root{ --bg:#0d0d0d; --card:#161616; --fg:#e5e5e5; --muted:#9a9a9a; --orange:#ff9500; --line:#262626; }
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8}
-  a{color:var(--orange);text-decoration:none}
-  a:hover{text-decoration:underline}
-  .wrap{max-width:820px;margin:0 auto;padding:24px 18px 60px}
-  .crumb{font-size:13px;color:var(--muted);margin-bottom:18px}
-  h1{font-size:26px;margin:0 0 6px}
-  .sub{color:var(--muted);font-size:14px;margin-bottom:18px}
-  .badge{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:2px 10px;font-size:12px;margin-right:8px;color:#cfcfcf}
-  .btn{display:inline-block;background:var(--orange);color:#111;font-weight:600;padding:12px 26px;border-radius:10px;margin:18px 0;font-size:15px}
-  .block{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:18px 0}
-  .sec-title{font-size:17px;margin:0 0 12px;color:#fff;border-left:3px solid var(--orange);padding-left:10px}
-  .meta-row{font-size:14px;color:var(--muted);margin:4px 0}
-  .meta-row b{color:#ddd;font-weight:600}
-  .intro{font-size:15px;color:#cfcfcf;margin-top:6px}
-  .ch-list{list-style:none;padding:0;margin:0;columns:2;column-gap:24px}
-  .ch-list li{font-size:14px;color:#cfcfcf;padding:3px 0;break-inside:avoid}
-  .ch-no{color:var(--orange);margin-right:4px}
-  .ch-count{font-size:13px;color:var(--muted);margin-top:10px}
-  .preview-text{font-size:15px;color:#d8d8d8;text-indent:2em;white-space:pre-wrap}
-  .rel-list{list-style:none;padding:0;margin:0}
-  .rel-list li{padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
-  .rel-meta{color:var(--muted);font-size:12px}
-  .foot{margin-top:30px;font-size:13px;color:var(--muted);text-align:center}
-  @media(max-width:600px){ .ch-list{columns:1} }
+:root{--bg:#08070f;--bg2:#0d0b1a;--surface:rgba(20,17,38,.72);--surface-2:rgba(28,24,50,.82);--surface-solid:#141124;--line:rgba(148,120,255,.18);--line-hi:rgba(148,120,255,.45);--text:#ece9ff;--text-2:#bfb9e0;--muted:#8b85ad;--orange:#ff9500;--orange-2:#ffb84d;--violet:#a78bfa;--cyan:#22d3ee;--pink:#f472b6;--green:#34d399;--glow:0 0 22px rgba(167,139,250,.20);--radius:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);min-height:100vh;line-height:1.5;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-3;background:radial-gradient(1px 1px at 12% 18%,rgba(255,255,255,.55),transparent),radial-gradient(1px 1px at 34% 72%,rgba(199,210,254,.45),transparent),radial-gradient(1.5px 1.5px at 58% 32%,rgba(34,211,238,.5),transparent),radial-gradient(ellipse 78% 52% at 8% -8%,rgba(107,52,205,.30),transparent 62%),radial-gradient(ellipse 68% 48% at 92% 2%,rgba(14,116,164,.20),transparent 58%),linear-gradient(180deg,#08070f,#0d0b1a 55%,#08070f)}
+body::after{content:"";position:fixed;top:0;left:0;right:0;height:2px;z-index:120;pointer-events:none;background:linear-gradient(90deg,transparent,rgba(167,139,250,.85),rgba(34,211,238,.85),rgba(240,171,252,.85),transparent);box-shadow:0 0 14px rgba(167,139,250,.55)}
+#bgCharacter{position:fixed;inset:0 0 0 auto;width:62%;z-index:-2;pointer-events:none;background-image:url('/bg-character.jpg');background-repeat:no-repeat;background-position:right top;background-size:cover;opacity:.16;transition:opacity .35s ease,width .35s ease;-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.25) 38%,rgba(0,0,0,.75) 100%);mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.25) 38%,rgba(0,0,0,.75) 100%)}
+body[data-bg="off"] #bgCharacter{opacity:0}
+body[data-bg="full"] #bgCharacter{width:100%;opacity:.5;-webkit-mask-image:none;mask-image:none}
+a{color:var(--violet);text-decoration:none}
+button,input{font-family:inherit}
+button{cursor:pointer;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:80;background:linear-gradient(90deg,rgba(9,7,20,.94),rgba(19,14,40,.92));border-bottom:1px solid var(--line);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 8px 30px rgba(0,0,0,.45),inset 0 -1px 0 rgba(167,139,250,.12)}
+.head-row{height:64px;display:flex;align-items:center;gap:18px}
+.logo{display:flex;align-items:center;gap:8px;flex-shrink:0;font-size:19px;font-weight:800;letter-spacing:.5px;color:var(--orange);text-shadow:0 0 16px rgba(255,149,0,.35);white-space:nowrap}
+.logo .moon{font-size:22px}
+.search{flex:1;max-width:620px;margin:0 auto;position:relative;display:flex;align-items:center;background:rgba(7,6,16,.85);border:1px solid var(--line);border-radius:12px;transition:border-color .2s,box-shadow .2s}
+.search:focus-within{border-color:var(--line-hi);box-shadow:0 0 0 3px rgba(167,139,250,.12)}
+.search input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:var(--text);padding:11px 14px;font-size:14px}
+.search input::placeholder{color:#6f6a8c}
+.search button{margin:4px;width:38px;height:36px;border:0;border-radius:9px;background:linear-gradient(135deg,var(--orange),var(--orange-2));color:#1a1206;font-size:16px;font-weight:700}
+.head-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.hbtn{display:flex;align-items:center;gap:6px;height:38px;padding:0 13px;background:rgba(148,120,255,.08);border:1px solid var(--line);border-radius:10px;color:var(--text-2);font-size:13px;font-weight:600;transition:.2s;white-space:nowrap}
+.hbtn:hover{background:rgba(148,120,255,.16);border-color:var(--line-hi);color:var(--text)}
+.hbtn.primary{background:linear-gradient(135deg,rgba(255,149,0,.18),rgba(255,149,0,.08));border-color:rgba(255,149,0,.35);color:var(--orange-2)}
+.nav-row{display:flex;flex-direction:column;border-top:1px solid rgba(148,120,255,.08);padding-top:3px}
+.cat-row{display:flex;align-items:center;gap:10px;padding:5px 0 8px;border-bottom:1px solid rgba(148,120,255,.12)}
+.cat-strip{flex:1;display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;padding:3px 0;-webkit-mask-image:linear-gradient(90deg,#000 94%,transparent);mask-image:linear-gradient(90deg,#000 94%,transparent)}
+.cat-strip::-webkit-scrollbar{display:none}
+.chip{padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(148,120,255,.05);color:var(--text-2);font-size:12.5px;white-space:nowrap;transition:.2s}
+.chip.on{background:linear-gradient(135deg,rgba(167,139,250,.28),rgba(34,211,238,.16));border-color:var(--line-hi);color:#fff}
+.chan-row{display:flex;align-items:center;height:44px;gap:4px}
+.channels{display:flex;gap:8px}
+.chan{padding:7px 20px;border:0;border-radius:9px;background:transparent;color:var(--muted);font-size:15px;font-weight:700;position:relative}
+.chan.on{color:var(--orange-2);background:rgba(255,149,0,.10)}
+.chan.on::after{content:"";position:absolute;left:20px;right:20px;bottom:-2px;height:2px;border-radius:2px;background:var(--orange);box-shadow:0 0 10px var(--orange)}
+main{padding:24px 0 60px}
+.crumb{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted);margin-bottom:20px;flex-wrap:wrap}
+.crumb a{color:var(--muted)}
+.crumb a:hover{color:var(--cyan)}
+.crumb .sep{opacity:.5}
+.book-hero{display:grid;grid-template-columns:200px 1fr;gap:30px;padding:28px;border-radius:20px;background:var(--surface);border:1px solid var(--line);backdrop-filter:blur(16px);box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 18px 44px rgba(0,0,0,.45);margin-bottom:24px}
+@media(max-width:760px){.book-hero{grid-template-columns:1fr;gap:18px;padding:20px}}
+.cover{position:relative;aspect-ratio:3/4;border-radius:14px;overflow:hidden;background:linear-gradient(155deg,#2b1b4d 0%,#1a2a4d 45%,#3d1f3a 100%);border:1px solid var(--line-hi);box-shadow:0 12px 30px rgba(0,0,0,.5),var(--glow);display:flex;flex-direction:column;justify-content:flex-end;padding:18px}
+.cover::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,rgba(167,139,250,.35),transparent 55%),radial-gradient(circle at 80% 80%,rgba(34,211,238,.22),transparent 55%)}
+.cover .ct{position:relative;font-size:17px;font-weight:900;line-height:1.35;letter-spacing:.5px;text-shadow:0 2px 12px rgba(0,0,0,.7);display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.cover .cb{position:relative;font-size:11px;color:var(--text-2);margin-top:8px;opacity:.85}
+.cover .crown{position:absolute;top:14px;left:14px;font-size:11px;font-weight:800;color:var(--orange-2);padding:3px 8px;border-radius:6px;background:rgba(255,149,0,.15);border:1px solid rgba(255,149,0,.35)}
+.info h1{font-size:28px;font-weight:900;line-height:1.3;margin-bottom:12px;letter-spacing:.3px}
+.labels{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:18px}
+.lb{font-size:11px;font-weight:800;color:#fff;padding:3px 9px;border-radius:6px;letter-spacing:.3px}
+.lb.txt{background:linear-gradient(135deg,#0284c7,#0369a1)}
+.lb.cat{background:rgba(167,139,250,.16);color:var(--text-2);border:1px solid var(--line)}
+.lb.free{background:linear-gradient(135deg,#10b981,#059669)}
+.lb.done{background:rgba(148,120,255,.2);color:var(--text-2);border:1px solid var(--line)}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 20px;margin-bottom:18px}
+@media(max-width:520px){.facts{grid-template-columns:1fr}}
+.fact{font-size:13px;color:var(--muted);display:flex;align-items:center;gap:6px}
+.fact b{color:var(--text-2);font-weight:600}
+.fact .orange{color:var(--orange-2)}
+.intro{padding:14px 16px;margin-bottom:20px;border-radius:12px;background:rgba(7,6,16,.5);border:1px solid var(--line);font-size:13.5px;color:var(--text-2);line-height:1.85}
+.intro .ilabel{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:800;color:var(--cyan);margin-bottom:6px}
+.intro .ilabel::before{content:"✦"}
+.intro .auto{color:var(--muted);font-size:11px;margin-left:8px}
+.cta-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.btn-read{display:inline-flex;align-items:center;gap:10px;padding:13px 30px;border:0;border-radius:12px;font-size:15px;font-weight:800;color:#1a1206;background:linear-gradient(135deg,var(--orange),var(--orange-2));box-shadow:0 8px 24px rgba(255,149,0,.28);transition:.2s}
+.btn-read:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(255,149,0,.4)}
+.btn-fav{display:inline-flex;align-items:center;gap:7px;padding:12px 18px;border-radius:12px;background:rgba(148,120,255,.08);border:1px solid var(--line);color:var(--text-2);font-size:13.5px;font-weight:700;transition:.2s}
+.btn-fav:hover{border-color:var(--line-hi);color:var(--text)}
+.btn-fav.on{color:#fff;background:linear-gradient(135deg,#f43f5e,#e11d48);border-color:transparent}
+.rating{display:flex;align-items:center;gap:6px;margin-left:auto;font-size:12px;color:var(--muted)}
+.rating .stars{color:#fbbf24;font-size:16px;letter-spacing:2px;cursor:pointer}
+.rating .stars span.dim{color:#3f3a56}
+.ad-slot{margin:16px 0;text-align:center;min-height:1px}
+.catalog{border-radius:18px;background:var(--surface);border:1px solid var(--line);backdrop-filter:blur(14px);box-shadow:inset 0 1px 0 rgba(255,255,255,.04),0 14px 36px rgba(0,0,0,.4);padding:24px;margin-bottom:24px}
+.cat-head{display:flex;align-items:center;gap:12px;margin-bottom:20px;flex-wrap:wrap}
+.cat-head h2{font-size:19px;font-weight:800;display:flex;align-items:center;gap:9px}
+.cat-head h2::before{content:"";width:4px;height:18px;border-radius:2px;background:var(--orange);box-shadow:0 0 12px var(--orange)}
+.cat-head .count{font-size:12px;color:var(--muted)}
+.cat-tools{margin-left:auto;display:flex;gap:8px;align-items:center}
+.cat-search{width:180px;padding:8px 12px;border-radius:9px;background:rgba(7,6,16,.7);border:1px solid var(--line);color:var(--text);font-size:12.5px;outline:0}
+.cat-search:focus{border-color:var(--line-hi)}
+.cat-sort{padding:8px 12px;border-radius:9px;background:rgba(148,120,255,.08);border:1px solid var(--line);color:var(--text-2);font-size:12.5px}
+.ch-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px 14px}
+@media(max-width:960px){.ch-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.ch-grid{grid-template-columns:1fr}.cat-search{width:120px}}
+.ch{display:flex;align-items:center;gap:9px;padding:9px 11px;border-radius:9px;background:rgba(148,120,255,.045);border:1px solid rgba(148,120,255,.1);font-size:13px;color:var(--text-2);transition:.18s}
+.ch:hover{background:rgba(167,139,250,.14);border-color:var(--line-hi);color:#fff;transform:translateX(2px)}
+.ch .no{color:var(--muted);font-size:11px;min-width:22px;text-align:right}
+.ch .t{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ch.read{color:var(--muted)}
+.ch.read .t{text-decoration:line-through;opacity:.6}
+.ch.progress{border-color:rgba(255,149,0,.45);background:rgba(255,149,0,.08);color:var(--orange-2)}
+.ch .now{font-size:10px;font-weight:800;color:var(--orange-2);padding:1px 6px;border-radius:5px;background:rgba(255,149,0,.15)}
+.prev-box{border-radius:16px;background:var(--surface);border:1px solid var(--line);padding:20px 22px;margin-bottom:24px}
+.prev-box h2{font-size:17px;font-weight:800;margin-bottom:12px;display:flex;align-items:center;gap:9px}
+.prev-box h2::before{content:"";width:4px;height:16px;border-radius:2px;background:var(--cyan)}
+.prev-text{font-size:14px;color:var(--text-2);line-height:1.95;text-indent:2em;white-space:pre-wrap;max-height:260px;overflow:hidden}
+.rel-head{display:flex;align-items:baseline;gap:12px;margin:8px 0 16px}
+.rel-head h2{font-size:18px;font-weight:800}
+.rel-head .line{flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+.rel-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:960px){.rel-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.rel-grid{grid-template-columns:1fr}}
+.rel{display:block;padding:16px 16px 14px;border-radius:14px;background:var(--surface);border:1px solid var(--line);transition:.2s}
+.rel:hover{transform:translateY(-3px);border-color:var(--line-hi);box-shadow:var(--glow)}
+.rel .lb{margin-bottom:9px;display:inline-block}
+.rel h3{font-size:14.5px;font-weight:700;line-height:1.45;margin-bottom:11px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.rel .m{font-size:11px;color:var(--muted);display:flex;gap:10px}
+.blk{border-radius:16px;background:var(--surface);border:1px solid var(--line);padding:20px 22px;margin-bottom:24px}
+.blk h2{font-size:17px;font-weight:800;margin-bottom:12px;display:flex;align-items:center;gap:9px}
+.blk h2::before{content:"";width:4px;height:16px;border-radius:2px;background:var(--violet)}
+.blk ul{list-style:none}
+.blk li{padding:6px 0;border-bottom:1px solid var(--line);font-size:13.5px}
+.blk li:last-child{border-bottom:0}
+.blk .meta{color:var(--muted);font-size:12px}
+footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:var(--muted);font-size:12px}
+footer .q{color:var(--orange-2);font-size:14px;margin-bottom:8px}
+footer a{color:var(--muted);margin:0 6px}
+footer a:hover{color:var(--cyan)}
+.bg-toggle{position:fixed;right:18px;bottom:18px;z-index:70;display:flex;gap:6px;background:rgba(12,10,26,.9);border:1px solid var(--line);border-radius:12px;padding:7px;backdrop-filter:blur(10px);box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.bg-toggle button{padding:6px 11px;border:0;border-radius:8px;background:transparent;color:var(--muted);font-size:12px;font-weight:600}
+.bg-toggle button.on{background:linear-gradient(135deg,rgba(167,139,250,.3),rgba(34,211,238,.2));color:#fff}
+.layout-note{position:fixed;left:18px;bottom:18px;z-index:70;font-size:11px;color:var(--muted);background:rgba(12,10,26,.8);border:1px solid var(--line);border-radius:8px;padding:7px 11px;backdrop-filter:blur(8px)}
+@media(max-width:640px){.layout-note{display:none}}
 </style>
 </head>
-<body>
-<div class="wrap">
-  <div class="crumb"><a href="../">深夜文库</a> &gt; <a href="../category/dushi">都市激情</a> &gt; <span>【挣扎的欲望】</span></div>
-
-  <h1>【挣扎的欲望】</h1>
-  <div class="sub">
-    <span class="badge">TXT</span>
-    <span class="badge">都市激情</span>
-    <span class="badge" style="color:#5ad48a;border-color:#2c7a4b">全本免费</span>
-    
+<body data-bg="soft">
+<div id="bgCharacter"></div>
+<header>
+  <div class="wrap">
+    <div class="head-row">
+      <a href="/" class="logo"><span class="moon">🌙</span>深夜文库</a>
+      <form class="search" id="searchForm" action="/" method="get">
+        <input id="q" name="q" type="search" placeholder="搜索书名 / 作者 / 分类" />
+        <button type="submit" title="搜索">🔍</button>
+      </form>
+      <div class="head-actions">
+        <a class="hbtn" href="/">☰ 分类</a>
+        <a class="hbtn" href="/">📚 书架</a>
+        <a class="hbtn primary" href="/">👤 登录</a>
+      </div>
+    </div>
+    <div class="nav-row">
+      <div class="cat-row"><div class="cat-strip" id="catStrip"></div></div>
+      <div class="chan-row"><div class="channels">
+        <a class="chan on" href="/">推荐</a><a class="chan" href="/">最热</a><a class="chan" href="/">最新</a>
+      </div></div>
+    </div>
   </div>
+</header>
+<main class="wrap">
+  <div class="crumb"><a href="/">深夜文库</a><span class="sep">›</span><a href="/category/dushi">都市激情</a><span class="sep">›</span><span>【挣扎的欲望】</span></div>
+  <div id="catStripData" data-cats="[&quot;都市激情&quot;,&quot;真实体验&quot;,&quot;人妻熟女&quot;,&quot;经验故事&quot;,&quot;古典武侠&quot;,&quot;校园之恋&quot;,&quot;家庭乱伦&quot;,&quot;猎奇另类&quot;]" data-cur="都市激情" style="display:none"></div>
 
-  <div class="meta-row"><b>作者：</b>佚名</div>
-  <div class="meta-row"><b>分类：</b>都市激情</div>
-  <div class="meta-row"><b>格式：</b>TXT</div>
-  <div class="meta-row"><b>状态：</b><span style="color:var(--orange)">已完结</span> <b style="margin-left:12px">字数：</b>4.3 万字 <b style="margin-left:12px">章节：</b>25 章 <b style="margin-left:12px">更新：</b>2026-03-12</div>
-  <div class="meta-row"><b>主要人物：</b>本书主要角色及人物关系详见正文（由作者原创塑造）</div>
-  
-
-  <div data-ad-slot="content-top" style="margin:14px 0;text-align:center"></div>
-  <a class="btn" href="../read?id=260&amp;u=book%2F%25E3%2580%2590%25E6%258C%25A3%25E6%2589%258E%25E7%259A%2584%25E6%25AC%25B2%25E6%259C%259B%25E3%2580%2591.txt&amp;t=%E3%80%90%E6%8C%A3%E6%89%8E%E7%9A%84%E6%AC%B2%E6%9C%9B%E3%80%91&amp;free=1">▶ 开始阅读</a>
-  <p class="meta-row">TXT 格式，已自动切分章节，支持逐章阅读、进度记忆。</p>
-
-  <section class="block"><h2 class="sec-title">章节目录</h2><ul class="ch-list"><li><span class="ch-no">1.</span> <a href="https://shenye.72tool.com/chapter/260/1">第 1 段</a></li><li><span class="ch-no">2.</span> <a href="https://shenye.72tool.com/chapter/260/2">第 2 段</a></li><li><span class="ch-no">3.</span> <a href="https://shenye.72tool.com/chapter/260/3">第 3 段</a></li><li><span class="ch-no">4.</span> <a href="https://shenye.72tool.com/chapter/260/4">第 4 段</a></li><li><span class="ch-no">5.</span> <a href="https://shenye.72tool.com/chapter/260/5">第 5 段</a></li><li><span class="ch-no">6.</span> <a href="https://shenye.72tool.com/chapter/260/6">第 6 段</a></li><li><span class="ch-no">7.</span> <a href="https://shenye.72tool.com/chapter/260/7">第 7 段</a></li><li><span class="ch-no">8.</span> <a href="https://shenye.72tool.com/chapter/260/8">第 8 段</a></li><li><span class="ch-no">9.</span> <a href="https://shenye.72tool.com/chapter/260/9">第 9 段</a></li><li><span class="ch-no">10.</span> <a href="https://shenye.72tool.com/chapter/260/10">第 10 段</a></li><li><span class="ch-no">11.</span> <a href="https://shenye.72tool.com/chapter/260/11">第 11 段</a></li><li><span class="ch-no">12.</span> <a href="https://shenye.72tool.com/chapter/260/12">第 12 段</a></li><li><span class="ch-no">13.</span> <a href="https://shenye.72tool.com/chapter/260/13">第 13 段</a></li><li><span class="ch-no">14.</span> <a href="https://shenye.72tool.com/chapter/260/14">第 14 段</a></li><li><span class="ch-no">15.</span> <a href="https://shenye.72tool.com/chapter/260/15">第 15 段</a></li><li><span class="ch-no">16.</span> <a href="https://shenye.72tool.com/chapter/260/16">第 16 段</a></li><li><span class="ch-no">17.</span> <a href="https://shenye.72tool.com/chapter/260/17">第 17 段</a></li><li><span class="ch-no">18.</span> <a href="https://shenye.72tool.com/chapter/260/18">第 18 段</a></li><li><span class="ch-no">19.</span> <a href="https://shenye.72tool.com/chapter/260/19">第 19 段</a></li><li><span class="ch-no">20.</span> <a href="https://shenye.72tool.com/chapter/260/20">第 20 段</a></li><li><span class="ch-no">21.</span> <a href="https://shenye.72tool.com/chapter/260/21">第 21 段</a></li><li><span class="ch-no">22.</span> <a href="https://shenye.72tool.com/chapter/260/22">第 22 段</a></li><li><span class="ch-no">23.</span> <a href="https://shenye.72tool.com/chapter/260/23">第 23 段</a></li><li><span class="ch-no">24.</span> <a href="https://shenye.72tool.com/chapter/260/24">第 24 段</a></li><li><span class="ch-no">25.</span> <a href="https://shenye.72tool.com/chapter/260/25">第 25 段</a></li></ul><p class="ch-count">全文共 25 章，点击章名可进入独立章节页阅读。</p></section>
-  <section class="block"><h2 class="sec-title">正文预览</h2><div class="preview-text">挣扎的欲望 作者：隔壁老王时间：2019-11-16 05:06 书名：挣扎的欲望 作者：weisiman 第一章 沦陷魔爪 24岁的美丽女孩李小玉是某大型生物制药公司里的普通文职人员，她和本公司的技术员刘飞自由恋爱并组成了家庭。 在同事眼中，小玉是一位保守的女性，虽然她的美貌会让同事们自觉不自觉的多看上两眼，有些年轻人甚至会看出了神，而忘记手头的工作。 每次遇到这种情况，被同事们称为老于的秃顶老头——办公室主任于国平总是推推鼻梁上的小眼镜，狠狠的拍一下这个出神的愣头青后脑勺。 而此时的李小玉总是在努力的工作，好像一切都与他没有关系。 在刘飞眼里，小玉是一位贤惠的妻子，对自己的照料无微不至。 更让刘飞兴奋的是爱妻非常美丽，那长长的黑发，坚挺的乳房，光滑的皮肤，让他迷恋，也让他自豪。 在床上小玉更是将刘飞服侍的舒舒服服，让他每次都爽快的将白浓的精液射进那好似能吸人魂魄的小穴里。 但是小玉却有自己的秘密。 通俗一点来说呢，她是一个暴露狂，同时她对语言羞辱也特别的敏感。 小玉最大的梦想就是全身赤裸的在人声鼎沸的闹市区走一圈。 她总是幻想在闹市之中，自己修长的双腿迈开优雅的步伐，浑圆的屁股左右摆动着，惑人的水蛇腰不断的舞动，自己将桃形的乳房高高的挺起，面带笑容，长发被微风拂起。 周围的人用或惊讶、或色情、或欣赏、或嫉妒的眼神死盯着她看，嘴里不断骂出最难听的话语来侮辱她。 自己的乳头则因兴奋的挺立，小穴也因兴奋而变得泥泞不堪。 但幻想毕竟是幻想，小玉还从来没有干过那么大胆的事情，不过悄悄的暴露一下还是有的。 比如今天晚上，小玉在单位加班工作，等工作结束，偌大的办公大楼里已经一个人也没有了，到处漆黑一片。 小玉突然有了一个大胆的念头。 她蹲在自己的办公隔断里，慢慢的脱下洋装，露出里面半透明的性感内衣，再次确认周围没有任何动静后她把内裤胸罩都脱了下来，高跟鞋也丢在了一边。 这是小玉第一次…</div></section>
-
-  
-
-  <section class="block">
-    <h2 class="sec-title">同类推荐</h2>
-    <ul class="rel-list"><li><a href="./1" class="rel-link">测试书籍A</a> <span class="rel-meta">· 作者A · 都市激情</span></li><li><a href="./2" class="rel-link">测试书籍B</a> <span class="rel-meta">· 作者B · 都市激情</span></li><li><a href="./3" class="rel-link">测试书籍C（纯文本TXT示例）</a> <span class="rel-meta">· 作者C · 都市激情</span></li><li><a href="./4" class="rel-link">借种</a> <span class="rel-meta">·  · 都市激情</span></li><li><a href="./6" class="rel-link">《一个太监闯内宫》全集</a> <span class="rel-meta">·  · 都市激情</span></li><li><a href="./7" class="rel-link">《一辈子住在你的子宫》（全本）</a> <span class="rel-meta">· 我得天下 · 都市激情</span></li><li><a href="./8" class="rel-link">《七色畸恋》</a> <span class="rel-meta">· 童逸影 · 都市激情</span></li><li><a href="./10" class="rel-link">《不伦的爱情》（全本）</a> <span class="rel-meta">· 733 · 都市激情</span></li></ul>
+  <section class="book-hero">
+    <div class="cover"><span class="crown">✦ 编辑推荐</span><div class="ct">【挣扎的欲望】</div><div class="cb">深夜文库 · 都市激情</div></div>
+    <div class="info">
+      <h1>【挣扎的欲望】</h1>
+      <div class="labels">
+        <span class="lb txt">TXT</span>
+        <span class="lb cat">都市激情</span>
+        <span class="lb free">全本免费</span>
+        <span class="lb done">已完结</span>
+      </div>
+      <div class="facts">
+        <div class="fact"><b>作者：</b>佚名</div>
+        <div class="fact"><b>分类：</b>都市激情</div>
+        <div class="fact"><b>格式：</b>TXT · 自动切章</div>
+        <div class="fact"><b>状态：</b><span class="orange">已完结</span></div>
+        <div class="fact"><b>字数：</b>4.3 万字</div>
+        <div class="fact"><b>章节：</b>25 章</div>
+        <div class="fact"><b>更新：</b>2026-03-12</div>
+        <div class="fact"><b>阅读：</b>2,310 次</div>
+      </div>
+      <div class="intro"><div class="ilabel">内容简介 <span class="auto">· 系统自动生成的作品信息</span></div>《【挣扎的欲望】》是都市激情类的TXT电子书，共 25 章，约 4.3 万字。作品由作者原创，人物与情节均属虚构，适合碎片时间连续阅读。</div>
+      <div class="cta-row">
+        <a class="btn-read" href="../read?id=260&amp;u=book%2F%25E3%2580%2590%25E6%258C%25A3%25E6%2589%258E%25E7%259A%2584%25E6%25AC%25B2%25E6%259C%259B%25E3%2580%2591.txt&amp;t=%E3%80%90%E6%8C%A3%E6%89%8E%E7%9A%84%E6%AC%B2%E6%9C%9B%E3%80%91&amp;free=1">▶ 开始阅读</a>
+        <button class="btn-fav" id="favBtn" type="button">♥ 加入书架</button>
+        <div class="rating"><span>评分</span><span class="stars" id="stars"></span></div>
+      </div>
+    </div>
   </section>
 
-  <div data-ad-slot="content-bottom" style="margin:18px 0;text-align:center"></div>
-  <div class="foot"><a href="../">返回深夜文库首页</a> · 共 1503 本在线小说<br />
-    <a href="../privacy">隐私政策</a> · <a href="../dmca">版权投诉</a> · <a href="../report">内容举报/审核</a></div>
+  <div class="ad-slot" data-ad-slot="content-top"></div>
+
+  <section class="catalog"><div class="cat-head"><h2>章节目录</h2><span class="count">共 25 章</span><div class="cat-tools"><input class="cat-search" id="chSearch" placeholder="搜索章节 / 输入序号" /><button class="cat-sort" id="chSort" type="button">正序 ⇅</button></div></div><div class="ch-grid" id="chGrid"></div></section>
+
+  <section class="prev-box"><h2 class="">正文预览</h2><div class="preview-text">挣扎的欲望 作者：隔壁老王时间：2019-11-16 05:06 书名：挣扎的欲望 作者：weisiman 第一章 沦陷魔爪 24岁的美丽女孩李小玉是某大型生物制药公司里的普通文职人员，她和本公司的技术员刘飞自由恋爱并组成了家庭。 在同事眼中，小玉是一位保守的女性，虽然她的美貌会让同事们自觉不自觉的多看上两眼，有些年轻人甚至会看出了神，而忘记手头的工作。 每次遇到这种情况，被同事们称为老于的秃顶老头——办公室主任于国平总是推推鼻梁上的小眼镜，狠狠的拍一下这个出神的愣头青后脑勺。 而此时的李小玉总是在努力的工作，好像一切都与他没有关系。 在刘飞眼里，小玉是一位贤惠的妻子，对自己的照料无微不至。 更让刘飞兴奋的是爱妻非常美丽，那长长的黑发，坚挺的乳房，光滑的皮肤，让他迷恋，也让他自豪。 在床上小玉更是将刘飞服侍的舒舒服服，让他每次都爽快的将白浓的精液射进那好似能吸人魂魄的小穴里。 但是小玉却有自己的秘密。 通俗一点来说呢，她是一个暴露狂，同时她对语言羞辱也特别的敏感。 小玉最大的梦想就是全身赤裸的在人声鼎沸的闹市区走一圈。 她总是幻想在闹市之中，自己修长的双腿迈开优雅的步伐，浑圆的屁股左右摆动着，惑人的水蛇腰不断的舞动，自己将桃形的乳房高高的挺起，面带笑容，长发被微风拂起。 周围的人用或惊讶、或色情、或欣赏、或嫉妒的眼神死盯着她看，嘴里不断骂出最难听的话语来侮辱她。 自己的乳头则因兴奋的挺立，小穴也因兴奋而变得泥泞不堪。 但幻想毕竟是幻想，小玉还从来没有干过那么大胆的事情，不过悄悄的暴露一下还是有的。 比如今天晚上，小玉在单位加班工作，等工作结束，偌大的办公大楼里已经一个人也没有了，到处漆黑一片。 小玉突然有了一个大胆的念头。 她蹲在自己的办公隔断里，慢慢的脱下洋装，露出里面半透明的性感内衣，再次确认周围没有任何动静后她把内裤胸罩都脱了下来，高跟鞋也丢在了一边。 这是小玉第一次…</div></section>
+
+  
+
+  <section><div class="rel-head"><h2>同类推荐</h2><span class="line"></span></div><div class="rel-grid">
+    <a class="rel" href="./1"><span class="lb cat">都市激情</span><h3>测试书籍A</h3><div class="m"><span>作者A</span><span>TXT</span></div></a><a class="rel" href="./2"><span class="lb cat">都市激情</span><h3>测试书籍B</h3><div class="m"><span>作者B</span><span>TXT</span></div></a><a class="rel" href="./3"><span class="lb cat">都市激情</span><h3>测试书籍C（纯文本TXT示例）</h3><div class="m"><span>作者C</span><span>TXT</span></div></a><a class="rel" href="./4"><span class="lb cat">都市激情</span><h3>借种</h3><div class="m"><span>佚名</span><span>TXT</span></div></a><a class="rel" href="./6"><span class="lb cat">都市激情</span><h3>《一个太监闯内宫》全集</h3><div class="m"><span>佚名</span><span>TXT</span></div></a><a class="rel" href="./7"><span class="lb cat">都市激情</span><h3>《一辈子住在你的子宫》（全本）</h3><div class="m"><span>我得天下</span><span>TXT</span></div></a>
+  </div></section>
+
+  <div class="ad-slot" data-ad-slot="content-bottom"></div>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="q">每一个夜晚，都有一个值得读完的故事。</div>
+    <div>🌙 深夜文库 · 原创中文成人文学 · 仅面向成年读者</div>
+    <div style="margin-top:10px">
+      <a href="/privacy">隐私政策</a>·<a href="/dmca">版权投诉</a>·<a href="/report">内容举报</a>·<a href="/advertising">广告合作</a>·<a href="/contact">联系我们</a>·<a href="/terms">使用条款</a>
+    </div>
+  </div>
+</footer>
+<div class="bg-toggle" id="bgToggle">
+  <button data-bg="soft" class="on">弱化背景</button><button data-bg="off">无背景</button><button data-bg="full">原版背景</button>
 </div>
+<div class="layout-note">书籍详情页 · 点击「开始阅读」进入阅读页</div>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var id='260';
+  // 分类 chips
+  var cd=$('catStripData');
+  if(cd){
+    var cats=[];try{cats=JSON.parse(cd.getAttribute('data-cats'))||[]}catch(e){}
+    var cur=cd.getAttribute('data-cur');
+    $('catStrip').innerHTML=cats.map(function(c){return '<a class="chip'+(c===cur?' on':'')+'" href="/">' + c + '</a>'}).join('');
+  }
+  // 章节目录：搜索 + 正倒序 + 已读/进度
+  var chapters=[{"n":1,"t":"第 1 段","u":"https://shenye.72tool.com/chapter/260/1"},{"n":2,"t":"第 2 段","u":"https://shenye.72tool.com/chapter/260/2"},{"n":3,"t":"第 3 段","u":"https://shenye.72tool.com/chapter/260/3"},{"n":4,"t":"第 4 段","u":"https://shenye.72tool.com/chapter/260/4"},{"n":5,"t":"第 5 段","u":"https://shenye.72tool.com/chapter/260/5"},{"n":6,"t":"第 6 段","u":"https://shenye.72tool.com/chapter/260/6"},{"n":7,"t":"第 7 段","u":"https://shenye.72tool.com/chapter/260/7"},{"n":8,"t":"第 8 段","u":"https://shenye.72tool.com/chapter/260/8"},{"n":9,"t":"第 9 段","u":"https://shenye.72tool.com/chapter/260/9"},{"n":10,"t":"第 10 段","u":"https://shenye.72tool.com/chapter/260/10"},{"n":11,"t":"第 11 段","u":"https://shenye.72tool.com/chapter/260/11"},{"n":12,"t":"第 12 段","u":"https://shenye.72tool.com/chapter/260/12"},{"n":13,"t":"第 13 段","u":"https://shenye.72tool.com/chapter/260/13"},{"n":14,"t":"第 14 段","u":"https://shenye.72tool.com/chapter/260/14"},{"n":15,"t":"第 15 段","u":"https://shenye.72tool.com/chapter/260/15"},{"n":16,"t":"第 16 段","u":"https://shenye.72tool.com/chapter/260/16"},{"n":17,"t":"第 17 段","u":"https://shenye.72tool.com/chapter/260/17"},{"n":18,"t":"第 18 段","u":"https://shenye.72tool.com/chapter/260/18"},{"n":19,"t":"第 19 段","u":"https://shenye.72tool.com/chapter/260/19"},{"n":20,"t":"第 20 段","u":"https://shenye.72tool.com/chapter/260/20"},{"n":21,"t":"第 21 段","u":"https://shenye.72tool.com/chapter/260/21"},{"n":22,"t":"第 22 段","u":"https://shenye.72tool.com/chapter/260/22"},{"n":23,"t":"第 23 段","u":"https://shenye.72tool.com/chapter/260/23"},{"n":24,"t":"第 24 段","u":"https://shenye.72tool.com/chapter/260/24"},{"n":25,"t":"第 25 段","u":"https://shenye.72tool.com/chapter/260/25"}];
+  var asc=true,prog=0;
+  try{prog=parseInt(localStorage.getItem('ebook_progress_'+id)||'0',10)||0}catch(e){}
+  function render(filter){
+    var grid=$('chGrid');if(!grid)return;
+    var list=chapters.slice();
+    if(filter){var q=filter.trim().toLowerCase();list=list.filter(function(c){return ('第'+c.n+'段').indexOf(filter)>-1||String(c.n)===filter||(c.t||'').toLowerCase().indexOf(q)>-1})}
+    if(!asc)list=list.slice().reverse();
+    grid.innerHTML=list.map(function(c){
+      var cls='ch',tag='';var read=false;
+      try{read=parseInt(localStorage.getItem('ebook_progress_'+id)||'0',10)>c.n}catch(e){}
+      if(read){cls+=' read';tag='<span style="font-size:11px;opacity:.6">✓</span>'}
+      if(prog===c.n){cls+=' progress';tag='<span class="now">读到这</span>'}
+      var title=c.t||('第 '+c.n+' 段');
+      var inner='<span class="no">'+c.n+'.</span><span class="t">'+title+'</span>'+tag;
+      if(c.u){return '<a class="'+cls+'" href="'+c.u+'">'+inner+'</a>'}
+      return '<span class="'+cls+'">'+inner+'</span>';
+    }).join('')||'<div style="color:var(--muted);padding:20px">没有匹配的章节</div>';
+  }
+  render('');
+  var s=$('chSearch');if(s)s.addEventListener('input',function(){render(s.value)});
+  var b=$('chSort');if(b)b.addEventListener('click',function(){asc=!asc;b.textContent=(asc?'正序':'倒序')+' ⇅';render(s?s.value:'')});
+  // 收藏（与首页共用 ebook_favs）
+  function getFavs(){try{return new Set(JSON.parse(localStorage.getItem('ebook_favs')||'[]').map(String))}catch(e){return new Set()}}
+  function setFavs(set){try{localStorage.setItem('ebook_favs',JSON.stringify([...set]))}catch(e){}}
+  var favBtn=$('favBtn'),favs=getFavs();
+  function drawFav(){var on=favs.has(String(id));favBtn.classList.toggle('on',on);favBtn.textContent=on?'✓ 已在书架':'♥ 加入书架'}
+  drawFav();
+  favBtn.addEventListener('click',function(){if(favs.has(String(id)))favs.delete(String(id));else favs.add(String(id));setFavs(favs);drawFav()});
+  // 评分（与首页共用 ebook_rating_ID）
+  var stars=$('stars'),my=0;
+  try{my=parseInt(localStorage.getItem('ebook_rating_'+id)||'0',10)||0}catch(e){}
+  function drawStars(){var h='';for(var i=1;i<=5;i++)h+=(i<=my?'★':'<span class="dim">★</span>');stars.innerHTML=h}
+  drawStars();
+  stars.addEventListener('click',function(e){var r=stars.getBoundingClientRect();var x=e.clientX-r.left;my=Math.max(1,Math.min(5,Math.round(x/(r.width/5))));try{localStorage.setItem('ebook_rating_'+id,String(my))}catch(err){}drawStars()});
+  // 背景三档
+  try{var bg=localStorage.getItem('sy_detail_bg')||'soft';document.body.setAttribute('data-bg',bg)}catch(e){}
+  document.querySelectorAll('#bgToggle button').forEach(function(x){x.onclick=function(){document.querySelectorAll('#bgToggle button').forEach(function(y){y.classList.remove('on')});x.classList.add('on');document.body.setAttribute('data-bg',x.getAttribute('data-bg'));try{localStorage.setItem('sy_detail_bg',x.getAttribute('data-bg'))}catch(e){}}});
+})();
+</script>
 <script src="/agegate.js" defer></script>
-<!-- 广告：Adsterra（解析期写入，必须同步加载，勿加 defer/async） -->
+<script src="/ads.js" defer></script>
 <script src="/adboot.js"></script>
 <script src="/adfoot.js"></script>
 </body>

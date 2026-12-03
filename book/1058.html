@@ -1,9 +1,11 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" class="dark">
 <head>
 <meta name="juicyads-site-verification" content="a57a2d3763d0bc82cc042c5cd227057a" />
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!-- 本页自带完整样式，跳过全局 theme.css / mobile-adapt.css 注入（避免背景与布局冲突） -->
+<meta name="sy-skip" content="theme" data-sy-theme="1" data-sy-mobile="1" />
 <title>江山云罗 - 佚名 - 在线阅读 | 深夜文库</title>
 <meta name="description" content="江山云罗，作者佚名，都市激情类TXT电子书。提供在线阅读、章节目录与正文预览。" />
 <meta name="keywords" content="江山云罗,佚名,都市激情,在线阅读,小说,TXT" />
@@ -23,75 +25,274 @@
 <meta name="twitter:description" content="江山云罗，作者佚名，都市激情类TXT电子书。提供在线阅读、章节目录与正文预览。" />
 <meta name="twitter:image" content="https://pub-0286f9f1305243479f676d853bc3c827.r2.dev/cover/1058.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Book","name":"江山云罗","author":{"@type":"Person","name":"佚名"},"genre":"都市激情","bookFormat":"EBook","inLanguage":"zh-CN","url":"https://shenye.72tool.com/book/1058","description":"江山云罗，作者佚名，都市激情类TXT电子书。提供在线阅读、章节目录与正文预览。","numberOfPages":8}</script>
-<script src="/ads.js" defer></script>
+<script src="/analytics.js" defer></script>
 <style>
-  :root{ --bg:#0d0d0d; --card:#161616; --fg:#e5e5e5; --muted:#9a9a9a; --orange:#ff9500; --line:#262626; }
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8}
-  a{color:var(--orange);text-decoration:none}
-  a:hover{text-decoration:underline}
-  .wrap{max-width:820px;margin:0 auto;padding:24px 18px 60px}
-  .crumb{font-size:13px;color:var(--muted);margin-bottom:18px}
-  h1{font-size:26px;margin:0 0 6px}
-  .sub{color:var(--muted);font-size:14px;margin-bottom:18px}
-  .badge{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:2px 10px;font-size:12px;margin-right:8px;color:#cfcfcf}
-  .btn{display:inline-block;background:var(--orange);color:#111;font-weight:600;padding:12px 26px;border-radius:10px;margin:18px 0;font-size:15px}
-  .block{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:18px 0}
-  .sec-title{font-size:17px;margin:0 0 12px;color:#fff;border-left:3px solid var(--orange);padding-left:10px}
-  .meta-row{font-size:14px;color:var(--muted);margin:4px 0}
-  .meta-row b{color:#ddd;font-weight:600}
-  .intro{font-size:15px;color:#cfcfcf;margin-top:6px}
-  .ch-list{list-style:none;padding:0;margin:0;columns:2;column-gap:24px}
-  .ch-list li{font-size:14px;color:#cfcfcf;padding:3px 0;break-inside:avoid}
-  .ch-no{color:var(--orange);margin-right:4px}
-  .ch-count{font-size:13px;color:var(--muted);margin-top:10px}
-  .preview-text{font-size:15px;color:#d8d8d8;text-indent:2em;white-space:pre-wrap}
-  .rel-list{list-style:none;padding:0;margin:0}
-  .rel-list li{padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
-  .rel-meta{color:var(--muted);font-size:12px}
-  .foot{margin-top:30px;font-size:13px;color:var(--muted);text-align:center}
-  @media(max-width:600px){ .ch-list{columns:1} }
+:root{--bg:#08070f;--bg2:#0d0b1a;--surface:rgba(20,17,38,.72);--surface-2:rgba(28,24,50,.82);--surface-solid:#141124;--line:rgba(148,120,255,.18);--line-hi:rgba(148,120,255,.45);--text:#ece9ff;--text-2:#bfb9e0;--muted:#8b85ad;--orange:#ff9500;--orange-2:#ffb84d;--violet:#a78bfa;--cyan:#22d3ee;--pink:#f472b6;--green:#34d399;--glow:0 0 22px rgba(167,139,250,.20);--radius:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);min-height:100vh;line-height:1.5;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-3;background:radial-gradient(1px 1px at 12% 18%,rgba(255,255,255,.55),transparent),radial-gradient(1px 1px at 34% 72%,rgba(199,210,254,.45),transparent),radial-gradient(1.5px 1.5px at 58% 32%,rgba(34,211,238,.5),transparent),radial-gradient(ellipse 78% 52% at 8% -8%,rgba(107,52,205,.30),transparent 62%),radial-gradient(ellipse 68% 48% at 92% 2%,rgba(14,116,164,.20),transparent 58%),linear-gradient(180deg,#08070f,#0d0b1a 55%,#08070f)}
+body::after{content:"";position:fixed;top:0;left:0;right:0;height:2px;z-index:120;pointer-events:none;background:linear-gradient(90deg,transparent,rgba(167,139,250,.85),rgba(34,211,238,.85),rgba(240,171,252,.85),transparent);box-shadow:0 0 14px rgba(167,139,250,.55)}
+#bgCharacter{position:fixed;inset:0 0 0 auto;width:62%;z-index:-2;pointer-events:none;background-image:url('/bg-character.jpg');background-repeat:no-repeat;background-position:right top;background-size:cover;opacity:.16;transition:opacity .35s ease,width .35s ease;-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.25) 38%,rgba(0,0,0,.75) 100%);mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.25) 38%,rgba(0,0,0,.75) 100%)}
+body[data-bg="off"] #bgCharacter{opacity:0}
+body[data-bg="full"] #bgCharacter{width:100%;opacity:.5;-webkit-mask-image:none;mask-image:none}
+a{color:var(--violet);text-decoration:none}
+button,input{font-family:inherit}
+button{cursor:pointer;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:80;background:linear-gradient(90deg,rgba(9,7,20,.94),rgba(19,14,40,.92));border-bottom:1px solid var(--line);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 8px 30px rgba(0,0,0,.45),inset 0 -1px 0 rgba(167,139,250,.12)}
+.head-row{height:64px;display:flex;align-items:center;gap:18px}
+.logo{display:flex;align-items:center;gap:8px;flex-shrink:0;font-size:19px;font-weight:800;letter-spacing:.5px;color:var(--orange);text-shadow:0 0 16px rgba(255,149,0,.35);white-space:nowrap}
+.logo .moon{font-size:22px}
+.search{flex:1;max-width:620px;margin:0 auto;position:relative;display:flex;align-items:center;background:rgba(7,6,16,.85);border:1px solid var(--line);border-radius:12px;transition:border-color .2s,box-shadow .2s}
+.search:focus-within{border-color:var(--line-hi);box-shadow:0 0 0 3px rgba(167,139,250,.12)}
+.search input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:var(--text);padding:11px 14px;font-size:14px}
+.search input::placeholder{color:#6f6a8c}
+.search button{margin:4px;width:38px;height:36px;border:0;border-radius:9px;background:linear-gradient(135deg,var(--orange),var(--orange-2));color:#1a1206;font-size:16px;font-weight:700}
+.head-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.hbtn{display:flex;align-items:center;gap:6px;height:38px;padding:0 13px;background:rgba(148,120,255,.08);border:1px solid var(--line);border-radius:10px;color:var(--text-2);font-size:13px;font-weight:600;transition:.2s;white-space:nowrap}
+.hbtn:hover{background:rgba(148,120,255,.16);border-color:var(--line-hi);color:var(--text)}
+.hbtn.primary{background:linear-gradient(135deg,rgba(255,149,0,.18),rgba(255,149,0,.08));border-color:rgba(255,149,0,.35);color:var(--orange-2)}
+.nav-row{display:flex;flex-direction:column;border-top:1px solid rgba(148,120,255,.08);padding-top:3px}
+.cat-row{display:flex;align-items:center;gap:10px;padding:5px 0 8px;border-bottom:1px solid rgba(148,120,255,.12)}
+.cat-strip{flex:1;display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;padding:3px 0;-webkit-mask-image:linear-gradient(90deg,#000 94%,transparent);mask-image:linear-gradient(90deg,#000 94%,transparent)}
+.cat-strip::-webkit-scrollbar{display:none}
+.chip{padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(148,120,255,.05);color:var(--text-2);font-size:12.5px;white-space:nowrap;transition:.2s}
+.chip.on{background:linear-gradient(135deg,rgba(167,139,250,.28),rgba(34,211,238,.16));border-color:var(--line-hi);color:#fff}
+.chan-row{display:flex;align-items:center;height:44px;gap:4px}
+.channels{display:flex;gap:8px}
+.chan{padding:7px 20px;border:0;border-radius:9px;background:transparent;color:var(--muted);font-size:15px;font-weight:700;position:relative}
+.chan.on{color:var(--orange-2);background:rgba(255,149,0,.10)}
+.chan.on::after{content:"";position:absolute;left:20px;right:20px;bottom:-2px;height:2px;border-radius:2px;background:var(--orange);box-shadow:0 0 10px var(--orange)}
+main{padding:24px 0 60px}
+.crumb{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted);margin-bottom:20px;flex-wrap:wrap}
+.crumb a{color:var(--muted)}
+.crumb a:hover{color:var(--cyan)}
+.crumb .sep{opacity:.5}
+.book-hero{display:grid;grid-template-columns:200px 1fr;gap:30px;padding:28px;border-radius:20px;background:var(--surface);border:1px solid var(--line);backdrop-filter:blur(16px);box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 18px 44px rgba(0,0,0,.45);margin-bottom:24px}
+@media(max-width:760px){.book-hero{grid-template-columns:1fr;gap:18px;padding:20px}}
+.cover{position:relative;aspect-ratio:3/4;border-radius:14px;overflow:hidden;background:linear-gradient(155deg,#2b1b4d 0%,#1a2a4d 45%,#3d1f3a 100%);border:1px solid var(--line-hi);box-shadow:0 12px 30px rgba(0,0,0,.5),var(--glow);display:flex;flex-direction:column;justify-content:flex-end;padding:18px}
+.cover::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,rgba(167,139,250,.35),transparent 55%),radial-gradient(circle at 80% 80%,rgba(34,211,238,.22),transparent 55%)}
+.cover .ct{position:relative;font-size:17px;font-weight:900;line-height:1.35;letter-spacing:.5px;text-shadow:0 2px 12px rgba(0,0,0,.7);display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.cover .cb{position:relative;font-size:11px;color:var(--text-2);margin-top:8px;opacity:.85}
+.cover .crown{position:absolute;top:14px;left:14px;font-size:11px;font-weight:800;color:var(--orange-2);padding:3px 8px;border-radius:6px;background:rgba(255,149,0,.15);border:1px solid rgba(255,149,0,.35)}
+.info h1{font-size:28px;font-weight:900;line-height:1.3;margin-bottom:12px;letter-spacing:.3px}
+.labels{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:18px}
+.lb{font-size:11px;font-weight:800;color:#fff;padding:3px 9px;border-radius:6px;letter-spacing:.3px}
+.lb.txt{background:linear-gradient(135deg,#0284c7,#0369a1)}
+.lb.cat{background:rgba(167,139,250,.16);color:var(--text-2);border:1px solid var(--line)}
+.lb.free{background:linear-gradient(135deg,#10b981,#059669)}
+.lb.done{background:rgba(148,120,255,.2);color:var(--text-2);border:1px solid var(--line)}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 20px;margin-bottom:18px}
+@media(max-width:520px){.facts{grid-template-columns:1fr}}
+.fact{font-size:13px;color:var(--muted);display:flex;align-items:center;gap:6px}
+.fact b{color:var(--text-2);font-weight:600}
+.fact .orange{color:var(--orange-2)}
+.intro{padding:14px 16px;margin-bottom:20px;border-radius:12px;background:rgba(7,6,16,.5);border:1px solid var(--line);font-size:13.5px;color:var(--text-2);line-height:1.85}
+.intro .ilabel{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:800;color:var(--cyan);margin-bottom:6px}
+.intro .ilabel::before{content:"✦"}
+.intro .auto{color:var(--muted);font-size:11px;margin-left:8px}
+.cta-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.btn-read{display:inline-flex;align-items:center;gap:10px;padding:13px 30px;border:0;border-radius:12px;font-size:15px;font-weight:800;color:#1a1206;background:linear-gradient(135deg,var(--orange),var(--orange-2));box-shadow:0 8px 24px rgba(255,149,0,.28);transition:.2s}
+.btn-read:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(255,149,0,.4)}
+.btn-fav{display:inline-flex;align-items:center;gap:7px;padding:12px 18px;border-radius:12px;background:rgba(148,120,255,.08);border:1px solid var(--line);color:var(--text-2);font-size:13.5px;font-weight:700;transition:.2s}
+.btn-fav:hover{border-color:var(--line-hi);color:var(--text)}
+.btn-fav.on{color:#fff;background:linear-gradient(135deg,#f43f5e,#e11d48);border-color:transparent}
+.rating{display:flex;align-items:center;gap:6px;margin-left:auto;font-size:12px;color:var(--muted)}
+.rating .stars{color:#fbbf24;font-size:16px;letter-spacing:2px;cursor:pointer}
+.rating .stars span.dim{color:#3f3a56}
+.ad-slot{margin:16px 0;text-align:center;min-height:1px}
+.catalog{border-radius:18px;background:var(--surface);border:1px solid var(--line);backdrop-filter:blur(14px);box-shadow:inset 0 1px 0 rgba(255,255,255,.04),0 14px 36px rgba(0,0,0,.4);padding:24px;margin-bottom:24px}
+.cat-head{display:flex;align-items:center;gap:12px;margin-bottom:20px;flex-wrap:wrap}
+.cat-head h2{font-size:19px;font-weight:800;display:flex;align-items:center;gap:9px}
+.cat-head h2::before{content:"";width:4px;height:18px;border-radius:2px;background:var(--orange);box-shadow:0 0 12px var(--orange)}
+.cat-head .count{font-size:12px;color:var(--muted)}
+.cat-tools{margin-left:auto;display:flex;gap:8px;align-items:center}
+.cat-search{width:180px;padding:8px 12px;border-radius:9px;background:rgba(7,6,16,.7);border:1px solid var(--line);color:var(--text);font-size:12.5px;outline:0}
+.cat-search:focus{border-color:var(--line-hi)}
+.cat-sort{padding:8px 12px;border-radius:9px;background:rgba(148,120,255,.08);border:1px solid var(--line);color:var(--text-2);font-size:12.5px}
+.ch-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px 14px}
+@media(max-width:960px){.ch-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.ch-grid{grid-template-columns:1fr}.cat-search{width:120px}}
+.ch{display:flex;align-items:center;gap:9px;padding:9px 11px;border-radius:9px;background:rgba(148,120,255,.045);border:1px solid rgba(148,120,255,.1);font-size:13px;color:var(--text-2);transition:.18s}
+.ch:hover{background:rgba(167,139,250,.14);border-color:var(--line-hi);color:#fff;transform:translateX(2px)}
+.ch .no{color:var(--muted);font-size:11px;min-width:22px;text-align:right}
+.ch .t{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ch.read{color:var(--muted)}
+.ch.read .t{text-decoration:line-through;opacity:.6}
+.ch.progress{border-color:rgba(255,149,0,.45);background:rgba(255,149,0,.08);color:var(--orange-2)}
+.ch .now{font-size:10px;font-weight:800;color:var(--orange-2);padding:1px 6px;border-radius:5px;background:rgba(255,149,0,.15)}
+.prev-box{border-radius:16px;background:var(--surface);border:1px solid var(--line);padding:20px 22px;margin-bottom:24px}
+.prev-box h2{font-size:17px;font-weight:800;margin-bottom:12px;display:flex;align-items:center;gap:9px}
+.prev-box h2::before{content:"";width:4px;height:16px;border-radius:2px;background:var(--cyan)}
+.prev-text{font-size:14px;color:var(--text-2);line-height:1.95;text-indent:2em;white-space:pre-wrap;max-height:260px;overflow:hidden}
+.rel-head{display:flex;align-items:baseline;gap:12px;margin:8px 0 16px}
+.rel-head h2{font-size:18px;font-weight:800}
+.rel-head .line{flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+.rel-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:960px){.rel-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.rel-grid{grid-template-columns:1fr}}
+.rel{display:block;padding:16px 16px 14px;border-radius:14px;background:var(--surface);border:1px solid var(--line);transition:.2s}
+.rel:hover{transform:translateY(-3px);border-color:var(--line-hi);box-shadow:var(--glow)}
+.rel .lb{margin-bottom:9px;display:inline-block}
+.rel h3{font-size:14.5px;font-weight:700;line-height:1.45;margin-bottom:11px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.rel .m{font-size:11px;color:var(--muted);display:flex;gap:10px}
+.blk{border-radius:16px;background:var(--surface);border:1px solid var(--line);padding:20px 22px;margin-bottom:24px}
+.blk h2{font-size:17px;font-weight:800;margin-bottom:12px;display:flex;align-items:center;gap:9px}
+.blk h2::before{content:"";width:4px;height:16px;border-radius:2px;background:var(--violet)}
+.blk ul{list-style:none}
+.blk li{padding:6px 0;border-bottom:1px solid var(--line);font-size:13.5px}
+.blk li:last-child{border-bottom:0}
+.blk .meta{color:var(--muted);font-size:12px}
+footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:var(--muted);font-size:12px}
+footer .q{color:var(--orange-2);font-size:14px;margin-bottom:8px}
+footer a{color:var(--muted);margin:0 6px}
+footer a:hover{color:var(--cyan)}
+.bg-toggle{position:fixed;right:18px;bottom:18px;z-index:70;display:flex;gap:6px;background:rgba(12,10,26,.9);border:1px solid var(--line);border-radius:12px;padding:7px;backdrop-filter:blur(10px);box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.bg-toggle button{padding:6px 11px;border:0;border-radius:8px;background:transparent;color:var(--muted);font-size:12px;font-weight:600}
+.bg-toggle button.on{background:linear-gradient(135deg,rgba(167,139,250,.3),rgba(34,211,238,.2));color:#fff}
+.layout-note{position:fixed;left:18px;bottom:18px;z-index:70;font-size:11px;color:var(--muted);background:rgba(12,10,26,.8);border:1px solid var(--line);border-radius:8px;padding:7px 11px;backdrop-filter:blur(8px)}
+@media(max-width:640px){.layout-note{display:none}}
 </style>
 </head>
-<body>
-<div class="wrap">
-  <div class="crumb"><a href="../">深夜文库</a> &gt; <a href="../category/dushi">都市激情</a> &gt; <span>江山云罗</span></div>
-
-  <h1>江山云罗</h1>
-  <div class="sub">
-    <span class="badge">TXT</span>
-    <span class="badge">都市激情</span>
-    <span class="badge" style="color:#5ad48a;border-color:#2c7a4b">全本免费</span>
-    
+<body data-bg="soft">
+<div id="bgCharacter"></div>
+<header>
+  <div class="wrap">
+    <div class="head-row">
+      <a href="/" class="logo"><span class="moon">🌙</span>深夜文库</a>
+      <form class="search" id="searchForm" action="/" method="get">
+        <input id="q" name="q" type="search" placeholder="搜索书名 / 作者 / 分类" />
+        <button type="submit" title="搜索">🔍</button>
+      </form>
+      <div class="head-actions">
+        <a class="hbtn" href="/">☰ 分类</a>
+        <a class="hbtn" href="/">📚 书架</a>
+        <a class="hbtn primary" href="/">👤 登录</a>
+      </div>
+    </div>
+    <div class="nav-row">
+      <div class="cat-row"><div class="cat-strip" id="catStrip"></div></div>
+      <div class="chan-row"><div class="channels">
+        <a class="chan on" href="/">推荐</a><a class="chan" href="/">最热</a><a class="chan" href="/">最新</a>
+      </div></div>
+    </div>
   </div>
+</header>
+<main class="wrap">
+  <div class="crumb"><a href="/">深夜文库</a><span class="sep">›</span><a href="/category/dushi">都市激情</a><span class="sep">›</span><span>江山云罗</span></div>
+  <div id="catStripData" data-cats="[&quot;都市激情&quot;,&quot;真实体验&quot;,&quot;人妻熟女&quot;,&quot;经验故事&quot;,&quot;古典武侠&quot;,&quot;校园之恋&quot;,&quot;家庭乱伦&quot;,&quot;猎奇另类&quot;]" data-cur="都市激情" style="display:none"></div>
 
-  <div class="meta-row"><b>作者：</b>佚名</div>
-  <div class="meta-row"><b>分类：</b>都市激情</div>
-  <div class="meta-row"><b>格式：</b>TXT</div>
-  <div class="meta-row"><b>状态：</b><span style="color:var(--orange)">已完结</span> <b style="margin-left:12px">字数：</b>296.9 万字 <b style="margin-left:12px">章节：</b>227 章 <b style="margin-left:12px">更新：</b>2026-03-02</div>
-  <div class="meta-row"><b>主要人物：</b>本书主要角色及人物关系详见正文（由作者原创塑造）</div>
-  
-
-  <div data-ad-slot="content-top" style="margin:14px 0;text-align:center"></div>
-  <a class="btn" href="../read?id=1058&amp;u=book%2F%25E6%25B1%259F%25E5%25B1%25B1%25E4%25BA%2591%25E7%25BD%2597.txt&amp;t=%E6%B1%9F%E5%B1%B1%E4%BA%91%E7%BD%97">▶ 开始阅读</a>
-  <p class="meta-row">TXT 格式，已自动切分章节，支持逐章阅读、进度记忆。</p>
-
-  <section class="block"><h2 class="sec-title">章节目录</h2><ul class="ch-list"><li><span class="ch-no">1.</span> <a href="https://shenye.72tool.com/chapter/1058/1">正文</a></li><li><span class="ch-no">2.</span> <a href="https://shenye.72tool.com/chapter/1058/2">第一章 医闹纠纷 此生何世</a></li><li><span class="ch-no">3.</span> <a href="https://shenye.72tool.com/chapter/1058/3">第二章 青云直跃 艳若虹霓</a></li><li><span class="ch-no">4.</span> <a href="https://shenye.72tool.com/chapter/1058/4">第三章 林中有目 顾盼生辉</a></li><li><span class="ch-no">5.</span> <a href="https://shenye.72tool.com/chapter/1058/5">第一回站在十余丈高的崖下，仰头望去青云崖仿佛直插入云端，吴征很是胆战心惊，只觉这</a></li><li><span class="ch-no">6.</span> <a href="https://shenye.72tool.com/chapter/1058/6">第四章 云罗深旋 大道至理</a></li><li><span class="ch-no">7.</span> <a href="https://shenye.72tool.com/chapter/1058/7">第五章 豪族草芥 门派大比</a></li><li><span class="ch-no">8.</span> <a href="https://shenye.72tool.com/chapter/1058/8">第六章 娇花蒙尘 百媚之体</a></li><li><span class="ch-no">9.</span> <a href="https://shenye.72tool.com/chapter/1058/9">第七章 雌雄莫辨 韩城铁雁</a></li><li><span class="ch-no">10.</span> <a href="https://shenye.72tool.com/chapter/1058/10">第一章 冠盖京华 天威浊浑</a></li><li><span class="ch-no">11.</span> <a href="https://shenye.72tool.com/chapter/1058/11">第二章 君岂有私 仲子逾墙</a></li><li><span class="ch-no">12.</span> <a href="https://shenye.72tool.com/chapter/1058/12">第三章 苦海有涯 孰恩孰怨</a></li><li><span class="ch-no">13.</span> <a href="https://shenye.72tool.com/chapter/1058/13">第四章 锦绣天娇 烟霞茏玉</a></li><li><span class="ch-no">14.</span> <a href="https://shenye.72tool.com/chapter/1058/14">第五章 虎贲骁骑 珠香暗尝</a></li><li><span class="ch-no">15.</span> <a href="https://shenye.72tool.com/chapter/1058/15">第六章 国运图策 僧敲月门</a></li><li><span class="ch-no">16.</span> <a href="https://shenye.72tool.com/chapter/1058/16">第七章 剑飞翼扬 修罗沙场</a></li><li><span class="ch-no">17.</span> <a href="https://shenye.72tool.com/chapter/1058/17">第八章 危城三月 地涌金莲</a></li><li><span class="ch-no">18.</span> <a href="https://shenye.72tool.com/chapter/1058/18">第九章 寒雁归来 夜语呢喃</a></li><li><span class="ch-no">19.</span> <a href="https://shenye.72tool.com/chapter/1058/19">第十章 但为君故 共赴潇湘</a></li><li><span class="ch-no">20.</span> <a href="https://shenye.72tool.com/chapter/1058/20">第一章 出使安邦 符宝之郎</a></li><li><span class="ch-no">21.</span> <a href="https://shenye.72tool.com/chapter/1058/21">第二章 蛇蝎美妇 初心何彷</a></li><li><span class="ch-no">22.</span> <a href="https://shenye.72tool.com/chapter/1058/22">第三章 意有何殇 武道同堂</a></li><li><span class="ch-no">23.</span> <a href="https://shenye.72tool.com/chapter/1058/23">第四章 如行雨瀑 魔瞳离幻</a></li><li><span class="ch-no">24.</span> <a href="https://shenye.72tool.com/chapter/1058/24">第五章 争奇斗艳 梦死异邦</a></li><li><span class="ch-no">25.</span> <a href="https://shenye.72tool.com/chapter/1058/25">第六章 庭院深深 幽宅黄粱</a></li><li><span class="ch-no">26.</span> <a href="https://shenye.72tool.com/chapter/1058/26">第七章 圣心难测 玦月披霜</a></li><li><span class="ch-no">27.</span> <a href="https://shenye.72tool.com/chapter/1058/27">第八章 深闺春梦 有朋远方</a></li><li><span class="ch-no">28.</span> <a href="https://shenye.72tool.com/chapter/1058/28">第九章 唇枪舌剑 折枝断肠</a></li><li><span class="ch-no">29.</span> <a href="https://shenye.72tool.com/chapter/1058/29">第十章 心颤如弦 羡其鸳鸯</a></li><li><span class="ch-no">30.</span> <a href="https://shenye.72tool.com/chapter/1058/30">第十一章 春晖寸草 烈焰天煌</a></li><li><span class="ch-no">31.</span> <a href="https://shenye.72tool.com/chapter/1058/31">第一章 途生曲水 云屏春戏</a></li><li><span class="ch-no">32.</span> <a href="https://shenye.72tool.com/chapter/1058/32">第二章 报阴怀阳 休止情怡</a></li><li><span class="ch-no">33.</span> <a href="https://shenye.72tool.com/chapter/1058/33">第三章 柔若青竹 摇曳生姿</a></li><li><span class="ch-no">34.</span> <a href="https://shenye.72tool.com/chapter/1058/34">第四章 红绳缚心 雏鹰展翅</a></li><li><span class="ch-no">35.</span> <a href="https://shenye.72tool.com/chapter/1058/35">第五章 密云不雨 何以羁縻</a></li><li><span class="ch-no">36.</span> <a href="https://shenye.72tool.com/chapter/1058/36">第六章 欲语难言 泪映心痴</a></li><li><span class="ch-no">37.</span> <a href="https://shenye.72tool.com/chapter/1058/37">第一回从正门步入天泽宫，宫门虽打扫得干净仍难掩年久失修的破败，角落里爬满了青苔。</a></li><li><span class="ch-no">38.</span> <a href="https://shenye.72tool.com/chapter/1058/38">第七章 银月如钩 风露谁立</a></li><li><span class="ch-no">39.</span> <a href="https://shenye.72tool.com/chapter/1058/39">第八章 黄鸟在后 舔犊晨曦</a></li><li><span class="ch-no">40.</span> <a href="https://shenye.72tool.com/chapter/1058/40">第九章 其媚无垠 旧朝所忆</a></li><li><span class="ch-no">41.</span> <a href="https://shenye.72tool.com/chapter/1058/41">第十章 夹道有狼 拽马提泥</a></li><li><span class="ch-no">42.</span> <a href="https://shenye.72tool.com/chapter/1058/42">第十一章 奔宵轻舞 飞鸟翔击</a></li><li><span class="ch-no">43.</span> <a href="https://shenye.72tool.com/chapter/1058/43">第十二章 风起云落 披荆斩棘</a></li><li><span class="ch-no">44.</span> <a href="https://shenye.72tool.com/chapter/1058/44">第十三章 观风听雨 破子藩篱</a></li><li><span class="ch-no">45.</span> <a href="https://shenye.72tool.com/chapter/1058/45">第一章 馈君明珠 院井梧桐</a></li><li><span class="ch-no">46.</span> <a href="https://shenye.72tool.com/chapter/1058/46">第二章 镜花易碎 探爪三龙</a></li><li><span class="ch-no">47.</span> <a href="https://shenye.72tool.com/chapter/1058/47">第三章 水月在怀 生死与共</a></li><li><span class="ch-no">48.</span> <a href="https://shenye.72tool.com/chapter/1058/48">第四章 皓白云朦 浮影深重</a></li><li><span class="ch-no">49.</span> <a href="https://shenye.72tool.com/chapter/1058/49">第五章 瑟风骤起 难择西东</a></li><li><span class="ch-no">50.</span> <a href="https://shenye.72tool.com/chapter/1058/50">第六章 私厨开宴 何以相容</a></li><li><span class="ch-no">51.</span> <a href="https://shenye.72tool.com/chapter/1058/51">第七章 红莲业火 潜龙勿用</a></li><li><span class="ch-no">52.</span> <a href="https://shenye.72tool.com/chapter/1058/52">第八章 卿心难明 谁解其恸</a></li><li><span class="ch-no">53.</span> <a href="https://shenye.72tool.com/chapter/1058/53">第九章 弓开如月 祸福相从</a></li><li><span class="ch-no">54.</span> <a href="https://shenye.72tool.com/chapter/1058/54">第十章 此间一途 天似囚笼</a></li><li><span class="ch-no">55.</span> <a href="https://shenye.72tool.com/chapter/1058/55">第十一章 落花有意 梦魇初红</a></li><li><span class="ch-no">56.</span> <a href="https://shenye.72tool.com/chapter/1058/56">第十二章 流水难离 并蒂芙蓉</a></li><li><span class="ch-no">57.</span> <a href="https://shenye.72tool.com/chapter/1058/57">第一回触碰同为女子的私密之所，韩归雁越发觉得怪异难言。救命恩人的胯间软绒一片且十</a></li><li><span class="ch-no">58.</span> <a href="https://shenye.72tool.com/chapter/1058/58">第一回见爱郎在与旁的女子欢好，半撑起的上身恰巧能看见私密之处的纠缠与胶合，韩归雁</a></li><li><span class="ch-no">59.</span> <a href="https://shenye.72tool.com/chapter/1058/59">第十三章 清心普善 百鸟鸣颂</a></li><li><span class="ch-no">60.</span> <a href="https://shenye.72tool.com/chapter/1058/60">第一章 采莲溪边 心无尘垢</a></li><li><span class="ch-no">61.</span> <a href="https://shenye.72tool.com/chapter/1058/61">第二章 魔劫天雷 未雨绸缪</a></li><li><span class="ch-no">62.</span> <a href="https://shenye.72tool.com/chapter/1058/62">第三章 四方客来 云泥之逅</a></li><li><span class="ch-no">63.</span> <a href="https://shenye.72tool.com/chapter/1058/63">第四章 私心无义 重重疑窦</a></li><li><span class="ch-no">64.</span> <a href="https://shenye.72tool.com/chapter/1058/64">第五章 爱耶恨耶 雪覆丹蔻</a></li><li><span class="ch-no">65.</span> <a href="https://shenye.72tool.com/chapter/1058/65">第六章 鬼影魔爪 浮生多愁</a></li><li><span class="ch-no">66.</span> <a href="https://shenye.72tool.com/chapter/1058/66">第七章 船行中流 引君入彀</a></li><li><span class="ch-no">67.</span> <a href="https://shenye.72tool.com/chapter/1058/67">第八章 于群于党 孤心何守</a></li><li><span class="ch-no">68.</span> <a href="https://shenye.72tool.com/chapter/1058/68">第九章 异族别院 暗藏骨髅</a></li><li><span class="ch-no">69.</span> <a href="https://shenye.72tool.com/chapter/1058/69">第十章 似有迷目 孰为鱼肉</a></li><li><span class="ch-no">70.</span> <a href="https://shenye.72tool.com/chapter/1058/70">第十一章 月夜暗渡 雨疏风骤</a></li><li><span class="ch-no">71.</span> <a href="https://shenye.72tool.com/chapter/1058/71">第十二章 其志若何 剖心置炰</a></li><li><span class="ch-no">72.</span> <a href="https://shenye.72tool.com/chapter/1058/72">第十三章 聆音几度 残颜谁镂</a></li><li><span class="ch-no">73.</span> <a href="https://shenye.72tool.com/chapter/1058/73">第十四章 陌上发花 衫落凝眸</a></li><li><span class="ch-no">74.</span> <a href="https://shenye.72tool.com/chapter/1058/74">第十五章 兰心深种 复勘娇媃</a></li><li><span class="ch-no">75.</span> <a href="https://shenye.72tool.com/chapter/1058/75">第一章 命不由己 针锋相对</a></li><li><span class="ch-no">76.</span> <a href="https://shenye.72tool.com/chapter/1058/76">第二章 情依难寄 坚城可催</a></li><li><span class="ch-no">77.</span> <a href="https://shenye.72tool.com/chapter/1058/77">第三章 鱼游沸釜 翠倚红偎</a></li><li><span class="ch-no">78.</span> <a href="https://shenye.72tool.com/chapter/1058/78">第四章 衷肠难诉 流景扬辉</a></li><li><span class="ch-no">79.</span> <a href="https://shenye.72tool.com/chapter/1058/79">第一回闹别扭算是混了过关，吴征心中大是警醒。即使是男尊女卑的年代，乱世中女子因不</a></li><li><span class="ch-no">80.</span> <a href="https://shenye.72tool.com/chapter/1058/80">第五章 云稀采香 月梦春闺</a></li><li><span class="ch-no">81.</span> <a href="https://shenye.72tool.com/chapter/1058/81">第六章 顾谏散从 如影相随</a></li><li><span class="ch-no">82.</span> <a href="https://shenye.72tool.com/chapter/1058/82">第七章 军旗猎猎 魅影难窥</a></li><li><span class="ch-no">83.</span> <a href="https://shenye.72tool.com/chapter/1058/83">第八章 终始参差 云水暗垂</a></li><li><span class="ch-no">84.</span> <a href="https://shenye.72tool.com/chapter/1058/84">第九章 洁污相间 风云如晦</a></li><li><span class="ch-no">85.</span> <a href="https://shenye.72tool.com/chapter/1058/85">第十章 巧言令色 无间相刿</a></li><li><span class="ch-no">86.</span> <a href="https://shenye.72tool.com/chapter/1058/86">第十一章 残花之殇 铸月于归</a></li><li><span class="ch-no">87.</span> <a href="https://shenye.72tool.com/chapter/1058/87">第十二章 花开当朝 取芯吐蕊</a></li><li><span class="ch-no">88.</span> <a href="https://shenye.72tool.com/chapter/1058/88">第十三章 祭旗热血 彻骨寒颓</a></li><li><span class="ch-no">89.</span> <a href="https://shenye.72tool.com/chapter/1058/89">第十四章 决机于地 欲所何为</a></li><li><span class="ch-no">90.</span> <a href="https://shenye.72tool.com/chapter/1058/90">第十五章 北海苍梧 欲滴珠翠</a></li><li><span class="ch-no">91.</span> <a href="https://shenye.72tool.com/chapter/1058/91">第一章  春梦秋实  崎路难跋</a></li><li><span class="ch-no">92.</span> <a href="https://shenye.72tool.com/chapter/1058/92">第二章  施恩岂忘  浊酒清茶</a></li><li><span class="ch-no">93.</span> <a href="https://shenye.72tool.com/chapter/1058/93">第三章  双面圣子  满地沉枷</a></li><li><span class="ch-no">94.</span> <a href="https://shenye.72tool.com/chapter/1058/94">第四章  桃花仙人  石室之轧</a></li><li><span class="ch-no">95.</span> <a href="https://shenye.72tool.com/chapter/1058/95">第五章  忧思难忘  身沉心伐</a></li><li><span class="ch-no">96.</span> <a href="https://shenye.72tool.com/chapter/1058/96">第六章  辩及真假  百年种瓜</a></li><li><span class="ch-no">97.</span> <a href="https://shenye.72tool.com/chapter/1058/97">第七章  芦花遍地  弹指刹那</a></li><li><span class="ch-no">98.</span> <a href="https://shenye.72tool.com/chapter/1058/98">第八章 恩怨几多 木萧风飒</a></li><li><span class="ch-no">99.</span> <a href="https://shenye.72tool.com/chapter/1058/99">第九章 挽断衫袖 游子迎塌</a></li><li><span class="ch-no">100.</span> <a href="https://shenye.72tool.com/chapter/1058/100">第一回欢好就骑在他身上，祝雅瞳也知接下来便是让自己主动扭腰摆臀，令花径吞吐肉龙。</a></li><li><span class="ch-no">101.</span> <a href="https://shenye.72tool.com/chapter/1058/101">第一回就如此激烈，着实让旷了太久太久的祝雅瞳承受不住，吴征歉然一笑，缓缓拔出肉龙</a></li><li><span class="ch-no">102.</span> <a href="https://shenye.72tool.com/chapter/1058/102">第十章 殡天双雄 暴雨暗煞</a></li><li><span class="ch-no">103.</span> <a href="https://shenye.72tool.com/chapter/1058/103">第十一章 暮暮春风 尽欢无涯</a></li><li><span class="ch-no">104.</span> <a href="https://shenye.72tool.com/chapter/1058/104">第十二章 可见天日 世已浮洼</a></li><li><span class="ch-no">105.</span> <a href="https://shenye.72tool.com/chapter/1058/105">第十三章 风口浪尖 何处为家</a></li><li><span class="ch-no">106.</span> <a href="https://shenye.72tool.com/chapter/1058/106">第十四章 神鬼乱舞 火灭灯瞎</a></li><li><span class="ch-no">107.</span> <a href="https://shenye.72tool.com/chapter/1058/107">第十五章 英雄豪杰 岂恋浮华</a></li><li><span class="ch-no">108.</span> <a href="https://shenye.72tool.com/chapter/1058/108">第一章 不堪听闻 万劫难复</a></li><li><span class="ch-no">109.</span> <a href="https://shenye.72tool.com/chapter/1058/109">第二章 梦醒世间 绝境穷途</a></li><li><span class="ch-no">110.</span> <a href="https://shenye.72tool.com/chapter/1058/110">第三章 交情最好 见面之初</a></li><li><span class="ch-no">111.</span> <a href="https://shenye.72tool.com/chapter/1058/111">第四章 芝兰于室 光天鬼哭</a></li><li><span class="ch-no">112.</span> <a href="https://shenye.72tool.com/chapter/1058/112">第五章 终有了断 罄竹可书</a></li><li><span class="ch-no">113.</span> <a href="https://shenye.72tool.com/chapter/1058/113">第六章 浮生锋雨 难言命数</a></li><li><span class="ch-no">114.</span> <a href="https://shenye.72tool.com/chapter/1058/114">第七章 喜悦于心 共剪红烛</a></li><li><span class="ch-no">115.</span> <a href="https://shenye.72tool.com/chapter/1058/115">第八章 如鱼得水 沉舟破釜</a></li><li><span class="ch-no">116.</span> <a href="https://shenye.72tool.com/chapter/1058/116">第九章 今夕明夕 怜花几度</a></li><li><span class="ch-no">117.</span> <a href="https://shenye.72tool.com/chapter/1058/117">第十章 一生所望 迷踪薄幕</a></li><li><span class="ch-no">118.</span> <a href="https://shenye.72tool.com/chapter/1058/118">第十一章 拨草寻蛇 蔓生烟芜</a></li><li><span class="ch-no">119.</span> <a href="https://shenye.72tool.com/chapter/1058/119">第十二章 世易时移 天子一怒</a></li><li><span class="ch-no">120.</span> <a href="https://shenye.72tool.com/chapter/1058/120">第十三章 兵有常势 余心同赴</a></li></ul><p class="ch-count">仅显示前 120 章，全文共 227 章。</p></section>
-  <section class="block"><h2 class="sec-title">正文预览</h2><div class="preview-text">《江山云罗》1--15.9…</div></section>
-
-  
-
-  <section class="block">
-    <h2 class="sec-title">同类推荐</h2>
-    <ul class="rel-list"><li><a href="./1" class="rel-link">测试书籍A</a> <span class="rel-meta">· 作者A · 都市激情</span></li><li><a href="./2" class="rel-link">测试书籍B</a> <span class="rel-meta">· 作者B · 都市激情</span></li><li><a href="./3" class="rel-link">测试书籍C（纯文本TXT示例）</a> <span class="rel-meta">· 作者C · 都市激情</span></li><li><a href="./4" class="rel-link">借种</a> <span class="rel-meta">·  · 都市激情</span></li><li><a href="./6" class="rel-link">《一个太监闯内宫》全集</a> <span class="rel-meta">·  · 都市激情</span></li><li><a href="./7" class="rel-link">《一辈子住在你的子宫》（全本）</a> <span class="rel-meta">· 我得天下 · 都市激情</span></li><li><a href="./8" class="rel-link">《七色畸恋》</a> <span class="rel-meta">· 童逸影 · 都市激情</span></li><li><a href="./10" class="rel-link">《不伦的爱情》（全本）</a> <span class="rel-meta">· 733 · 都市激情</span></li></ul>
+  <section class="book-hero">
+    <div class="cover"><span class="crown">✦ 编辑推荐</span><div class="ct">江山云罗</div><div class="cb">深夜文库 · 都市激情</div></div>
+    <div class="info">
+      <h1>江山云罗</h1>
+      <div class="labels">
+        <span class="lb txt">TXT</span>
+        <span class="lb cat">都市激情</span>
+        <span class="lb free">全本免费</span>
+        <span class="lb done">已完结</span>
+      </div>
+      <div class="facts">
+        <div class="fact"><b>作者：</b>佚名</div>
+        <div class="fact"><b>分类：</b>都市激情</div>
+        <div class="fact"><b>格式：</b>TXT · 自动切章</div>
+        <div class="fact"><b>状态：</b><span class="orange">已完结</span></div>
+        <div class="fact"><b>字数：</b>296.9 万字</div>
+        <div class="fact"><b>章节：</b>227 章</div>
+        <div class="fact"><b>更新：</b>2026-03-02</div>
+        <div class="fact"><b>阅读：</b>9,264 次</div>
+      </div>
+      <div class="intro"><div class="ilabel">内容简介 <span class="auto">· 系统自动生成的作品信息</span></div>《江山云罗》是都市激情类的TXT电子书，共 227 章，约 296.9 万字。作品由作者原创，人物与情节均属虚构，适合碎片时间连续阅读。</div>
+      <div class="cta-row">
+        <a class="btn-read" href="../read?id=1058&amp;u=book%2F%25E6%25B1%259F%25E5%25B1%25B1%25E4%25BA%2591%25E7%25BD%2597.txt&amp;t=%E6%B1%9F%E5%B1%B1%E4%BA%91%E7%BD%97">▶ 开始阅读</a>
+        <button class="btn-fav" id="favBtn" type="button">♥ 加入书架</button>
+        <div class="rating"><span>评分</span><span class="stars" id="stars"></span></div>
+      </div>
+    </div>
   </section>
 
-  <div data-ad-slot="content-bottom" style="margin:18px 0;text-align:center"></div>
-  <div class="foot"><a href="../">返回深夜文库首页</a> · 共 1503 本在线小说<br />
-    <a href="../privacy">隐私政策</a> · <a href="../dmca">版权投诉</a> · <a href="../report">内容举报/审核</a></div>
+  <div class="ad-slot" data-ad-slot="content-top"></div>
+
+  <section class="catalog"><div class="cat-head"><h2>章节目录</h2><span class="count">共 227 章</span><div class="cat-tools"><input class="cat-search" id="chSearch" placeholder="搜索章节 / 输入序号" /><button class="cat-sort" id="chSort" type="button">正序 ⇅</button></div></div><div class="ch-grid" id="chGrid"></div></section>
+
+  <section class="prev-box"><h2 class="">正文预览</h2><div class="preview-text">《江山云罗》1--15.9…</div></section>
+
+  
+
+  <section><div class="rel-head"><h2>同类推荐</h2><span class="line"></span></div><div class="rel-grid">
+    <a class="rel" href="./1"><span class="lb cat">都市激情</span><h3>测试书籍A</h3><div class="m"><span>作者A</span><span>TXT</span></div></a><a class="rel" href="./2"><span class="lb cat">都市激情</span><h3>测试书籍B</h3><div class="m"><span>作者B</span><span>TXT</span></div></a><a class="rel" href="./3"><span class="lb cat">都市激情</span><h3>测试书籍C（纯文本TXT示例）</h3><div class="m"><span>作者C</span><span>TXT</span></div></a><a class="rel" href="./4"><span class="lb cat">都市激情</span><h3>借种</h3><div class="m"><span>佚名</span><span>TXT</span></div></a><a class="rel" href="./6"><span class="lb cat">都市激情</span><h3>《一个太监闯内宫》全集</h3><div class="m"><span>佚名</span><span>TXT</span></div></a><a class="rel" href="./7"><span class="lb cat">都市激情</span><h3>《一辈子住在你的子宫》（全本）</h3><div class="m"><span>我得天下</span><span>TXT</span></div></a>
+  </div></section>
+
+  <div class="ad-slot" data-ad-slot="content-bottom"></div>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="q">每一个夜晚，都有一个值得读完的故事。</div>
+    <div>🌙 深夜文库 · 原创中文成人文学 · 仅面向成年读者</div>
+    <div style="margin-top:10px">
+      <a href="/privacy">隐私政策</a>·<a href="/dmca">版权投诉</a>·<a href="/report">内容举报</a>·<a href="/advertising">广告合作</a>·<a href="/contact">联系我们</a>·<a href="/terms">使用条款</a>
+    </div>
+  </div>
+</footer>
+<div class="bg-toggle" id="bgToggle">
+  <button data-bg="soft" class="on">弱化背景</button><button data-bg="off">无背景</button><button data-bg="full">原版背景</button>
 </div>
+<div class="layout-note">书籍详情页 · 点击「开始阅读」进入阅读页</div>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var id='1058';
+  // 分类 chips
+  var cd=$('catStripData');
+  if(cd){
+    var cats=[];try{cats=JSON.parse(cd.getAttribute('data-cats'))||[]}catch(e){}
+    var cur=cd.getAttribute('data-cur');
+    $('catStrip').innerHTML=cats.map(function(c){return '<a class="chip'+(c===cur?' on':'')+'" href="/">' + c + '</a>'}).join('');
+  }
+  // 章节目录：搜索 + 正倒序 + 已读/进度
+  var chapters=[{"n":1,"t":"正文","u":"https://shenye.72tool.com/chapter/1058/1"},{"n":2,"t":"第一章 医闹纠纷 此生何世","u":"https://shenye.72tool.com/chapter/1058/2"},{"n":3,"t":"第二章 青云直跃 艳若虹霓","u":"https://shenye.72tool.com/chapter/1058/3"},{"n":4,"t":"第三章 林中有目 顾盼生辉","u":"https://shenye.72tool.com/chapter/1058/4"},{"n":5,"t":"第一回站在十余丈高的崖下，仰头望去青云崖仿佛直插入云端，吴征很是胆战心惊，只觉这","u":"https://shenye.72tool.com/chapter/1058/5"},{"n":6,"t":"第四章 云罗深旋 大道至理","u":"https://shenye.72tool.com/chapter/1058/6"},{"n":7,"t":"第五章 豪族草芥 门派大比","u":"https://shenye.72tool.com/chapter/1058/7"},{"n":8,"t":"第六章 娇花蒙尘 百媚之体","u":"https://shenye.72tool.com/chapter/1058/8"},{"n":9,"t":"第七章 雌雄莫辨 韩城铁雁","u":"https://shenye.72tool.com/chapter/1058/9"},{"n":10,"t":"第一章 冠盖京华 天威浊浑","u":"https://shenye.72tool.com/chapter/1058/10"},{"n":11,"t":"第二章 君岂有私 仲子逾墙","u":"https://shenye.72tool.com/chapter/1058/11"},{"n":12,"t":"第三章 苦海有涯 孰恩孰怨","u":"https://shenye.72tool.com/chapter/1058/12"},{"n":13,"t":"第四章 锦绣天娇 烟霞茏玉","u":"https://shenye.72tool.com/chapter/1058/13"},{"n":14,"t":"第五章 虎贲骁骑 珠香暗尝","u":"https://shenye.72tool.com/chapter/1058/14"},{"n":15,"t":"第六章 国运图策 僧敲月门","u":"https://shenye.72tool.com/chapter/1058/15"},{"n":16,"t":"第七章 剑飞翼扬 修罗沙场","u":"https://shenye.72tool.com/chapter/1058/16"},{"n":17,"t":"第八章 危城三月 地涌金莲","u":"https://shenye.72tool.com/chapter/1058/17"},{"n":18,"t":"第九章 寒雁归来 夜语呢喃","u":"https://shenye.72tool.com/chapter/1058/18"},{"n":19,"t":"第十章 但为君故 共赴潇湘","u":"https://shenye.72tool.com/chapter/1058/19"},{"n":20,"t":"第一章 出使安邦 符宝之郎","u":"https://shenye.72tool.com/chapter/1058/20"},{"n":21,"t":"第二章 蛇蝎美妇 初心何彷","u":"https://shenye.72tool.com/chapter/1058/21"},{"n":22,"t":"第三章 意有何殇 武道同堂","u":"https://shenye.72tool.com/chapter/1058/22"},{"n":23,"t":"第四章 如行雨瀑 魔瞳离幻","u":"https://shenye.72tool.com/chapter/1058/23"},{"n":24,"t":"第五章 争奇斗艳 梦死异邦","u":"https://shenye.72tool.com/chapter/1058/24"},{"n":25,"t":"第六章 庭院深深 幽宅黄粱","u":"https://shenye.72tool.com/chapter/1058/25"},{"n":26,"t":"第七章 圣心难测 玦月披霜","u":"https://shenye.72tool.com/chapter/1058/26"},{"n":27,"t":"第八章 深闺春梦 有朋远方","u":"https://shenye.72tool.com/chapter/1058/27"},{"n":28,"t":"第九章 唇枪舌剑 折枝断肠","u":"https://shenye.72tool.com/chapter/1058/28"},{"n":29,"t":"第十章 心颤如弦 羡其鸳鸯","u":"https://shenye.72tool.com/chapter/1058/29"},{"n":30,"t":"第十一章 春晖寸草 烈焰天煌","u":"https://shenye.72tool.com/chapter/1058/30"},{"n":31,"t":"第一章 途生曲水 云屏春戏","u":"https://shenye.72tool.com/chapter/1058/31"},{"n":32,"t":"第二章 报阴怀阳 休止情怡","u":"https://shenye.72tool.com/chapter/1058/32"},{"n":33,"t":"第三章 柔若青竹 摇曳生姿","u":"https://shenye.72tool.com/chapter/1058/33"},{"n":34,"t":"第四章 红绳缚心 雏鹰展翅","u":"https://shenye.72tool.com/chapter/1058/34"},{"n":35,"t":"第五章 密云不雨 何以羁縻","u":"https://shenye.72tool.com/chapter/1058/35"},{"n":36,"t":"第六章 欲语难言 泪映心痴","u":"https://shenye.72tool.com/chapter/1058/36"},{"n":37,"t":"第一回从正门步入天泽宫，宫门虽打扫得干净仍难掩年久失修的破败，角落里爬满了青苔。","u":"https://shenye.72tool.com/chapter/1058/37"},{"n":38,"t":"第七章 银月如钩 风露谁立","u":"https://shenye.72tool.com/chapter/1058/38"},{"n":39,"t":"第八章 黄鸟在后 舔犊晨曦","u":"https://shenye.72tool.com/chapter/1058/39"},{"n":40,"t":"第九章 其媚无垠 旧朝所忆","u":"https://shenye.72tool.com/chapter/1058/40"},{"n":41,"t":"第十章 夹道有狼 拽马提泥","u":"https://shenye.72tool.com/chapter/1058/41"},{"n":42,"t":"第十一章 奔宵轻舞 飞鸟翔击","u":"https://shenye.72tool.com/chapter/1058/42"},{"n":43,"t":"第十二章 风起云落 披荆斩棘","u":"https://shenye.72tool.com/chapter/1058/43"},{"n":44,"t":"第十三章 观风听雨 破子藩篱","u":"https://shenye.72tool.com/chapter/1058/44"},{"n":45,"t":"第一章 馈君明珠 院井梧桐","u":"https://shenye.72tool.com/chapter/1058/45"},{"n":46,"t":"第二章 镜花易碎 探爪三龙","u":"https://shenye.72tool.com/chapter/1058/46"},{"n":47,"t":"第三章 水月在怀 生死与共","u":"https://shenye.72tool.com/chapter/1058/47"},{"n":48,"t":"第四章 皓白云朦 浮影深重","u":"https://shenye.72tool.com/chapter/1058/48"},{"n":49,"t":"第五章 瑟风骤起 难择西东","u":"https://shenye.72tool.com/chapter/1058/49"},{"n":50,"t":"第六章 私厨开宴 何以相容","u":"https://shenye.72tool.com/chapter/1058/50"},{"n":51,"t":"第七章 红莲业火 潜龙勿用","u":"https://shenye.72tool.com/chapter/1058/51"},{"n":52,"t":"第八章 卿心难明 谁解其恸","u":"https://shenye.72tool.com/chapter/1058/52"},{"n":53,"t":"第九章 弓开如月 祸福相从","u":"https://shenye.72tool.com/chapter/1058/53"},{"n":54,"t":"第十章 此间一途 天似囚笼","u":"https://shenye.72tool.com/chapter/1058/54"},{"n":55,"t":"第十一章 落花有意 梦魇初红","u":"https://shenye.72tool.com/chapter/1058/55"},{"n":56,"t":"第十二章 流水难离 并蒂芙蓉","u":"https://shenye.72tool.com/chapter/1058/56"},{"n":57,"t":"第一回触碰同为女子的私密之所，韩归雁越发觉得怪异难言。救命恩人的胯间软绒一片且十","u":"https://shenye.72tool.com/chapter/1058/57"},{"n":58,"t":"第一回见爱郎在与旁的女子欢好，半撑起的上身恰巧能看见私密之处的纠缠与胶合，韩归雁","u":"https://shenye.72tool.com/chapter/1058/58"},{"n":59,"t":"第十三章 清心普善 百鸟鸣颂","u":"https://shenye.72tool.com/chapter/1058/59"},{"n":60,"t":"第一章 采莲溪边 心无尘垢","u":"https://shenye.72tool.com/chapter/1058/60"},{"n":61,"t":"第二章 魔劫天雷 未雨绸缪","u":"https://shenye.72tool.com/chapter/1058/61"},{"n":62,"t":"第三章 四方客来 云泥之逅","u":"https://shenye.72tool.com/chapter/1058/62"},{"n":63,"t":"第四章 私心无义 重重疑窦","u":"https://shenye.72tool.com/chapter/1058/63"},{"n":64,"t":"第五章 爱耶恨耶 雪覆丹蔻","u":"https://shenye.72tool.com/chapter/1058/64"},{"n":65,"t":"第六章 鬼影魔爪 浮生多愁","u":"https://shenye.72tool.com/chapter/1058/65"},{"n":66,"t":"第七章 船行中流 引君入彀","u":"https://shenye.72tool.com/chapter/1058/66"},{"n":67,"t":"第八章 于群于党 孤心何守","u":"https://shenye.72tool.com/chapter/1058/67"},{"n":68,"t":"第九章 异族别院 暗藏骨髅","u":"https://shenye.72tool.com/chapter/1058/68"},{"n":69,"t":"第十章 似有迷目 孰为鱼肉","u":"https://shenye.72tool.com/chapter/1058/69"},{"n":70,"t":"第十一章 月夜暗渡 雨疏风骤","u":"https://shenye.72tool.com/chapter/1058/70"},{"n":71,"t":"第十二章 其志若何 剖心置炰","u":"https://shenye.72tool.com/chapter/1058/71"},{"n":72,"t":"第十三章 聆音几度 残颜谁镂","u":"https://shenye.72tool.com/chapter/1058/72"},{"n":73,"t":"第十四章 陌上发花 衫落凝眸","u":"https://shenye.72tool.com/chapter/1058/73"},{"n":74,"t":"第十五章 兰心深种 复勘娇媃","u":"https://shenye.72tool.com/chapter/1058/74"},{"n":75,"t":"第一章 命不由己 针锋相对","u":"https://shenye.72tool.com/chapter/1058/75"},{"n":76,"t":"第二章 情依难寄 坚城可催","u":"https://shenye.72tool.com/chapter/1058/76"},{"n":77,"t":"第三章 鱼游沸釜 翠倚红偎","u":"https://shenye.72tool.com/chapter/1058/77"},{"n":78,"t":"第四章 衷肠难诉 流景扬辉","u":"https://shenye.72tool.com/chapter/1058/78"},{"n":79,"t":"第一回闹别扭算是混了过关，吴征心中大是警醒。即使是男尊女卑的年代，乱世中女子因不","u":"https://shenye.72tool.com/chapter/1058/79"},{"n":80,"t":"第五章 云稀采香 月梦春闺","u":"https://shenye.72tool.com/chapter/1058/80"},{"n":81,"t":"第六章 顾谏散从 如影相随","u":"https://shenye.72tool.com/chapter/1058/81"},{"n":82,"t":"第七章 军旗猎猎 魅影难窥","u":"https://shenye.72tool.com/chapter/1058/82"},{"n":83,"t":"第八章 终始参差 云水暗垂","u":"https://shenye.72tool.com/chapter/1058/83"},{"n":84,"t":"第九章 洁污相间 风云如晦","u":"https://shenye.72tool.com/chapter/1058/84"},{"n":85,"t":"第十章 巧言令色 无间相刿","u":"https://shenye.72tool.com/chapter/1058/85"},{"n":86,"t":"第十一章 残花之殇 铸月于归","u":"https://shenye.72tool.com/chapter/1058/86"},{"n":87,"t":"第十二章 花开当朝 取芯吐蕊","u":"https://shenye.72tool.com/chapter/1058/87"},{"n":88,"t":"第十三章 祭旗热血 彻骨寒颓","u":"https://shenye.72tool.com/chapter/1058/88"},{"n":89,"t":"第十四章 决机于地 欲所何为","u":"https://shenye.72tool.com/chapter/1058/89"},{"n":90,"t":"第十五章 北海苍梧 欲滴珠翠","u":"https://shenye.72tool.com/chapter/1058/90"},{"n":91,"t":"第一章  春梦秋实  崎路难跋","u":"https://shenye.72tool.com/chapter/1058/91"},{"n":92,"t":"第二章  施恩岂忘  浊酒清茶","u":"https://shenye.72tool.com/chapter/1058/92"},{"n":93,"t":"第三章  双面圣子  满地沉枷","u":"https://shenye.72tool.com/chapter/1058/93"},{"n":94,"t":"第四章  桃花仙人  石室之轧","u":"https://shenye.72tool.com/chapter/1058/94"},{"n":95,"t":"第五章  忧思难忘  身沉心伐","u":"https://shenye.72tool.com/chapter/1058/95"},{"n":96,"t":"第六章  辩及真假  百年种瓜","u":"https://shenye.72tool.com/chapter/1058/96"},{"n":97,"t":"第七章  芦花遍地  弹指刹那","u":"https://shenye.72tool.com/chapter/1058/97"},{"n":98,"t":"第八章 恩怨几多 木萧风飒","u":"https://shenye.72tool.com/chapter/1058/98"},{"n":99,"t":"第九章 挽断衫袖 游子迎塌","u":"https://shenye.72tool.com/chapter/1058/99"},{"n":100,"t":"第一回欢好就骑在他身上，祝雅瞳也知接下来便是让自己主动扭腰摆臀，令花径吞吐肉龙。","u":"https://shenye.72tool.com/chapter/1058/100"},{"n":101,"t":"第一回就如此激烈，着实让旷了太久太久的祝雅瞳承受不住，吴征歉然一笑，缓缓拔出肉龙","u":"https://shenye.72tool.com/chapter/1058/101"},{"n":102,"t":"第十章 殡天双雄 暴雨暗煞","u":"https://shenye.72tool.com/chapter/1058/102"},{"n":103,"t":"第十一章 暮暮春风 尽欢无涯","u":"https://shenye.72tool.com/chapter/1058/103"},{"n":104,"t":"第十二章 可见天日 世已浮洼","u":"https://shenye.72tool.com/chapter/1058/104"},{"n":105,"t":"第十三章 风口浪尖 何处为家","u":"https://shenye.72tool.com/chapter/1058/105"},{"n":106,"t":"第十四章 神鬼乱舞 火灭灯瞎","u":"https://shenye.72tool.com/chapter/1058/106"},{"n":107,"t":"第十五章 英雄豪杰 岂恋浮华","u":"https://shenye.72tool.com/chapter/1058/107"},{"n":108,"t":"第一章 不堪听闻 万劫难复","u":"https://shenye.72tool.com/chapter/1058/108"},{"n":109,"t":"第二章 梦醒世间 绝境穷途","u":"https://shenye.72tool.com/chapter/1058/109"},{"n":110,"t":"第三章 交情最好 见面之初","u":"https://shenye.72tool.com/chapter/1058/110"},{"n":111,"t":"第四章 芝兰于室 光天鬼哭","u":"https://shenye.72tool.com/chapter/1058/111"},{"n":112,"t":"第五章 终有了断 罄竹可书","u":"https://shenye.72tool.com/chapter/1058/112"},{"n":113,"t":"第六章 浮生锋雨 难言命数","u":"https://shenye.72tool.com/chapter/1058/113"},{"n":114,"t":"第七章 喜悦于心 共剪红烛","u":"https://shenye.72tool.com/chapter/1058/114"},{"n":115,"t":"第八章 如鱼得水 沉舟破釜","u":"https://shenye.72tool.com/chapter/1058/115"},{"n":116,"t":"第九章 今夕明夕 怜花几度","u":"https://shenye.72tool.com/chapter/1058/116"},{"n":117,"t":"第十章 一生所望 迷踪薄幕","u":"https://shenye.72tool.com/chapter/1058/117"},{"n":118,"t":"第十一章 拨草寻蛇 蔓生烟芜","u":"https://shenye.72tool.com/chapter/1058/118"},{"n":119,"t":"第十二章 世易时移 天子一怒","u":"https://shenye.72tool.com/chapter/1058/119"},{"n":120,"t":"第十三章 兵有常势 余心同赴","u":"https://shenye.72tool.com/chapter/1058/120"},{"n":121,"t":"第十四章 秋夜春暖 娇歌曼舞","u":"https://shenye.72tool.com/chapter/1058/121"},{"n":122,"t":"第十五章 夜尽未央 缱绻情愫","u":"https://shenye.72tool.com/chapter/1058/122"},{"n":123,"t":"第一章 丹鼎同火 月霞云间","u":"https://shenye.72tool.com/chapter/1058/123"},{"n":124,"t":"第二章 大音希声 慧眼识贤","u":"https://shenye.72tool.com/chapter/1058/124"},{"n":125,"t":"第三章 冬泉饮马 斯与流年","u":"https://shenye.72tool.com/chapter/1058/125"},{"n":126,"t":"第四章 刀兵映雪 锦书为笺","u":"https://shenye.72tool.com/chapter/1058/126"},{"n":127,"t":"第五章 其势若何 远山之巅","u":"https://shenye.72tool.com/chapter/1058/127"},{"n":128,"t":"第六章 奇招用尽 痴心一片","u":"https://shenye.72tool.com/chapter/1058/128"},{"n":129,"t":"第七章 世之良将 韩门为先","u":"https://shenye.72tool.com/chapter/1058/129"},{"n":130,"t":"第八章 千里追风 但恨痕浅","u":"https://shenye.72tool.com/chapter/1058/130"},{"n":131,"t":"第九章 龙啸寰宇 凤舞蹁跹","u":"https://shenye.72tool.com/chapter/1058/131"},{"n":132,"t":"第十章 郁累悲歌 苍穹落仙","u":"https://shenye.72tool.com/chapter/1058/132"},{"n":133,"t":"第十一章 香浓帐暖 沉醉同眠","u":"https://shenye.72tool.com/chapter/1058/133"},{"n":134,"t":"第十二章 别具匠心 福予长鞭","u":"https://shenye.72tool.com/chapter/1058/134"},{"n":135,"t":"第十三章 日丽风和 湖心有天","u":"https://shenye.72tool.com/chapter/1058/135"},{"n":136,"t":"第十四章 月下红袖 愿君相怜","u":"https://shenye.72tool.com/chapter/1058/136"},{"n":137,"t":"第十五章 细雨斜风 露华眉尖","u":"https://shenye.72tool.com/chapter/1058/137"},{"n":138,"t":"第一章  惊天一笔 冠绝群伦","u":"https://shenye.72tool.com/chapter/1058/138"},{"n":139,"t":"第二章  江河云涌  罗袜生尘","u":"https://shenye.72tool.com/chapter/1058/139"},{"n":140,"t":"第三章  竹杖芒鞋 剜印心沉","u":"https://shenye.72tool.com/chapter/1058/140"},{"n":141,"t":"第四章 五脏俱全 解语游刃","u":"https://shenye.72tool.com/chapter/1058/141"},{"n":142,"t":"第五章  欲速难达  始见深痕","u":"https://shenye.72tool.com/chapter/1058/142"},{"n":143,"t":"第六章  猎狐于野  其血如鸩","u":"https://shenye.72tool.com/chapter/1058/143"},{"n":144,"t":"第七章  佛光晦暗 雨下无纹","u":"https://shenye.72tool.com/chapter/1058/144"},{"n":145,"t":"第八章  灯下残影 协力成城","u":"https://shenye.72tool.com/chapter/1058/145"},{"n":146,"t":"第九章  芳菲无尽  难舍温存","u":"https://shenye.72tool.com/chapter/1058/146"},{"n":147,"t":"第十章  言言不离  欲入有门","u":"https://shenye.72tool.com/chapter/1058/147"},{"n":148,"t":"第十一章  临阵决机  枯骨肉生","u":"https://shenye.72tool.com/chapter/1058/148"},{"n":149,"t":"第十二章 孤夜柔情 师门断恩","u":"https://shenye.72tool.com/chapter/1058/149"},{"n":150,"t":"第十三章  恩义难全 抱宝怀珍","u":"https://shenye.72tool.com/chapter/1058/150"},{"n":151,"t":"第十四章 夜入菩提 爱欲还神","u":"https://shenye.72tool.com/chapter/1058/151"},{"n":152,"t":"第十五章  六尘不改 夜尽于晨","u":"https://shenye.72tool.com/chapter/1058/152"},{"n":153,"t":"第一章 将期轩冕 欲冠群英","u":"https://shenye.72tool.com/chapter/1058/153"},{"n":154,"t":"第二章 亡羊歧路 柳暗花明","u":"https://shenye.72tool.com/chapter/1058/154"},{"n":155,"t":"第三章  玉体交织  弦曲同听","u":"https://shenye.72tool.com/chapter/1058/155"},{"n":156,"t":"第四章  守望相助 石破天惊","u":"https://shenye.72tool.com/chapter/1058/156"},{"n":157,"t":"第五章 锦衣夜归 漫舞长缨","u":"https://shenye.72tool.com/chapter/1058/157"},{"n":158,"t":"第六章 故剑情深 撷华含菁","u":"https://shenye.72tool.com/chapter/1058/158"},{"n":159,"t":"第七章 春色满园 谁念青荇","u":"https://shenye.72tool.com/chapter/1058/159"},{"n":160,"t":"第八章 携花伴柳 捕风捉影","u":"https://shenye.72tool.com/chapter/1058/160"},{"n":161,"t":"第九章 相辅相成 夜晓晨星","u":"https://shenye.72tool.com/chapter/1058/161"},{"n":162,"t":"第十章 苦其心志 百业争鸣","u":"https://shenye.72tool.com/chapter/1058/162"},{"n":163,"t":"第十一章 三生之约 万里同行","u":"https://shenye.72tool.com/chapter/1058/163"},{"n":164,"t":"第十二章 两仪难落 疏月胧明","u":"https://shenye.72tool.com/chapter/1058/164"},{"n":165,"t":"第十三章 将军虎威 雪中短兵","u":"https://shenye.72tool.com/chapter/1058/165"},{"n":166,"t":"第十四章 烟波浩淼 橹柔船轻","u":"https://shenye.72tool.com/chapter/1058/166"},{"n":167,"t":"第十五章 清露拂珠 雪玉温莹","u":"https://shenye.72tool.com/chapter/1058/167"},{"n":168,"t":"第一章  市井之言 云烟拂晓","u":"https://shenye.72tool.com/chapter/1058/168"},{"n":169,"t":"第二章 诡状殊形 墨韵香飘","u":"https://shenye.72tool.com/chapter/1058/169"},{"n":170,"t":"第三章 心若铁石 吴音之褒","u":"https://shenye.72tool.com/chapter/1058/170"},{"n":171,"t":"第四章 登科之喜 柳弱花娆","u":"https://shenye.72tool.com/chapter/1058/171"},{"n":172,"t":"第五章 指日誓心 可钓金鳌","u":"https://shenye.72tool.com/chapter/1058/172"},{"n":173,"t":"第六章 西行故人 旧宅萧萧","u":"https://shenye.72tool.com/chapter/1058/173"},{"n":174,"t":"第七章 飞桥遇仙 月上柳梢","u":"https://shenye.72tool.com/chapter/1058/174"},{"n":175,"t":"第八章 如星如月 百媚千娇","u":"https://shenye.72tool.com/chapter/1058/175"},{"n":176,"t":"第九章 月进杯光 几多媚好","u":"https://shenye.72tool.com/chapter/1058/176"},{"n":177,"t":"第十章 神兵护法 气冲云霄","u":"https://shenye.72tool.com/chapter/1058/177"},{"n":178,"t":"第十一章 魑魅魍魉 徒为尔嘈","u":"https://shenye.72tool.com/chapter/1058/178"},{"n":179,"t":"第十二章 陈词又起 升龙怒号","u":"https://shenye.72tool.com/chapter/1058/179"},{"n":180,"t":"第十三章 和血为歌 风雨孤道","u":"https://shenye.72tool.com/chapter/1058/180"},{"n":181,"t":"第十四章 夜雨啼香 不觉春朝","u":"https://shenye.72tool.com/chapter/1058/181"},{"n":182,"t":"第十五章 眉舒目展 愿许新桃","u":"https://shenye.72tool.com/chapter/1058/182"},{"n":183,"t":"第一章 山雨渐歇 候起江波","u":"https://shenye.72tool.com/chapter/1058/183"},{"n":184,"t":"第二章  千军之力 寒芒一烁","u":"https://shenye.72tool.com/chapter/1058/184"},{"n":185,"t":"第三章 淑质贞亮 英才卓荦","u":"https://shenye.72tool.com/chapter/1058/185"},{"n":186,"t":"第四章 一夫当关 相濡以沫","u":"https://shenye.72tool.com/chapter/1058/186"},{"n":187,"t":"第五章 家规如山 强敌可破","u":"https://shenye.72tool.com/chapter/1058/187"},{"n":188,"t":"第六章 乘风万里 云高天阔","u":"https://shenye.72tool.com/chapter/1058/188"},{"n":189,"t":"第七章 怜雪惜花 仙姿玉骨","u":"https://shenye.72tool.com/chapter/1058/189"},{"n":190,"t":"第八章 拨云散雾 始见真魔","u":"https://shenye.72tool.com/chapter/1058/190"},{"n":191,"t":"第九章 花开两朵 见机而作","u":"https://shenye.72tool.com/chapter/1058/191"},{"n":192,"t":"第十章  疏忧解怨 飞魂散魄","u":"https://shenye.72tool.com/chapter/1058/192"},{"n":193,"t":"第十一章 日图三餐 夜望双卧","u":"https://shenye.72tool.com/chapter/1058/193"},{"n":194,"t":"第十二章 目迷五色 玉体婀娜","u":"https://shenye.72tool.com/chapter/1058/194"},{"n":195,"t":"第十三章 独退雄兵 念不宜多","u":"https://shenye.72tool.com/chapter/1058/195"},{"n":196,"t":"第十四章   长空如洗 死中求活","u":"https://shenye.72tool.com/chapter/1058/196"},{"n":197,"t":"第十五章  与子同穴 岁不蹉跎","u":"https://shenye.72tool.com/chapter/1058/197"},{"n":198,"t":"第一章 参商相会 情真意切","u":"https://shenye.72tool.com/chapter/1058/198"},{"n":199,"t":"第二章 烛灯如豆 比翼彩蝶","u":"https://shenye.72tool.com/chapter/1058/199"},{"n":200,"t":"第三章 琴瑟和鸣 垂耳服帖","u":"https://shenye.72tool.com/chapter/1058/200"},{"n":201,"t":"第四章  娇花弱蕊 愿君采撷","u":"https://shenye.72tool.com/chapter/1058/201"},{"n":202,"t":"第五章  继往开来 迷雾交迭","u":"https://shenye.72tool.com/chapter/1058/202"},{"n":203,"t":"第六章雾里看花风雨不歇","u":"https://shenye.72tool.com/chapter/1058/203"},{"n":204,"t":"第七章天高地远惊鸿一瞥","u":"https://shenye.72tool.com/chapter/1058/204"},{"n":205,"t":"第八章 淬火之精 新春佳节","u":"https://shenye.72tool.com/chapter/1058/205"},{"n":206,"t":"第九章 冰心玉壶 但问情劫","u":"https://shenye.72tool.com/chapter/1058/206"},{"n":207,"t":"第十章 望穿秋水 方得曲谐","u":"https://shenye.72tool.com/chapter/1058/207"},{"n":208,"t":"第十一章 颠鸾倒凤 索之不竭","u":"https://shenye.72tool.com/chapter/1058/208"},{"n":209,"t":"第十二章 荆襄鏖兵 战龙在野","u":"https://shenye.72tool.com/chapter/1058/209"},{"n":210,"t":"第十三章 兵无常形 奇兵于猎","u":"https://shenye.72tool.com/chapter/1058/210"},{"n":211,"t":"第十四章 战必争先 灵峰疏杰","u":"https://shenye.72tool.com/chapter/1058/211"},{"n":212,"t":"第十五章 淮泗涛涛 恩怨离别","u":"https://shenye.72tool.com/chapter/1058/212"},{"n":213,"t":"第一章 旧地重回 青山忠骨","u":"https://shenye.72tool.com/chapter/1058/213"},{"n":214,"t":"第二章 顺藤摸瓜 深根何锄","u":"https://shenye.72tool.com/chapter/1058/214"},{"n":215,"t":"第三章 心乱如麻 何处魔窟","u":"https://shenye.72tool.com/chapter/1058/215"},{"n":216,"t":"第四章 忧深思远 同心玉璞","u":"https://shenye.72tool.com/chapter/1058/216"},{"n":217,"t":"第五章 其乐融融 香肌玉露","u":"https://shenye.72tool.com/chapter/1058/217"},{"n":218,"t":"第六章 同体结心 情怀故途","u":"https://shenye.72tool.com/chapter/1058/218"},{"n":219,"t":"第七章 缘因成果 夜起心菩","u":"https://shenye.72tool.com/chapter/1058/219"},{"n":220,"t":"第八章 旧事翻波 洞若火烛","u":"https://shenye.72tool.com/chapter/1058/220"},{"n":221,"t":"第九章 计将安出 临别一顾","u":"https://shenye.72tool.com/chapter/1058/221"},{"n":222,"t":"第十章 左右彷徨 卿心得沐","u":"https://shenye.72tool.com/chapter/1058/222"},{"n":223,"t":"第十一章 前事难忘 率与君途","u":"https://shenye.72tool.com/chapter/1058/223"},{"n":224,"t":"第十二章 四娘教子 怜香如故","u":"https://shenye.72tool.com/chapter/1058/224"},{"n":225,"t":"第十三章 一室皆春 势不为辜","u":"https://shenye.72tool.com/chapter/1058/225"},{"n":226,"t":"第十四章 且断前仇 罪不可赎","u":"https://shenye.72tool.com/chapter/1058/226"},{"n":227,"t":"第十五章 挥手别离 万世之初","u":"https://shenye.72tool.com/chapter/1058/227"}];
+  var asc=true,prog=0;
+  try{prog=parseInt(localStorage.getItem('ebook_progress_'+id)||'0',10)||0}catch(e){}
+  function render(filter){
+    var grid=$('chGrid');if(!grid)return;
+    var list=chapters.slice();
+    if(filter){var q=filter.trim().toLowerCase();list=list.filter(function(c){return ('第'+c.n+'段').indexOf(filter)>-1||String(c.n)===filter||(c.t||'').toLowerCase().indexOf(q)>-1})}
+    if(!asc)list=list.slice().reverse();
+    grid.innerHTML=list.map(function(c){
+      var cls='ch',tag='';var read=false;
+      try{read=parseInt(localStorage.getItem('ebook_progress_'+id)||'0',10)>c.n}catch(e){}
+      if(read){cls+=' read';tag='<span style="font-size:11px;opacity:.6">✓</span>'}
+      if(prog===c.n){cls+=' progress';tag='<span class="now">读到这</span>'}
+      var title=c.t||('第 '+c.n+' 段');
+      var inner='<span class="no">'+c.n+'.</span><span class="t">'+title+'</span>'+tag;
+      if(c.u){return '<a class="'+cls+'" href="'+c.u+'">'+inner+'</a>'}
+      return '<span class="'+cls+'">'+inner+'</span>';
+    }).join('')||'<div style="color:var(--muted);padding:20px">没有匹配的章节</div>';
+  }
+  render('');
+  var s=$('chSearch');if(s)s.addEventListener('input',function(){render(s.value)});
+  var b=$('chSort');if(b)b.addEventListener('click',function(){asc=!asc;b.textContent=(asc?'正序':'倒序')+' ⇅';render(s?s.value:'')});
+  // 收藏（与首页共用 ebook_favs）
+  function getFavs(){try{return new Set(JSON.parse(localStorage.getItem('ebook_favs')||'[]').map(String))}catch(e){return new Set()}}
+  function setFavs(set){try{localStorage.setItem('ebook_favs',JSON.stringify([...set]))}catch(e){}}
+  var favBtn=$('favBtn'),favs=getFavs();
+  function drawFav(){var on=favs.has(String(id));favBtn.classList.toggle('on',on);favBtn.textContent=on?'✓ 已在书架':'♥ 加入书架'}
+  drawFav();
+  favBtn.addEventListener('click',function(){if(favs.has(String(id)))favs.delete(String(id));else favs.add(String(id));setFavs(favs);drawFav()});
+  // 评分（与首页共用 ebook_rating_ID）
+  var stars=$('stars'),my=0;
+  try{my=parseInt(localStorage.getItem('ebook_rating_'+id)||'0',10)||0}catch(e){}
+  function drawStars(){var h='';for(var i=1;i<=5;i++)h+=(i<=my?'★':'<span class="dim">★</span>');stars.innerHTML=h}
+  drawStars();
+  stars.addEventListener('click',function(e){var r=stars.getBoundingClientRect();var x=e.clientX-r.left;my=Math.max(1,Math.min(5,Math.round(x/(r.width/5))));try{localStorage.setItem('ebook_rating_'+id,String(my))}catch(err){}drawStars()});
+  // 背景三档
+  try{var bg=localStorage.getItem('sy_detail_bg')||'soft';document.body.setAttribute('data-bg',bg)}catch(e){}
+  document.querySelectorAll('#bgToggle button').forEach(function(x){x.onclick=function(){document.querySelectorAll('#bgToggle button').forEach(function(y){y.classList.remove('on')});x.classList.add('on');document.body.setAttribute('data-bg',x.getAttribute('data-bg'));try{localStorage.setItem('sy_detail_bg',x.getAttribute('data-bg'))}catch(e){}}});
+})();
+</script>
 <script src="/agegate.js" defer></script>
-<!-- 广告：Adsterra（解析期写入，必须同步加载，勿加 defer/async） -->
+<script src="/ads.js" defer></script>
 <script src="/adboot.js"></script>
 <script src="/adfoot.js"></script>
 </body>

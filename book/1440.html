@@ -1,9 +1,11 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" class="dark">
 <head>
 <meta name="juicyads-site-verification" content="a57a2d3763d0bc82cc042c5cd227057a" />
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!-- 本页自带完整样式，跳过全局 theme.css / mobile-adapt.css 注入（避免背景与布局冲突） -->
+<meta name="sy-skip" content="theme" data-sy-theme="1" data-sy-mobile="1" />
 <title>韩轻后宫 - 佚名 - 在线阅读 | 深夜文库</title>
 <meta name="description" content="韩轻后宫，作者佚名，古典武侠类TXT电子书。提供在线阅读、章节目录与正文预览。" />
 <meta name="keywords" content="韩轻后宫,佚名,古典武侠,在线阅读,小说,TXT" />
@@ -23,75 +25,274 @@
 <meta name="twitter:description" content="韩轻后宫，作者佚名，古典武侠类TXT电子书。提供在线阅读、章节目录与正文预览。" />
 <meta name="twitter:image" content="https://pub-0286f9f1305243479f676d853bc3c827.r2.dev/cover/1440.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Book","name":"韩轻后宫","author":{"@type":"Person","name":"佚名"},"genre":"古典武侠","bookFormat":"EBook","inLanguage":"zh-CN","url":"https://shenye.72tool.com/book/1440","description":"韩轻后宫，作者佚名，古典武侠类TXT电子书。提供在线阅读、章节目录与正文预览。","numberOfPages":48}</script>
-<script src="/ads.js" defer></script>
+<script src="/analytics.js" defer></script>
 <style>
-  :root{ --bg:#0d0d0d; --card:#161616; --fg:#e5e5e5; --muted:#9a9a9a; --orange:#ff9500; --line:#262626; }
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8}
-  a{color:var(--orange);text-decoration:none}
-  a:hover{text-decoration:underline}
-  .wrap{max-width:820px;margin:0 auto;padding:24px 18px 60px}
-  .crumb{font-size:13px;color:var(--muted);margin-bottom:18px}
-  h1{font-size:26px;margin:0 0 6px}
-  .sub{color:var(--muted);font-size:14px;margin-bottom:18px}
-  .badge{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:2px 10px;font-size:12px;margin-right:8px;color:#cfcfcf}
-  .btn{display:inline-block;background:var(--orange);color:#111;font-weight:600;padding:12px 26px;border-radius:10px;margin:18px 0;font-size:15px}
-  .block{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:18px 0}
-  .sec-title{font-size:17px;margin:0 0 12px;color:#fff;border-left:3px solid var(--orange);padding-left:10px}
-  .meta-row{font-size:14px;color:var(--muted);margin:4px 0}
-  .meta-row b{color:#ddd;font-weight:600}
-  .intro{font-size:15px;color:#cfcfcf;margin-top:6px}
-  .ch-list{list-style:none;padding:0;margin:0;columns:2;column-gap:24px}
-  .ch-list li{font-size:14px;color:#cfcfcf;padding:3px 0;break-inside:avoid}
-  .ch-no{color:var(--orange);margin-right:4px}
-  .ch-count{font-size:13px;color:var(--muted);margin-top:10px}
-  .preview-text{font-size:15px;color:#d8d8d8;text-indent:2em;white-space:pre-wrap}
-  .rel-list{list-style:none;padding:0;margin:0}
-  .rel-list li{padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
-  .rel-meta{color:var(--muted);font-size:12px}
-  .foot{margin-top:30px;font-size:13px;color:var(--muted);text-align:center}
-  @media(max-width:600px){ .ch-list{columns:1} }
+:root{--bg:#08070f;--bg2:#0d0b1a;--surface:rgba(20,17,38,.72);--surface-2:rgba(28,24,50,.82);--surface-solid:#141124;--line:rgba(148,120,255,.18);--line-hi:rgba(148,120,255,.45);--text:#ece9ff;--text-2:#bfb9e0;--muted:#8b85ad;--orange:#ff9500;--orange-2:#ffb84d;--violet:#a78bfa;--cyan:#22d3ee;--pink:#f472b6;--green:#34d399;--glow:0 0 22px rgba(167,139,250,.20);--radius:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);min-height:100vh;line-height:1.5;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-3;background:radial-gradient(1px 1px at 12% 18%,rgba(255,255,255,.55),transparent),radial-gradient(1px 1px at 34% 72%,rgba(199,210,254,.45),transparent),radial-gradient(1.5px 1.5px at 58% 32%,rgba(34,211,238,.5),transparent),radial-gradient(ellipse 78% 52% at 8% -8%,rgba(107,52,205,.30),transparent 62%),radial-gradient(ellipse 68% 48% at 92% 2%,rgba(14,116,164,.20),transparent 58%),linear-gradient(180deg,#08070f,#0d0b1a 55%,#08070f)}
+body::after{content:"";position:fixed;top:0;left:0;right:0;height:2px;z-index:120;pointer-events:none;background:linear-gradient(90deg,transparent,rgba(167,139,250,.85),rgba(34,211,238,.85),rgba(240,171,252,.85),transparent);box-shadow:0 0 14px rgba(167,139,250,.55)}
+#bgCharacter{position:fixed;inset:0 0 0 auto;width:62%;z-index:-2;pointer-events:none;background-image:url('/bg-character.jpg');background-repeat:no-repeat;background-position:right top;background-size:cover;opacity:.16;transition:opacity .35s ease,width .35s ease;-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.25) 38%,rgba(0,0,0,.75) 100%);mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.25) 38%,rgba(0,0,0,.75) 100%)}
+body[data-bg="off"] #bgCharacter{opacity:0}
+body[data-bg="full"] #bgCharacter{width:100%;opacity:.5;-webkit-mask-image:none;mask-image:none}
+a{color:var(--violet);text-decoration:none}
+button,input{font-family:inherit}
+button{cursor:pointer;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:80;background:linear-gradient(90deg,rgba(9,7,20,.94),rgba(19,14,40,.92));border-bottom:1px solid var(--line);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 8px 30px rgba(0,0,0,.45),inset 0 -1px 0 rgba(167,139,250,.12)}
+.head-row{height:64px;display:flex;align-items:center;gap:18px}
+.logo{display:flex;align-items:center;gap:8px;flex-shrink:0;font-size:19px;font-weight:800;letter-spacing:.5px;color:var(--orange);text-shadow:0 0 16px rgba(255,149,0,.35);white-space:nowrap}
+.logo .moon{font-size:22px}
+.search{flex:1;max-width:620px;margin:0 auto;position:relative;display:flex;align-items:center;background:rgba(7,6,16,.85);border:1px solid var(--line);border-radius:12px;transition:border-color .2s,box-shadow .2s}
+.search:focus-within{border-color:var(--line-hi);box-shadow:0 0 0 3px rgba(167,139,250,.12)}
+.search input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:var(--text);padding:11px 14px;font-size:14px}
+.search input::placeholder{color:#6f6a8c}
+.search button{margin:4px;width:38px;height:36px;border:0;border-radius:9px;background:linear-gradient(135deg,var(--orange),var(--orange-2));color:#1a1206;font-size:16px;font-weight:700}
+.head-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.hbtn{display:flex;align-items:center;gap:6px;height:38px;padding:0 13px;background:rgba(148,120,255,.08);border:1px solid var(--line);border-radius:10px;color:var(--text-2);font-size:13px;font-weight:600;transition:.2s;white-space:nowrap}
+.hbtn:hover{background:rgba(148,120,255,.16);border-color:var(--line-hi);color:var(--text)}
+.hbtn.primary{background:linear-gradient(135deg,rgba(255,149,0,.18),rgba(255,149,0,.08));border-color:rgba(255,149,0,.35);color:var(--orange-2)}
+.nav-row{display:flex;flex-direction:column;border-top:1px solid rgba(148,120,255,.08);padding-top:3px}
+.cat-row{display:flex;align-items:center;gap:10px;padding:5px 0 8px;border-bottom:1px solid rgba(148,120,255,.12)}
+.cat-strip{flex:1;display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;padding:3px 0;-webkit-mask-image:linear-gradient(90deg,#000 94%,transparent);mask-image:linear-gradient(90deg,#000 94%,transparent)}
+.cat-strip::-webkit-scrollbar{display:none}
+.chip{padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(148,120,255,.05);color:var(--text-2);font-size:12.5px;white-space:nowrap;transition:.2s}
+.chip.on{background:linear-gradient(135deg,rgba(167,139,250,.28),rgba(34,211,238,.16));border-color:var(--line-hi);color:#fff}
+.chan-row{display:flex;align-items:center;height:44px;gap:4px}
+.channels{display:flex;gap:8px}
+.chan{padding:7px 20px;border:0;border-radius:9px;background:transparent;color:var(--muted);font-size:15px;font-weight:700;position:relative}
+.chan.on{color:var(--orange-2);background:rgba(255,149,0,.10)}
+.chan.on::after{content:"";position:absolute;left:20px;right:20px;bottom:-2px;height:2px;border-radius:2px;background:var(--orange);box-shadow:0 0 10px var(--orange)}
+main{padding:24px 0 60px}
+.crumb{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted);margin-bottom:20px;flex-wrap:wrap}
+.crumb a{color:var(--muted)}
+.crumb a:hover{color:var(--cyan)}
+.crumb .sep{opacity:.5}
+.book-hero{display:grid;grid-template-columns:200px 1fr;gap:30px;padding:28px;border-radius:20px;background:var(--surface);border:1px solid var(--line);backdrop-filter:blur(16px);box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 18px 44px rgba(0,0,0,.45);margin-bottom:24px}
+@media(max-width:760px){.book-hero{grid-template-columns:1fr;gap:18px;padding:20px}}
+.cover{position:relative;aspect-ratio:3/4;border-radius:14px;overflow:hidden;background:linear-gradient(155deg,#2b1b4d 0%,#1a2a4d 45%,#3d1f3a 100%);border:1px solid var(--line-hi);box-shadow:0 12px 30px rgba(0,0,0,.5),var(--glow);display:flex;flex-direction:column;justify-content:flex-end;padding:18px}
+.cover::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,rgba(167,139,250,.35),transparent 55%),radial-gradient(circle at 80% 80%,rgba(34,211,238,.22),transparent 55%)}
+.cover .ct{position:relative;font-size:17px;font-weight:900;line-height:1.35;letter-spacing:.5px;text-shadow:0 2px 12px rgba(0,0,0,.7);display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.cover .cb{position:relative;font-size:11px;color:var(--text-2);margin-top:8px;opacity:.85}
+.cover .crown{position:absolute;top:14px;left:14px;font-size:11px;font-weight:800;color:var(--orange-2);padding:3px 8px;border-radius:6px;background:rgba(255,149,0,.15);border:1px solid rgba(255,149,0,.35)}
+.info h1{font-size:28px;font-weight:900;line-height:1.3;margin-bottom:12px;letter-spacing:.3px}
+.labels{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:18px}
+.lb{font-size:11px;font-weight:800;color:#fff;padding:3px 9px;border-radius:6px;letter-spacing:.3px}
+.lb.txt{background:linear-gradient(135deg,#0284c7,#0369a1)}
+.lb.cat{background:rgba(167,139,250,.16);color:var(--text-2);border:1px solid var(--line)}
+.lb.free{background:linear-gradient(135deg,#10b981,#059669)}
+.lb.done{background:rgba(148,120,255,.2);color:var(--text-2);border:1px solid var(--line)}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 20px;margin-bottom:18px}
+@media(max-width:520px){.facts{grid-template-columns:1fr}}
+.fact{font-size:13px;color:var(--muted);display:flex;align-items:center;gap:6px}
+.fact b{color:var(--text-2);font-weight:600}
+.fact .orange{color:var(--orange-2)}
+.intro{padding:14px 16px;margin-bottom:20px;border-radius:12px;background:rgba(7,6,16,.5);border:1px solid var(--line);font-size:13.5px;color:var(--text-2);line-height:1.85}
+.intro .ilabel{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:800;color:var(--cyan);margin-bottom:6px}
+.intro .ilabel::before{content:"✦"}
+.intro .auto{color:var(--muted);font-size:11px;margin-left:8px}
+.cta-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.btn-read{display:inline-flex;align-items:center;gap:10px;padding:13px 30px;border:0;border-radius:12px;font-size:15px;font-weight:800;color:#1a1206;background:linear-gradient(135deg,var(--orange),var(--orange-2));box-shadow:0 8px 24px rgba(255,149,0,.28);transition:.2s}
+.btn-read:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(255,149,0,.4)}
+.btn-fav{display:inline-flex;align-items:center;gap:7px;padding:12px 18px;border-radius:12px;background:rgba(148,120,255,.08);border:1px solid var(--line);color:var(--text-2);font-size:13.5px;font-weight:700;transition:.2s}
+.btn-fav:hover{border-color:var(--line-hi);color:var(--text)}
+.btn-fav.on{color:#fff;background:linear-gradient(135deg,#f43f5e,#e11d48);border-color:transparent}
+.rating{display:flex;align-items:center;gap:6px;margin-left:auto;font-size:12px;color:var(--muted)}
+.rating .stars{color:#fbbf24;font-size:16px;letter-spacing:2px;cursor:pointer}
+.rating .stars span.dim{color:#3f3a56}
+.ad-slot{margin:16px 0;text-align:center;min-height:1px}
+.catalog{border-radius:18px;background:var(--surface);border:1px solid var(--line);backdrop-filter:blur(14px);box-shadow:inset 0 1px 0 rgba(255,255,255,.04),0 14px 36px rgba(0,0,0,.4);padding:24px;margin-bottom:24px}
+.cat-head{display:flex;align-items:center;gap:12px;margin-bottom:20px;flex-wrap:wrap}
+.cat-head h2{font-size:19px;font-weight:800;display:flex;align-items:center;gap:9px}
+.cat-head h2::before{content:"";width:4px;height:18px;border-radius:2px;background:var(--orange);box-shadow:0 0 12px var(--orange)}
+.cat-head .count{font-size:12px;color:var(--muted)}
+.cat-tools{margin-left:auto;display:flex;gap:8px;align-items:center}
+.cat-search{width:180px;padding:8px 12px;border-radius:9px;background:rgba(7,6,16,.7);border:1px solid var(--line);color:var(--text);font-size:12.5px;outline:0}
+.cat-search:focus{border-color:var(--line-hi)}
+.cat-sort{padding:8px 12px;border-radius:9px;background:rgba(148,120,255,.08);border:1px solid var(--line);color:var(--text-2);font-size:12.5px}
+.ch-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px 14px}
+@media(max-width:960px){.ch-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.ch-grid{grid-template-columns:1fr}.cat-search{width:120px}}
+.ch{display:flex;align-items:center;gap:9px;padding:9px 11px;border-radius:9px;background:rgba(148,120,255,.045);border:1px solid rgba(148,120,255,.1);font-size:13px;color:var(--text-2);transition:.18s}
+.ch:hover{background:rgba(167,139,250,.14);border-color:var(--line-hi);color:#fff;transform:translateX(2px)}
+.ch .no{color:var(--muted);font-size:11px;min-width:22px;text-align:right}
+.ch .t{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ch.read{color:var(--muted)}
+.ch.read .t{text-decoration:line-through;opacity:.6}
+.ch.progress{border-color:rgba(255,149,0,.45);background:rgba(255,149,0,.08);color:var(--orange-2)}
+.ch .now{font-size:10px;font-weight:800;color:var(--orange-2);padding:1px 6px;border-radius:5px;background:rgba(255,149,0,.15)}
+.prev-box{border-radius:16px;background:var(--surface);border:1px solid var(--line);padding:20px 22px;margin-bottom:24px}
+.prev-box h2{font-size:17px;font-weight:800;margin-bottom:12px;display:flex;align-items:center;gap:9px}
+.prev-box h2::before{content:"";width:4px;height:16px;border-radius:2px;background:var(--cyan)}
+.prev-text{font-size:14px;color:var(--text-2);line-height:1.95;text-indent:2em;white-space:pre-wrap;max-height:260px;overflow:hidden}
+.rel-head{display:flex;align-items:baseline;gap:12px;margin:8px 0 16px}
+.rel-head h2{font-size:18px;font-weight:800}
+.rel-head .line{flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+.rel-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:960px){.rel-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.rel-grid{grid-template-columns:1fr}}
+.rel{display:block;padding:16px 16px 14px;border-radius:14px;background:var(--surface);border:1px solid var(--line);transition:.2s}
+.rel:hover{transform:translateY(-3px);border-color:var(--line-hi);box-shadow:var(--glow)}
+.rel .lb{margin-bottom:9px;display:inline-block}
+.rel h3{font-size:14.5px;font-weight:700;line-height:1.45;margin-bottom:11px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.rel .m{font-size:11px;color:var(--muted);display:flex;gap:10px}
+.blk{border-radius:16px;background:var(--surface);border:1px solid var(--line);padding:20px 22px;margin-bottom:24px}
+.blk h2{font-size:17px;font-weight:800;margin-bottom:12px;display:flex;align-items:center;gap:9px}
+.blk h2::before{content:"";width:4px;height:16px;border-radius:2px;background:var(--violet)}
+.blk ul{list-style:none}
+.blk li{padding:6px 0;border-bottom:1px solid var(--line);font-size:13.5px}
+.blk li:last-child{border-bottom:0}
+.blk .meta{color:var(--muted);font-size:12px}
+footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:var(--muted);font-size:12px}
+footer .q{color:var(--orange-2);font-size:14px;margin-bottom:8px}
+footer a{color:var(--muted);margin:0 6px}
+footer a:hover{color:var(--cyan)}
+.bg-toggle{position:fixed;right:18px;bottom:18px;z-index:70;display:flex;gap:6px;background:rgba(12,10,26,.9);border:1px solid var(--line);border-radius:12px;padding:7px;backdrop-filter:blur(10px);box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.bg-toggle button{padding:6px 11px;border:0;border-radius:8px;background:transparent;color:var(--muted);font-size:12px;font-weight:600}
+.bg-toggle button.on{background:linear-gradient(135deg,rgba(167,139,250,.3),rgba(34,211,238,.2));color:#fff}
+.layout-note{position:fixed;left:18px;bottom:18px;z-index:70;font-size:11px;color:var(--muted);background:rgba(12,10,26,.8);border:1px solid var(--line);border-radius:8px;padding:7px 11px;backdrop-filter:blur(8px)}
+@media(max-width:640px){.layout-note{display:none}}
 </style>
 </head>
-<body>
-<div class="wrap">
-  <div class="crumb"><a href="../">深夜文库</a> &gt; <a href="../category/gudian">古典武侠</a> &gt; <span>韩轻后宫</span></div>
-
-  <h1>韩轻后宫</h1>
-  <div class="sub">
-    <span class="badge">TXT</span>
-    <span class="badge">古典武侠</span>
-    <span class="badge" style="color:#5ad48a;border-color:#2c7a4b">全本免费</span>
-    
+<body data-bg="soft">
+<div id="bgCharacter"></div>
+<header>
+  <div class="wrap">
+    <div class="head-row">
+      <a href="/" class="logo"><span class="moon">🌙</span>深夜文库</a>
+      <form class="search" id="searchForm" action="/" method="get">
+        <input id="q" name="q" type="search" placeholder="搜索书名 / 作者 / 分类" />
+        <button type="submit" title="搜索">🔍</button>
+      </form>
+      <div class="head-actions">
+        <a class="hbtn" href="/">☰ 分类</a>
+        <a class="hbtn" href="/">📚 书架</a>
+        <a class="hbtn primary" href="/">👤 登录</a>
+      </div>
+    </div>
+    <div class="nav-row">
+      <div class="cat-row"><div class="cat-strip" id="catStrip"></div></div>
+      <div class="chan-row"><div class="channels">
+        <a class="chan on" href="/">推荐</a><a class="chan" href="/">最热</a><a class="chan" href="/">最新</a>
+      </div></div>
+    </div>
   </div>
+</header>
+<main class="wrap">
+  <div class="crumb"><a href="/">深夜文库</a><span class="sep">›</span><a href="/category/gudian">古典武侠</a><span class="sep">›</span><span>韩轻后宫</span></div>
+  <div id="catStripData" data-cats="[&quot;都市激情&quot;,&quot;真实体验&quot;,&quot;人妻熟女&quot;,&quot;经验故事&quot;,&quot;古典武侠&quot;,&quot;校园之恋&quot;,&quot;家庭乱伦&quot;,&quot;猎奇另类&quot;]" data-cur="古典武侠" style="display:none"></div>
 
-  <div class="meta-row"><b>作者：</b>佚名</div>
-  <div class="meta-row"><b>分类：</b>古典武侠</div>
-  <div class="meta-row"><b>格式：</b>TXT</div>
-  <div class="meta-row"><b>状态：</b><span style="color:var(--orange)">已完结</span> <b style="margin-left:12px">字数：</b>97.7 万字 <b style="margin-left:12px">章节：</b>306 章 <b style="margin-left:12px">更新：</b>2024-11-04</div>
-  <div class="meta-row"><b>主要人物：</b>本书主要角色及人物关系详见正文（由作者原创塑造）</div>
-  
-
-  <div data-ad-slot="content-top" style="margin:14px 0;text-align:center"></div>
-  <a class="btn" href="../read?id=1440&amp;u=book%2F%25E9%259F%25A9%25E8%25BD%25BB%25E5%2590%258E%25E5%25AE%25AB.txt&amp;t=%E9%9F%A9%E8%BD%BB%E5%90%8E%E5%AE%AB&amp;free=1">▶ 开始阅读</a>
-  <p class="meta-row">TXT 格式，已自动切分章节，支持逐章阅读、进度记忆。</p>
-
-  <section class="block"><h2 class="sec-title">章节目录</h2><ul class="ch-list"><li><span class="ch-no">1.</span> <a href="https://shenye.72tool.com/chapter/1440/1">正文</a></li><li><span class="ch-no">2.</span> <a href="https://shenye.72tool.com/chapter/1440/2">第0章 简介</a></li><li><span class="ch-no">3.</span> <a href="https://shenye.72tool.com/chapter/1440/3">序章</a></li><li><span class="ch-no">4.</span> <a href="https://shenye.72tool.com/chapter/1440/4">第1章 第1部分</a></li><li><span class="ch-no">5.</span> <a href="https://shenye.72tool.com/chapter/1440/5">第1章 第2部分</a></li><li><span class="ch-no">6.</span> <a href="https://shenye.72tool.com/chapter/1440/6">第1章 第3部分</a></li><li><span class="ch-no">7.</span> <a href="https://shenye.72tool.com/chapter/1440/7">第5章 第一章 第4部分</a></li><li><span class="ch-no">8.</span> <a href="https://shenye.72tool.com/chapter/1440/8">第2章 第1部分</a></li><li><span class="ch-no">9.</span> <a href="https://shenye.72tool.com/chapter/1440/9">第2章 part2</a></li><li><span class="ch-no">10.</span> <a href="https://shenye.72tool.com/chapter/1440/10">第三章 第一部分</a></li><li><span class="ch-no">11.</span> <a href="https://shenye.72tool.com/chapter/1440/11">第9章 第三章 第二部分</a></li><li><span class="ch-no">12.</span> <a href="https://shenye.72tool.com/chapter/1440/12">第3章 part3</a></li><li><span class="ch-no">13.</span> <a href="https://shenye.72tool.com/chapter/1440/13">第11章 第四章 第一部分</a></li><li><span class="ch-no">14.</span> <a href="https://shenye.72tool.com/chapter/1440/14">第4章 第2部分</a></li><li><span class="ch-no">15.</span> <a href="https://shenye.72tool.com/chapter/1440/15">第4章 part3</a></li><li><span class="ch-no">16.</span> <a href="https://shenye.72tool.com/chapter/1440/16">第四章 第四部分</a></li><li><span class="ch-no">17.</span> <a href="https://shenye.72tool.com/chapter/1440/17">第4章 第5节</a></li><li><span class="ch-no">18.</span> <a href="https://shenye.72tool.com/chapter/1440/18">第5章 第1部分</a></li><li><span class="ch-no">19.</span> <a href="https://shenye.72tool.com/chapter/1440/19">第五章 第二部分</a></li><li><span class="ch-no">20.</span> <a href="https://shenye.72tool.com/chapter/1440/20">第18章 第五章 第三部分</a></li><li><span class="ch-no">21.</span> <a href="https://shenye.72tool.com/chapter/1440/21">第五章 骗徒的业报·其四</a></li><li><span class="ch-no">22.</span> <a href="https://shenye.72tool.com/chapter/1440/22">第五章 part5</a></li><li><span class="ch-no">23.</span> <a href="https://shenye.72tool.com/chapter/1440/23">第六章 第一部分</a></li><li><span class="ch-no">24.</span> <a href="https://shenye.72tool.com/chapter/1440/24">第6章 part2</a></li><li><span class="ch-no">25.</span> <a href="https://shenye.72tool.com/chapter/1440/25">第23章 第六章 第三部分</a></li><li><span class="ch-no">26.</span> <a href="https://shenye.72tool.com/chapter/1440/26">第七章 三方混战 - 1</a></li><li><span class="ch-no">27.</span> <a href="https://shenye.72tool.com/chapter/1440/27">第25章 第七章 第二部分</a></li><li><span class="ch-no">28.</span> <a href="https://shenye.72tool.com/chapter/1440/28">第七章 第三部分</a></li><li><span class="ch-no">29.</span> <a href="https://shenye.72tool.com/chapter/1440/29">第27章 第七章 第四部分</a></li><li><span class="ch-no">30.</span> <a href="https://shenye.72tool.com/chapter/1440/30">第8章 第1部分</a></li><li><span class="ch-no">31.</span> <a href="https://shenye.72tool.com/chapter/1440/31">第8章 精英地下城 - 2</a></li><li><span class="ch-no">32.</span> <a href="https://shenye.72tool.com/chapter/1440/32">第8章 第3部分</a></li><li><span class="ch-no">33.</span> <a href="https://shenye.72tool.com/chapter/1440/33">第31章 第九章 第一部分</a></li><li><span class="ch-no">34.</span> <a href="https://shenye.72tool.com/chapter/1440/34">第32章 第九章 第二部分</a></li><li><span class="ch-no">35.</span> <a href="https://shenye.72tool.com/chapter/1440/35">第33章 第九章 第三部分</a></li><li><span class="ch-no">36.</span> <a href="https://shenye.72tool.com/chapter/1440/36">第9章 反骷髅行动-4</a></li><li><span class="ch-no">37.</span> <a href="https://shenye.72tool.com/chapter/1440/37">第35章 第10章 第1部分</a></li><li><span class="ch-no">38.</span> <a href="https://shenye.72tool.com/chapter/1440/38">第36章 第10章 第2部分</a></li><li><span class="ch-no">39.</span> <a href="https://shenye.72tool.com/chapter/1440/39">第10章 伙伴 - 3</a></li><li><span class="ch-no">40.</span> <a href="https://shenye.72tool.com/chapter/1440/40">第10章第4节</a></li><li><span class="ch-no">41.</span> <a href="https://shenye.72tool.com/chapter/1440/41">第11章 第1部分</a></li><li><span class="ch-no">42.</span> <a href="https://shenye.72tool.com/chapter/1440/42">第40章 第11章 第2部分</a></li><li><span class="ch-no">43.</span> <a href="https://shenye.72tool.com/chapter/1440/43">第41章 第11章 第3部分</a></li><li><span class="ch-no">44.</span> <a href="https://shenye.72tool.com/chapter/1440/44">第42章 第十二章 第一部分</a></li><li><span class="ch-no">45.</span> <a href="https://shenye.72tool.com/chapter/1440/45">第12章 第2部分</a></li><li><span class="ch-no">46.</span> <a href="https://shenye.72tool.com/chapter/1440/46">第12章 小丑学徒·其三</a></li><li><span class="ch-no">47.</span> <a href="https://shenye.72tool.com/chapter/1440/47">第45章 第12章 第4部分</a></li><li><span class="ch-no">48.</span> <a href="https://shenye.72tool.com/chapter/1440/48">第46章 第12章 第5部分</a></li><li><span class="ch-no">49.</span> <a href="https://shenye.72tool.com/chapter/1440/49">第47章 第十三章 第一部分</a></li><li><span class="ch-no">50.</span> <a href="https://shenye.72tool.com/chapter/1440/50">第48章 第13章 第2部分</a></li><li><span class="ch-no">51.</span> <a href="https://shenye.72tool.com/chapter/1440/51">第49章 第13章 第3部分</a></li><li><span class="ch-no">52.</span> <a href="https://shenye.72tool.com/chapter/1440/52">第50章 第13章 第4部分</a></li><li><span class="ch-no">53.</span> <a href="https://shenye.72tool.com/chapter/1440/53">第13章 第5节</a></li><li><span class="ch-no">54.</span> <a href="https://shenye.72tool.com/chapter/1440/54">第13章 第6节</a></li><li><span class="ch-no">55.</span> <a href="https://shenye.72tool.com/chapter/1440/55">第53章 第14章 第1部分</a></li><li><span class="ch-no">56.</span> <a href="https://shenye.72tool.com/chapter/1440/56">第14章 新步伐-2</a></li><li><span class="ch-no">57.</span> <a href="https://shenye.72tool.com/chapter/1440/57">第14章 part3</a></li><li><span class="ch-no">58.</span> <a href="https://shenye.72tool.com/chapter/1440/58">第15章 新的关系-1</a></li><li><span class="ch-no">59.</span> <a href="https://shenye.72tool.com/chapter/1440/59">第57章 第15章第2部分</a></li><li><span class="ch-no">60.</span> <a href="https://shenye.72tool.com/chapter/1440/60">第58章 第15章 第3部分</a></li><li><span class="ch-no">61.</span> <a href="https://shenye.72tool.com/chapter/1440/61">第15章 第4部分</a></li><li><span class="ch-no">62.</span> <a href="https://shenye.72tool.com/chapter/1440/62">第16章 小丑诞生-1</a></li><li><span class="ch-no">63.</span> <a href="https://shenye.72tool.com/chapter/1440/63">第61章 第16章 第2部分</a></li><li><span class="ch-no">64.</span> <a href="https://shenye.72tool.com/chapter/1440/64">第62章 第16章第3部分</a></li><li><span class="ch-no">65.</span> <a href="https://shenye.72tool.com/chapter/1440/65">第63章 第16章 第4部分</a></li><li><span class="ch-no">66.</span> <a href="https://shenye.72tool.com/chapter/1440/66">第16章 第5节</a></li><li><span class="ch-no">67.</span> <a href="https://shenye.72tool.com/chapter/1440/67">第十六章 part6</a></li><li><span class="ch-no">68.</span> <a href="https://shenye.72tool.com/chapter/1440/68">第66章 第17章 第1部分</a></li><li><span class="ch-no">69.</span> <a href="https://shenye.72tool.com/chapter/1440/69">第67章 第17章 第2部分</a></li><li><span class="ch-no">70.</span> <a href="https://shenye.72tool.com/chapter/1440/70">第68章 第17章 第3部分</a></li><li><span class="ch-no">71.</span> <a href="https://shenye.72tool.com/chapter/1440/71">第17章 伪装-4【第三卷终】</a></li><li><span class="ch-no">72.</span> <a href="https://shenye.72tool.com/chapter/1440/72">第18章 军团歼灭者（上）</a></li><li><span class="ch-no">73.</span> <a href="https://shenye.72tool.com/chapter/1440/73">第71章 第18章 第2部分</a></li><li><span class="ch-no">74.</span> <a href="https://shenye.72tool.com/chapter/1440/74">第18章第3节</a></li><li><span class="ch-no">75.</span> <a href="https://shenye.72tool.com/chapter/1440/75">第18章 军团歼灭者·其四</a></li><li><span class="ch-no">76.</span> <a href="https://shenye.72tool.com/chapter/1440/76">第74章 第18章 第5部分</a></li><li><span class="ch-no">77.</span> <a href="https://shenye.72tool.com/chapter/1440/77">第19章 扫荡战-1</a></li><li><span class="ch-no">78.</span> <a href="https://shenye.72tool.com/chapter/1440/78">第76章 第19章 第2部分</a></li><li><span class="ch-no">79.</span> <a href="https://shenye.72tool.com/chapter/1440/79">第77章 第19章 第3部分</a></li><li><span class="ch-no">80.</span> <a href="https://shenye.72tool.com/chapter/1440/80">第78章 第19章 第4部分</a></li><li><span class="ch-no">81.</span> <a href="https://shenye.72tool.com/chapter/1440/81">第19章 part5</a></li><li><span class="ch-no">82.</span> <a href="https://shenye.72tool.com/chapter/1440/82">第80章 第19章 第6部分</a></li><li><span class="ch-no">83.</span> <a href="https://shenye.72tool.com/chapter/1440/83">第20章 树精之森 - 1</a></li><li><span class="ch-no">84.</span> <a href="https://shenye.72tool.com/chapter/1440/84">第82章 第20章 第2部分</a></li><li><span class="ch-no">85.</span> <a href="https://shenye.72tool.com/chapter/1440/85">第20章 树精之森-3</a></li><li><span class="ch-no">86.</span> <a href="https://shenye.72tool.com/chapter/1440/86">第20章 德律阿德斯之森 - 4</a></li><li><span class="ch-no">87.</span> <a href="https://shenye.72tool.com/chapter/1440/87">第85章 第20章 第5部分</a></li><li><span class="ch-no">88.</span> <a href="https://shenye.72tool.com/chapter/1440/88">第20章 part6</a></li><li><span class="ch-no">89.</span> <a href="https://shenye.72tool.com/chapter/1440/89">第87章 第20章第7部分</a></li><li><span class="ch-no">90.</span> <a href="https://shenye.72tool.com/chapter/1440/90">第88章 第21章 第1部分</a></li><li><span class="ch-no">91.</span> <a href="https://shenye.72tool.com/chapter/1440/91">第89章 第21章 第2部分</a></li><li><span class="ch-no">92.</span> <a href="https://shenye.72tool.com/chapter/1440/92">第90章 第21章 第3部分</a></li><li><span class="ch-no">93.</span> <a href="https://shenye.72tool.com/chapter/1440/93">第91章 第21章 第4部分</a></li><li><span class="ch-no">94.</span> <a href="https://shenye.72tool.com/chapter/1440/94">第92章 第21章 第5部分</a></li><li><span class="ch-no">95.</span> <a href="https://shenye.72tool.com/chapter/1440/95">第一卷以这般陈腐又做作的开场白起始，堪称梅洛妮亚亲笔撰写的精灵入门指南。通过阅读</a></li><li><span class="ch-no">96.</span> <a href="https://shenye.72tool.com/chapter/1440/96">第四卷的内容比前三卷寒酸许多，却是记载着与精灵缔结契约方法的书。正是李真禹最想读</a></li><li><span class="ch-no">97.</span> <a href="https://shenye.72tool.com/chapter/1440/97">第22章 军团始动-1</a></li><li><span class="ch-no">98.</span> <a href="https://shenye.72tool.com/chapter/1440/98">第94章 第22章 第2部分</a></li><li><span class="ch-no">99.</span> <a href="https://shenye.72tool.com/chapter/1440/99">第22章 军团诞生-3</a></li><li><span class="ch-no">100.</span> <a href="https://shenye.72tool.com/chapter/1440/100">第23章 第1部分</a></li><li><span class="ch-no">101.</span> <a href="https://shenye.72tool.com/chapter/1440/101">第23章 下半部分</a></li><li><span class="ch-no">102.</span> <a href="https://shenye.72tool.com/chapter/1440/102">第23章 第3部分</a></li><li><span class="ch-no">103.</span> <a href="https://shenye.72tool.com/chapter/1440/103">第99章 第23章第4部分</a></li><li><span class="ch-no">104.</span> <a href="https://shenye.72tool.com/chapter/1440/104">第24章 第1部分</a></li><li><span class="ch-no">105.</span> <a href="https://shenye.72tool.com/chapter/1440/105">第24章 下篇</a></li><li><span class="ch-no">106.</span> <a href="https://shenye.72tool.com/chapter/1440/106">第24章 行动——兄弟，你怎么在那儿？-3</a></li><li><span class="ch-no">107.</span> <a href="https://shenye.72tool.com/chapter/1440/107">第24章 第4节</a></li><li><span class="ch-no">108.</span> <a href="https://shenye.72tool.com/chapter/1440/108">第24章 part5</a></li><li><span class="ch-no">109.</span> <a href="https://shenye.72tool.com/chapter/1440/109">第24章 part6</a></li><li><span class="ch-no">110.</span> <a href="https://shenye.72tool.com/chapter/1440/110">第24章 part7</a></li><li><span class="ch-no">111.</span> <a href="https://shenye.72tool.com/chapter/1440/111">第25章 第1部分</a></li><li><span class="ch-no">112.</span> <a href="https://shenye.72tool.com/chapter/1440/112">第108章 第25章 第2部分</a></li><li><span class="ch-no">113.</span> <a href="https://shenye.72tool.com/chapter/1440/113">第25章 第3部分</a></li><li><span class="ch-no">114.</span> <a href="https://shenye.72tool.com/chapter/1440/114">第25章 第4部分</a></li><li><span class="ch-no">115.</span> <a href="https://shenye.72tool.com/chapter/1440/115">第25章 第5节</a></li><li><span class="ch-no">116.</span> <a href="https://shenye.72tool.com/chapter/1440/116">第25章第6节</a></li><li><span class="ch-no">117.</span> <a href="https://shenye.72tool.com/chapter/1440/117">第25章第7节</a></li><li><span class="ch-no">118.</span> <a href="https://shenye.72tool.com/chapter/1440/118">第114章 第25章 第8部分</a></li><li><span class="ch-no">119.</span> <a href="https://shenye.72tool.com/chapter/1440/119">第115章 第25章第9部分</a></li><li><span class="ch-no">120.</span> <a href="https://shenye.72tool.com/chapter/1440/120">第116章 第26章 第1部分</a></li></ul><p class="ch-count">仅显示前 120 章，全文共 306 章。</p></section>
-  <section class="block"><h2 class="sec-title">正文预览</h2><div class="preview-text">涔﹀悕锛氫綇鎵嬶紝鍙嬪啗璇激锛�(闊╄交鑻辩炕涓�) 浣滆€咃細Toika, Toy Car, 韱犾澊旃� 骞冲彴锛歶pload 鐢熸垚鏃堕棿锛�2025-12-08 02:18:40 鎬荤珷鑺傛暟锛�303 绗�0绔� 绠€浠� 甯濆浗鍥犱竴鍦哄け璐ョ殑榄旀硶鑰屽寲涓轰笉姝昏€呯殑鍥藉害銆傜鏄庝粠鏃犳暟涓栫晫鍙敜鑻遍泟鏉ュ噣鍖栧笣鍥斤紝鎾拻鏂扮殑甯屾湜銆傛潕淇′綉锛屼竴涓櫘閫氱殑鍦扮悆浜猴紝涔熻鍙敜浜嗐€備綔涓轰笉姝昏€呫€� 绗�1绔� 搴忓箷 搴忕珷 锛滃簭绔犅疯繖鍦轰氦鏄撴槸骞冲眬锛� 锛傜幇鍦紝璁╂垜浠妸璇濊娓呮銆傦紓 濂充汉鏀句笅杞昏交鍜潃鐨勭儫鏂楋紝鍚愬嚭鐑熷湀鑸斾簡鑸斿槾鍞囥€傚ス鏄釜鏈夌潃閱掔洰绾㈣壊娉㈡氮闀垮彂鐨勭編涓藉コ瀛愶紝浣嗘洿閲嶈鐨勬槸鈥斺€斿ス鏄綅銆庣鏄庛€忋€� 锛傛墍浠ワ紝浣犳兂瑕佺殑鏄�...涓嶆涔嬭韩鍜屾棤闄愭垚闀挎綔鍔涳紵锛� 锛傛病閿欙紒锛� 锛備笉琛岋紝鍔炰笉鍒般€傚洖鍘诲惂銆傦紓 锛傚搸鍛€锛屽埆杩欎箞缁濇儏鍢涖€傦紓 鍚嶄负鏉庝俊瀹囩殑27宀佺敺瀛愬潗鍦ㄥ彜钁ｆ瀵归潰銆傜敓鍓嶅彧鏄釜鍠滄濂囧够灏忚鍜屾父鎴忕殑鏅€氫笂鐝棌鈥斺€旇嚦灏戝湪浠栨涔嬪墠鏄繖鏍枫€� 鑰岀幇鍦ㄦ鍚庯紝浠栨垚浜嗚绁炴槑閫変腑鐨勫媷鑰呫€傚ぇ姒傚惂銆� 锛傛槑鏄庡惉璇存垜杩樿兘娲诲緢涔咃紝鍗寸獊鐒惰嫳骞存棭閫濄€傛寰楄繖涔堝啢鏋夛紝鑷冲皯璇ヤ粠绁炴槑杩欓噷寰楀埌浜涜ˉ鍋垮惂锛燂紓 锛傚暓锛岀幇鍦ㄧ殑灏忚鐪熸槸鎶婂勾杞讳汉鎯潖浜嗐€備互鍓嶈瑕佺粰绗簩娆′汉鐢燂紝浠栦滑閮戒細娆㈠懠銆庡お濂藉暒銆忔垨鑰呭ぇ鍠娿€庤窡浜嗐€忋€傦紓 锛傛椂浠ｅ彉浜嗗槢銆傦紓 绁炴槑鐪嬬潃鏉庝俊瀹囬偅鍓极涓嶇粡蹇冪偣澶村洖绛旂殑妯℃牱锛屽己蹇嶄綇鎯虫弽浠栫殑鍐插姩銆傛瘯绔熸槸濂逛富鍔ㄥ彫闆嗚繖浜涙瀴姝讳箣榄傗€斺€斿…</div></section>
-
-  
-
-  <section class="block">
-    <h2 class="sec-title">同类推荐</h2>
-    <ul class="rel-list"><li><a href="./20" class="rel-link">《侠女的悲哀》</a> <span class="rel-meta">·  · 古典武侠</span></li><li><a href="./32" class="rel-link">《受辱侠女终极完整版》</a> <span class="rel-meta">· 欧也妮格朗_ · 古典武侠</span></li><li><a href="./33" class="rel-link">《古今奇缘后宫传》（全本）</a> <span class="rel-meta">· 半夜寻梦 · 古典武侠</span></li><li><a href="./34" class="rel-link">《后宫好乱》_</a> <span class="rel-meta">· 千里清秋 · 古典武侠</span></li><li><a href="./35" class="rel-link">《后宫淫乱史》</a> <span class="rel-meta">·  · 古典武侠</span></li><li><a href="./124" class="rel-link">《淫虐江湖志系列》</a> <span class="rel-meta">·  · 古典武侠</span></li><li><a href="./165" class="rel-link">《逍遥后宫猎美传》（全本）</a> <span class="rel-meta">· 我自逍遥向天笑 · 古典武侠</span></li><li><a href="./221" class="rel-link">【妖女复仇记】作者：shilei94945（小裸子）</a> <span class="rel-meta">· shilei94945 · 古典武侠</span></li></ul>
+  <section class="book-hero">
+    <div class="cover"><span class="crown">✦ 编辑推荐</span><div class="ct">韩轻后宫</div><div class="cb">深夜文库 · 古典武侠</div></div>
+    <div class="info">
+      <h1>韩轻后宫</h1>
+      <div class="labels">
+        <span class="lb txt">TXT</span>
+        <span class="lb cat">古典武侠</span>
+        <span class="lb free">全本免费</span>
+        <span class="lb done">已完结</span>
+      </div>
+      <div class="facts">
+        <div class="fact"><b>作者：</b>佚名</div>
+        <div class="fact"><b>分类：</b>古典武侠</div>
+        <div class="fact"><b>格式：</b>TXT · 自动切章</div>
+        <div class="fact"><b>状态：</b><span class="orange">已完结</span></div>
+        <div class="fact"><b>字数：</b>97.7 万字</div>
+        <div class="fact"><b>章节：</b>306 章</div>
+        <div class="fact"><b>更新：</b>2024-11-04</div>
+        <div class="fact"><b>阅读：</b>4,069 次</div>
+      </div>
+      <div class="intro"><div class="ilabel">内容简介 <span class="auto">· 系统自动生成的作品信息</span></div>《韩轻后宫》是古典武侠类的TXT电子书，共 306 章，约 97.7 万字。作品由作者原创，人物与情节均属虚构，适合碎片时间连续阅读。</div>
+      <div class="cta-row">
+        <a class="btn-read" href="../read?id=1440&amp;u=book%2F%25E9%259F%25A9%25E8%25BD%25BB%25E5%2590%258E%25E5%25AE%25AB.txt&amp;t=%E9%9F%A9%E8%BD%BB%E5%90%8E%E5%AE%AB&amp;free=1">▶ 开始阅读</a>
+        <button class="btn-fav" id="favBtn" type="button">♥ 加入书架</button>
+        <div class="rating"><span>评分</span><span class="stars" id="stars"></span></div>
+      </div>
+    </div>
   </section>
 
-  <div data-ad-slot="content-bottom" style="margin:18px 0;text-align:center"></div>
-  <div class="foot"><a href="../">返回深夜文库首页</a> · 共 1503 本在线小说<br />
-    <a href="../privacy">隐私政策</a> · <a href="../dmca">版权投诉</a> · <a href="../report">内容举报/审核</a></div>
+  <div class="ad-slot" data-ad-slot="content-top"></div>
+
+  <section class="catalog"><div class="cat-head"><h2>章节目录</h2><span class="count">共 306 章</span><div class="cat-tools"><input class="cat-search" id="chSearch" placeholder="搜索章节 / 输入序号" /><button class="cat-sort" id="chSort" type="button">正序 ⇅</button></div></div><div class="ch-grid" id="chGrid"></div></section>
+
+  <section class="prev-box"><h2 class="">正文预览</h2><div class="preview-text">涔﹀悕锛氫綇鎵嬶紝鍙嬪啗璇激锛�(闊╄交鑻辩炕涓�) 浣滆€咃細Toika, Toy Car, 韱犾澊旃� 骞冲彴锛歶pload 鐢熸垚鏃堕棿锛�2025-12-08 02:18:40 鎬荤珷鑺傛暟锛�303 绗�0绔� 绠€浠� 甯濆浗鍥犱竴鍦哄け璐ョ殑榄旀硶鑰屽寲涓轰笉姝昏€呯殑鍥藉害銆傜鏄庝粠鏃犳暟涓栫晫鍙敜鑻遍泟鏉ュ噣鍖栧笣鍥斤紝鎾拻鏂扮殑甯屾湜銆傛潕淇′綉锛屼竴涓櫘閫氱殑鍦扮悆浜猴紝涔熻鍙敜浜嗐€備綔涓轰笉姝昏€呫€� 绗�1绔� 搴忓箷 搴忕珷 锛滃簭绔犅疯繖鍦轰氦鏄撴槸骞冲眬锛� 锛傜幇鍦紝璁╂垜浠妸璇濊娓呮銆傦紓 濂充汉鏀句笅杞昏交鍜潃鐨勭儫鏂楋紝鍚愬嚭鐑熷湀鑸斾簡鑸斿槾鍞囥€傚ス鏄釜鏈夌潃閱掔洰绾㈣壊娉㈡氮闀垮彂鐨勭編涓藉コ瀛愶紝浣嗘洿閲嶈鐨勬槸鈥斺€斿ス鏄綅銆庣鏄庛€忋€� 锛傛墍浠ワ紝浣犳兂瑕佺殑鏄�...涓嶆涔嬭韩鍜屾棤闄愭垚闀挎綔鍔涳紵锛� 锛傛病閿欙紒锛� 锛備笉琛岋紝鍔炰笉鍒般€傚洖鍘诲惂銆傦紓 锛傚搸鍛€锛屽埆杩欎箞缁濇儏鍢涖€傦紓 鍚嶄负鏉庝俊瀹囩殑27宀佺敺瀛愬潗鍦ㄥ彜钁ｆ瀵归潰銆傜敓鍓嶅彧鏄釜鍠滄濂囧够灏忚鍜屾父鎴忕殑鏅€氫笂鐝棌鈥斺€旇嚦灏戝湪浠栨涔嬪墠鏄繖鏍枫€� 鑰岀幇鍦ㄦ鍚庯紝浠栨垚浜嗚绁炴槑閫変腑鐨勫媷鑰呫€傚ぇ姒傚惂銆� 锛傛槑鏄庡惉璇存垜杩樿兘娲诲緢涔咃紝鍗寸獊鐒惰嫳骞存棭閫濄€傛寰楄繖涔堝啢鏋夛紝鑷冲皯璇ヤ粠绁炴槑杩欓噷寰楀埌浜涜ˉ鍋垮惂锛燂紓 锛傚暓锛岀幇鍦ㄧ殑灏忚鐪熸槸鎶婂勾杞讳汉鎯潖浜嗐€備互鍓嶈瑕佺粰绗簩娆′汉鐢燂紝浠栦滑閮戒細娆㈠懠銆庡お濂藉暒銆忔垨鑰呭ぇ鍠娿€庤窡浜嗐€忋€傦紓 锛傛椂浠ｅ彉浜嗗槢銆傦紓 绁炴槑鐪嬬潃鏉庝俊瀹囬偅鍓极涓嶇粡蹇冪偣澶村洖绛旂殑妯℃牱锛屽己蹇嶄綇鎯虫弽浠栫殑鍐插姩銆傛瘯绔熸槸濂逛富鍔ㄥ彫闆嗚繖浜涙瀴姝讳箣榄傗€斺€斿…</div></section>
+
+  
+
+  <section><div class="rel-head"><h2>同类推荐</h2><span class="line"></span></div><div class="rel-grid">
+    <a class="rel" href="./20"><span class="lb cat">古典武侠</span><h3>《侠女的悲哀》</h3><div class="m"><span>佚名</span><span>TXT</span></div></a><a class="rel" href="./32"><span class="lb cat">古典武侠</span><h3>《受辱侠女终极完整版》</h3><div class="m"><span>欧也妮格朗_</span><span>TXT</span></div></a><a class="rel" href="./33"><span class="lb cat">古典武侠</span><h3>《古今奇缘后宫传》（全本）</h3><div class="m"><span>半夜寻梦</span><span>TXT</span></div></a><a class="rel" href="./34"><span class="lb cat">古典武侠</span><h3>《后宫好乱》_</h3><div class="m"><span>千里清秋</span><span>TXT</span></div></a><a class="rel" href="./35"><span class="lb cat">古典武侠</span><h3>《后宫淫乱史》</h3><div class="m"><span>佚名</span><span>TXT</span></div></a><a class="rel" href="./124"><span class="lb cat">古典武侠</span><h3>《淫虐江湖志系列》</h3><div class="m"><span>佚名</span><span>TXT</span></div></a>
+  </div></section>
+
+  <div class="ad-slot" data-ad-slot="content-bottom"></div>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="q">每一个夜晚，都有一个值得读完的故事。</div>
+    <div>🌙 深夜文库 · 原创中文成人文学 · 仅面向成年读者</div>
+    <div style="margin-top:10px">
+      <a href="/privacy">隐私政策</a>·<a href="/dmca">版权投诉</a>·<a href="/report">内容举报</a>·<a href="/advertising">广告合作</a>·<a href="/contact">联系我们</a>·<a href="/terms">使用条款</a>
+    </div>
+  </div>
+</footer>
+<div class="bg-toggle" id="bgToggle">
+  <button data-bg="soft" class="on">弱化背景</button><button data-bg="off">无背景</button><button data-bg="full">原版背景</button>
 </div>
+<div class="layout-note">书籍详情页 · 点击「开始阅读」进入阅读页</div>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var id='1440';
+  // 分类 chips
+  var cd=$('catStripData');
+  if(cd){
+    var cats=[];try{cats=JSON.parse(cd.getAttribute('data-cats'))||[]}catch(e){}
+    var cur=cd.getAttribute('data-cur');
+    $('catStrip').innerHTML=cats.map(function(c){return '<a class="chip'+(c===cur?' on':'')+'" href="/">' + c + '</a>'}).join('');
+  }
+  // 章节目录：搜索 + 正倒序 + 已读/进度
+  var chapters=[{"n":1,"t":"正文","u":"https://shenye.72tool.com/chapter/1440/1"},{"n":2,"t":"第0章 简介","u":"https://shenye.72tool.com/chapter/1440/2"},{"n":3,"t":"序章","u":"https://shenye.72tool.com/chapter/1440/3"},{"n":4,"t":"第1章 第1部分","u":"https://shenye.72tool.com/chapter/1440/4"},{"n":5,"t":"第1章 第2部分","u":"https://shenye.72tool.com/chapter/1440/5"},{"n":6,"t":"第1章 第3部分","u":"https://shenye.72tool.com/chapter/1440/6"},{"n":7,"t":"第5章 第一章 第4部分","u":"https://shenye.72tool.com/chapter/1440/7"},{"n":8,"t":"第2章 第1部分","u":"https://shenye.72tool.com/chapter/1440/8"},{"n":9,"t":"第2章 part2","u":"https://shenye.72tool.com/chapter/1440/9"},{"n":10,"t":"第三章 第一部分","u":"https://shenye.72tool.com/chapter/1440/10"},{"n":11,"t":"第9章 第三章 第二部分","u":"https://shenye.72tool.com/chapter/1440/11"},{"n":12,"t":"第3章 part3","u":"https://shenye.72tool.com/chapter/1440/12"},{"n":13,"t":"第11章 第四章 第一部分","u":"https://shenye.72tool.com/chapter/1440/13"},{"n":14,"t":"第4章 第2部分","u":"https://shenye.72tool.com/chapter/1440/14"},{"n":15,"t":"第4章 part3","u":"https://shenye.72tool.com/chapter/1440/15"},{"n":16,"t":"第四章 第四部分","u":"https://shenye.72tool.com/chapter/1440/16"},{"n":17,"t":"第4章 第5节","u":"https://shenye.72tool.com/chapter/1440/17"},{"n":18,"t":"第5章 第1部分","u":"https://shenye.72tool.com/chapter/1440/18"},{"n":19,"t":"第五章 第二部分","u":"https://shenye.72tool.com/chapter/1440/19"},{"n":20,"t":"第18章 第五章 第三部分","u":"https://shenye.72tool.com/chapter/1440/20"},{"n":21,"t":"第五章 骗徒的业报·其四","u":"https://shenye.72tool.com/chapter/1440/21"},{"n":22,"t":"第五章 part5","u":"https://shenye.72tool.com/chapter/1440/22"},{"n":23,"t":"第六章 第一部分","u":"https://shenye.72tool.com/chapter/1440/23"},{"n":24,"t":"第6章 part2","u":"https://shenye.72tool.com/chapter/1440/24"},{"n":25,"t":"第23章 第六章 第三部分","u":"https://shenye.72tool.com/chapter/1440/25"},{"n":26,"t":"第七章 三方混战 - 1","u":"https://shenye.72tool.com/chapter/1440/26"},{"n":27,"t":"第25章 第七章 第二部分","u":"https://shenye.72tool.com/chapter/1440/27"},{"n":28,"t":"第七章 第三部分","u":"https://shenye.72tool.com/chapter/1440/28"},{"n":29,"t":"第27章 第七章 第四部分","u":"https://shenye.72tool.com/chapter/1440/29"},{"n":30,"t":"第8章 第1部分","u":"https://shenye.72tool.com/chapter/1440/30"},{"n":31,"t":"第8章 精英地下城 - 2","u":"https://shenye.72tool.com/chapter/1440/31"},{"n":32,"t":"第8章 第3部分","u":"https://shenye.72tool.com/chapter/1440/32"},{"n":33,"t":"第31章 第九章 第一部分","u":"https://shenye.72tool.com/chapter/1440/33"},{"n":34,"t":"第32章 第九章 第二部分","u":"https://shenye.72tool.com/chapter/1440/34"},{"n":35,"t":"第33章 第九章 第三部分","u":"https://shenye.72tool.com/chapter/1440/35"},{"n":36,"t":"第9章 反骷髅行动-4","u":"https://shenye.72tool.com/chapter/1440/36"},{"n":37,"t":"第35章 第10章 第1部分","u":"https://shenye.72tool.com/chapter/1440/37"},{"n":38,"t":"第36章 第10章 第2部分","u":"https://shenye.72tool.com/chapter/1440/38"},{"n":39,"t":"第10章 伙伴 - 3","u":"https://shenye.72tool.com/chapter/1440/39"},{"n":40,"t":"第10章第4节","u":"https://shenye.72tool.com/chapter/1440/40"},{"n":41,"t":"第11章 第1部分","u":"https://shenye.72tool.com/chapter/1440/41"},{"n":42,"t":"第40章 第11章 第2部分","u":"https://shenye.72tool.com/chapter/1440/42"},{"n":43,"t":"第41章 第11章 第3部分","u":"https://shenye.72tool.com/chapter/1440/43"},{"n":44,"t":"第42章 第十二章 第一部分","u":"https://shenye.72tool.com/chapter/1440/44"},{"n":45,"t":"第12章 第2部分","u":"https://shenye.72tool.com/chapter/1440/45"},{"n":46,"t":"第12章 小丑学徒·其三","u":"https://shenye.72tool.com/chapter/1440/46"},{"n":47,"t":"第45章 第12章 第4部分","u":"https://shenye.72tool.com/chapter/1440/47"},{"n":48,"t":"第46章 第12章 第5部分","u":"https://shenye.72tool.com/chapter/1440/48"},{"n":49,"t":"第47章 第十三章 第一部分","u":"https://shenye.72tool.com/chapter/1440/49"},{"n":50,"t":"第48章 第13章 第2部分","u":"https://shenye.72tool.com/chapter/1440/50"},{"n":51,"t":"第49章 第13章 第3部分","u":"https://shenye.72tool.com/chapter/1440/51"},{"n":52,"t":"第50章 第13章 第4部分","u":"https://shenye.72tool.com/chapter/1440/52"},{"n":53,"t":"第13章 第5节","u":"https://shenye.72tool.com/chapter/1440/53"},{"n":54,"t":"第13章 第6节","u":"https://shenye.72tool.com/chapter/1440/54"},{"n":55,"t":"第53章 第14章 第1部分","u":"https://shenye.72tool.com/chapter/1440/55"},{"n":56,"t":"第14章 新步伐-2","u":"https://shenye.72tool.com/chapter/1440/56"},{"n":57,"t":"第14章 part3","u":"https://shenye.72tool.com/chapter/1440/57"},{"n":58,"t":"第15章 新的关系-1","u":"https://shenye.72tool.com/chapter/1440/58"},{"n":59,"t":"第57章 第15章第2部分","u":"https://shenye.72tool.com/chapter/1440/59"},{"n":60,"t":"第58章 第15章 第3部分","u":"https://shenye.72tool.com/chapter/1440/60"},{"n":61,"t":"第15章 第4部分","u":"https://shenye.72tool.com/chapter/1440/61"},{"n":62,"t":"第16章 小丑诞生-1","u":"https://shenye.72tool.com/chapter/1440/62"},{"n":63,"t":"第61章 第16章 第2部分","u":"https://shenye.72tool.com/chapter/1440/63"},{"n":64,"t":"第62章 第16章第3部分","u":"https://shenye.72tool.com/chapter/1440/64"},{"n":65,"t":"第63章 第16章 第4部分","u":"https://shenye.72tool.com/chapter/1440/65"},{"n":66,"t":"第16章 第5节","u":"https://shenye.72tool.com/chapter/1440/66"},{"n":67,"t":"第十六章 part6","u":"https://shenye.72tool.com/chapter/1440/67"},{"n":68,"t":"第66章 第17章 第1部分","u":"https://shenye.72tool.com/chapter/1440/68"},{"n":69,"t":"第67章 第17章 第2部分","u":"https://shenye.72tool.com/chapter/1440/69"},{"n":70,"t":"第68章 第17章 第3部分","u":"https://shenye.72tool.com/chapter/1440/70"},{"n":71,"t":"第17章 伪装-4【第三卷终】","u":"https://shenye.72tool.com/chapter/1440/71"},{"n":72,"t":"第18章 军团歼灭者（上）","u":"https://shenye.72tool.com/chapter/1440/72"},{"n":73,"t":"第71章 第18章 第2部分","u":"https://shenye.72tool.com/chapter/1440/73"},{"n":74,"t":"第18章第3节","u":"https://shenye.72tool.com/chapter/1440/74"},{"n":75,"t":"第18章 军团歼灭者·其四","u":"https://shenye.72tool.com/chapter/1440/75"},{"n":76,"t":"第74章 第18章 第5部分","u":"https://shenye.72tool.com/chapter/1440/76"},{"n":77,"t":"第19章 扫荡战-1","u":"https://shenye.72tool.com/chapter/1440/77"},{"n":78,"t":"第76章 第19章 第2部分","u":"https://shenye.72tool.com/chapter/1440/78"},{"n":79,"t":"第77章 第19章 第3部分","u":"https://shenye.72tool.com/chapter/1440/79"},{"n":80,"t":"第78章 第19章 第4部分","u":"https://shenye.72tool.com/chapter/1440/80"},{"n":81,"t":"第19章 part5","u":"https://shenye.72tool.com/chapter/1440/81"},{"n":82,"t":"第80章 第19章 第6部分","u":"https://shenye.72tool.com/chapter/1440/82"},{"n":83,"t":"第20章 树精之森 - 1","u":"https://shenye.72tool.com/chapter/1440/83"},{"n":84,"t":"第82章 第20章 第2部分","u":"https://shenye.72tool.com/chapter/1440/84"},{"n":85,"t":"第20章 树精之森-3","u":"https://shenye.72tool.com/chapter/1440/85"},{"n":86,"t":"第20章 德律阿德斯之森 - 4","u":"https://shenye.72tool.com/chapter/1440/86"},{"n":87,"t":"第85章 第20章 第5部分","u":"https://shenye.72tool.com/chapter/1440/87"},{"n":88,"t":"第20章 part6","u":"https://shenye.72tool.com/chapter/1440/88"},{"n":89,"t":"第87章 第20章第7部分","u":"https://shenye.72tool.com/chapter/1440/89"},{"n":90,"t":"第88章 第21章 第1部分","u":"https://shenye.72tool.com/chapter/1440/90"},{"n":91,"t":"第89章 第21章 第2部分","u":"https://shenye.72tool.com/chapter/1440/91"},{"n":92,"t":"第90章 第21章 第3部分","u":"https://shenye.72tool.com/chapter/1440/92"},{"n":93,"t":"第91章 第21章 第4部分","u":"https://shenye.72tool.com/chapter/1440/93"},{"n":94,"t":"第92章 第21章 第5部分","u":"https://shenye.72tool.com/chapter/1440/94"},{"n":95,"t":"第一卷以这般陈腐又做作的开场白起始，堪称梅洛妮亚亲笔撰写的精灵入门指南。通过阅读","u":"https://shenye.72tool.com/chapter/1440/95"},{"n":96,"t":"第四卷的内容比前三卷寒酸许多，却是记载着与精灵缔结契约方法的书。正是李真禹最想读","u":"https://shenye.72tool.com/chapter/1440/96"},{"n":97,"t":"第22章 军团始动-1","u":"https://shenye.72tool.com/chapter/1440/97"},{"n":98,"t":"第94章 第22章 第2部分","u":"https://shenye.72tool.com/chapter/1440/98"},{"n":99,"t":"第22章 军团诞生-3","u":"https://shenye.72tool.com/chapter/1440/99"},{"n":100,"t":"第23章 第1部分","u":"https://shenye.72tool.com/chapter/1440/100"},{"n":101,"t":"第23章 下半部分","u":"https://shenye.72tool.com/chapter/1440/101"},{"n":102,"t":"第23章 第3部分","u":"https://shenye.72tool.com/chapter/1440/102"},{"n":103,"t":"第99章 第23章第4部分","u":"https://shenye.72tool.com/chapter/1440/103"},{"n":104,"t":"第24章 第1部分","u":"https://shenye.72tool.com/chapter/1440/104"},{"n":105,"t":"第24章 下篇","u":"https://shenye.72tool.com/chapter/1440/105"},{"n":106,"t":"第24章 行动——兄弟，你怎么在那儿？-3","u":"https://shenye.72tool.com/chapter/1440/106"},{"n":107,"t":"第24章 第4节","u":"https://shenye.72tool.com/chapter/1440/107"},{"n":108,"t":"第24章 part5","u":"https://shenye.72tool.com/chapter/1440/108"},{"n":109,"t":"第24章 part6","u":"https://shenye.72tool.com/chapter/1440/109"},{"n":110,"t":"第24章 part7","u":"https://shenye.72tool.com/chapter/1440/110"},{"n":111,"t":"第25章 第1部分","u":"https://shenye.72tool.com/chapter/1440/111"},{"n":112,"t":"第108章 第25章 第2部分","u":"https://shenye.72tool.com/chapter/1440/112"},{"n":113,"t":"第25章 第3部分","u":"https://shenye.72tool.com/chapter/1440/113"},{"n":114,"t":"第25章 第4部分","u":"https://shenye.72tool.com/chapter/1440/114"},{"n":115,"t":"第25章 第5节","u":"https://shenye.72tool.com/chapter/1440/115"},{"n":116,"t":"第25章第6节","u":"https://shenye.72tool.com/chapter/1440/116"},{"n":117,"t":"第25章第7节","u":"https://shenye.72tool.com/chapter/1440/117"},{"n":118,"t":"第114章 第25章 第8部分","u":"https://shenye.72tool.com/chapter/1440/118"},{"n":119,"t":"第115章 第25章第9部分","u":"https://shenye.72tool.com/chapter/1440/119"},{"n":120,"t":"第116章 第26章 第1部分","u":"https://shenye.72tool.com/chapter/1440/120"},{"n":121,"t":"第117章 第26章 第2部分","u":"https://shenye.72tool.com/chapter/1440/121"},{"n":122,"t":"第118章 第26章 第3部分","u":"https://shenye.72tool.com/chapter/1440/122"},{"n":123,"t":"第26章 新元素-4","u":"https://shenye.72tool.com/chapter/1440/123"},{"n":124,"t":"第27章 上","u":"https://shenye.72tool.com/chapter/1440/124"},{"n":125,"t":"第27章 part2","u":"https://shenye.72tool.com/chapter/1440/125"},{"n":126,"t":"第122章 第27章 第3部分","u":"https://shenye.72tool.com/chapter/1440/126"},{"n":127,"t":"第123章 第27章第4部分","u":"https://shenye.72tool.com/chapter/1440/127"},{"n":128,"t":"第27章 新傀儡制造者 - 5","u":"https://shenye.72tool.com/chapter/1440/128"},{"n":129,"t":"第27章 part6","u":"https://shenye.72tool.com/chapter/1440/129"},{"n":130,"t":"第27章第7部分","u":"https://shenye.72tool.com/chapter/1440/130"},{"n":131,"t":"第27章 第8节","u":"https://shenye.72tool.com/chapter/1440/131"},{"n":132,"t":"第27章 第9节","u":"https://shenye.72tool.com/chapter/1440/132"},{"n":133,"t":"第129章 第28章 第1部分","u":"https://shenye.72tool.com/chapter/1440/133"},{"n":134,"t":"第28章 第二部分","u":"https://shenye.72tool.com/chapter/1440/134"},{"n":135,"t":"第131章 第28章 第3部分","u":"https://shenye.72tool.com/chapter/1440/135"},{"n":136,"t":"第28章 克拉提娅的试炼 - 4","u":"https://shenye.72tool.com/chapter/1440/136"},{"n":137,"t":"第28章 第5部分","u":"https://shenye.72tool.com/chapter/1440/137"},{"n":138,"t":"第28章第6部分","u":"https://shenye.72tool.com/chapter/1440/138"},{"n":139,"t":"第135章 第28章 第7部分","u":"https://shenye.72tool.com/chapter/1440/139"},{"n":140,"t":"第28章 第8节","u":"https://shenye.72tool.com/chapter/1440/140"},{"n":141,"t":"第28章 克拉提娅的试炼 - 9","u":"https://shenye.72tool.com/chapter/1440/141"},{"n":142,"t":"第138章 第28章第10部分","u":"https://shenye.72tool.com/chapter/1440/142"},{"n":143,"t":"第139章 第29章 第1部分","u":"https://shenye.72tool.com/chapter/1440/143"},{"n":144,"t":"第140章 第29章 第2部分","u":"https://shenye.72tool.com/chapter/1440/144"},{"n":145,"t":"第29章 第3节","u":"https://shenye.72tool.com/chapter/1440/145"},{"n":146,"t":"第142章 第29章第4部分","u":"https://shenye.72tool.com/chapter/1440/146"},{"n":147,"t":"第143章 第30章 第1部分","u":"https://shenye.72tool.com/chapter/1440/147"},{"n":148,"t":"第144章 第30章 第2部分","u":"https://shenye.72tool.com/chapter/1440/148"},{"n":149,"t":"第145章 第30章 第3部分","u":"https://shenye.72tool.com/chapter/1440/149"},{"n":150,"t":"第146章 第30章第4部分","u":"https://shenye.72tool.com/chapter/1440/150"},{"n":151,"t":"第30章 第5部分","u":"https://shenye.72tool.com/chapter/1440/151"},{"n":152,"t":"第148章 第30章第6部分","u":"https://shenye.72tool.com/chapter/1440/152"},{"n":153,"t":"第149章 第30章第7部分","u":"https://shenye.72tool.com/chapter/1440/153"},{"n":154,"t":"第31章 巨人领域-1","u":"https://shenye.72tool.com/chapter/1440/154"},{"n":155,"t":"第31章 巨人领域-2","u":"https://shenye.72tool.com/chapter/1440/155"},{"n":156,"t":"第31章 巨人领地-3","u":"https://shenye.72tool.com/chapter/1440/156"},{"n":157,"t":"第153章 第31章第4部分","u":"https://shenye.72tool.com/chapter/1440/157"},{"n":158,"t":"第31章 巨人领地-5","u":"https://shenye.72tool.com/chapter/1440/158"},{"n":159,"t":"第31章 巨人领地-6","u":"https://shenye.72tool.com/chapter/1440/159"},{"n":160,"t":"第156章 第31章第7部分","u":"https://shenye.72tool.com/chapter/1440/160"},{"n":161,"t":"第32章 泰坦的骄傲 - 1","u":"https://shenye.72tool.com/chapter/1440/161"},{"n":162,"t":"第158章 第32章 第2部分","u":"https://shenye.72tool.com/chapter/1440/162"},{"n":163,"t":"第159章 第32章 第3部分","u":"https://shenye.72tool.com/chapter/1440/163"},{"n":164,"t":"第32章 第4节","u":"https://shenye.72tool.com/chapter/1440/164"},{"n":165,"t":"第161章 第32章 第5部分","u":"https://shenye.72tool.com/chapter/1440/165"},{"n":166,"t":"第33章 泰坦-1","u":"https://shenye.72tool.com/chapter/1440/166"},{"n":167,"t":"第163章 第33章 第2部分","u":"https://shenye.72tool.com/chapter/1440/167"},{"n":168,"t":"第164章 第33章 第3部分","u":"https://shenye.72tool.com/chapter/1440/168"},{"n":169,"t":"第33章 第4节","u":"https://shenye.72tool.com/chapter/1440/169"},{"n":170,"t":"第166章 第33章 第5部分","u":"https://shenye.72tool.com/chapter/1440/170"},{"n":171,"t":"第33章第6节","u":"https://shenye.72tool.com/chapter/1440/171"},{"n":172,"t":"第168章 第33章第7部分","u":"https://shenye.72tool.com/chapter/1440/172"},{"n":173,"t":"第34章 逆天将军-1","u":"https://shenye.72tool.com/chapter/1440/173"},{"n":174,"t":"第170章 第34章 第2部分","u":"https://shenye.72tool.com/chapter/1440/174"},{"n":175,"t":"第34章 逆天将军-3","u":"https://shenye.72tool.com/chapter/1440/175"},{"n":176,"t":"第34章 逆天将军-4","u":"https://shenye.72tool.com/chapter/1440/176"},{"n":177,"t":"第34章 逆天将军 - 5","u":"https://shenye.72tool.com/chapter/1440/177"},{"n":178,"t":"第174章 第34章第6部分","u":"https://shenye.72tool.com/chapter/1440/178"},{"n":179,"t":"第175章 第34章第7部分","u":"https://shenye.72tool.com/chapter/1440/179"},{"n":180,"t":"第35章 死亡呼唤-1","u":"https://shenye.72tool.com/chapter/1440/180"},{"n":181,"t":"第177章 第35章 第2部分","u":"https://shenye.72tool.com/chapter/1440/181"},{"n":182,"t":"第178章 第35章 第3部分","u":"https://shenye.72tool.com/chapter/1440/182"},{"n":183,"t":"第179章 第35章第4部分","u":"https://shenye.72tool.com/chapter/1440/183"},{"n":184,"t":"第180章 第35章 第5部分","u":"https://shenye.72tool.com/chapter/1440/184"},{"n":185,"t":"第181章 第35章 第6部分","u":"https://shenye.72tool.com/chapter/1440/185"},{"n":186,"t":"第35章 第7节","u":"https://shenye.72tool.com/chapter/1440/186"},{"n":187,"t":"第35章 死亡呼唤-8","u":"https://shenye.72tool.com/chapter/1440/187"},{"n":188,"t":"第184章 第35章第9部分","u":"https://shenye.72tool.com/chapter/1440/188"},{"n":189,"t":"第185章 第36章 第1部分","u":"https://shenye.72tool.com/chapter/1440/189"},{"n":190,"t":"第36章 战斗的余韵-2","u":"https://shenye.72tool.com/chapter/1440/190"},{"n":191,"t":"第187章 第36章 第3部分","u":"https://shenye.72tool.com/chapter/1440/191"},{"n":192,"t":"第36章 战场余烬-4","u":"https://shenye.72tool.com/chapter/1440/192"},{"n":193,"t":"第36章 残局-5","u":"https://shenye.72tool.com/chapter/1440/193"},{"n":194,"t":"第190章 第36章第6部分","u":"https://shenye.72tool.com/chapter/1440/194"},{"n":195,"t":"第37章 天国之钥·其一","u":"https://shenye.72tool.com/chapter/1440/195"},{"n":196,"t":"第192章 第37章 第2部分","u":"https://shenye.72tool.com/chapter/1440/196"},{"n":197,"t":"第193章 第37章 第3部分","u":"https://shenye.72tool.com/chapter/1440/197"},{"n":198,"t":"第194章 第37章第4部分","u":"https://shenye.72tool.com/chapter/1440/198"},{"n":199,"t":"第38章 第1部分","u":"https://shenye.72tool.com/chapter/1440/199"},{"n":200,"t":"第38章 商人与冒险者·其二","u":"https://shenye.72tool.com/chapter/1440/200"},{"n":201,"t":"第197章 第38章 第3部分","u":"https://shenye.72tool.com/chapter/1440/201"},{"n":202,"t":"第38章 商人与冒险者 - 4","u":"https://shenye.72tool.com/chapter/1440/202"},{"n":203,"t":"第199章 第38章第5部分","u":"https://shenye.72tool.com/chapter/1440/203"},{"n":204,"t":"第39章 新伙伴 - 上","u":"https://shenye.72tool.com/chapter/1440/204"},{"n":205,"t":"第201章 第39章 第2部分","u":"https://shenye.72tool.com/chapter/1440/205"},{"n":206,"t":"第202章 第39章 第3部分","u":"https://shenye.72tool.com/chapter/1440/206"},{"n":207,"t":"第203章 第39章第4部分","u":"https://shenye.72tool.com/chapter/1440/207"},{"n":208,"t":"第39章 新成员 - 5","u":"https://shenye.72tool.com/chapter/1440/208"},{"n":209,"t":"第205章 第39章 第6部分","u":"https://shenye.72tool.com/chapter/1440/209"},{"n":210,"t":"第206章 第39章 第7部分","u":"https://shenye.72tool.com/chapter/1440/210"},{"n":211,"t":"第39章 第8节","u":"https://shenye.72tool.com/chapter/1440/211"},{"n":212,"t":"第208章 第40章 第1部分","u":"https://shenye.72tool.com/chapter/1440/212"},{"n":213,"t":"第40章 伪英雄传说-2","u":"https://shenye.72tool.com/chapter/1440/213"},{"n":214,"t":"第210章 第40章 第3部分","u":"https://shenye.72tool.com/chapter/1440/214"},{"n":215,"t":"第211章 第40章 第4部分","u":"https://shenye.72tool.com/chapter/1440/215"},{"n":216,"t":"第212章 第40章 第5部分","u":"https://shenye.72tool.com/chapter/1440/216"},{"n":217,"t":"第213章 第40章 第6部分","u":"https://shenye.72tool.com/chapter/1440/217"},{"n":218,"t":"第40章 伪英雄传说·其七","u":"https://shenye.72tool.com/chapter/1440/218"},{"n":219,"t":"第215章 第40章第8部分","u":"https://shenye.72tool.com/chapter/1440/219"},{"n":220,"t":"第216章 第41章 第1部分","u":"https://shenye.72tool.com/chapter/1440/220"},{"n":221,"t":"第217章 第41章 第2部分","u":"https://shenye.72tool.com/chapter/1440/221"},{"n":222,"t":"第41章 太阳神再临-3","u":"https://shenye.72tool.com/chapter/1440/222"},{"n":223,"t":"第219章 第41章 第4部分","u":"https://shenye.72tool.com/chapter/1440/223"},{"n":224,"t":"第41章 太阳神再临-5","u":"https://shenye.72tool.com/chapter/1440/224"},{"n":225,"t":"第41章 太阳神再临-6","u":"https://shenye.72tool.com/chapter/1440/225"},{"n":226,"t":"第41章 太阳神再临 - 7","u":"https://shenye.72tool.com/chapter/1440/226"},{"n":227,"t":"第223章 第41章 第8部分","u":"https://shenye.72tool.com/chapter/1440/227"},{"n":228,"t":"第42章 太阳神的勇者 - 上","u":"https://shenye.72tool.com/chapter/1440/228"},{"n":229,"t":"第225章 第42章 第2部分","u":"https://shenye.72tool.com/chapter/1440/229"},{"n":230,"t":"第42章 part3","u":"https://shenye.72tool.com/chapter/1440/230"},{"n":231,"t":"第227章 第42章 第4部分","u":"https://shenye.72tool.com/chapter/1440/231"},{"n":232,"t":"第228章 第42章第5部分","u":"https://shenye.72tool.com/chapter/1440/232"},{"n":233,"t":"第229章 第42章 第6部分","u":"https://shenye.72tool.com/chapter/1440/233"},{"n":234,"t":"第230章 第42章 第7部分","u":"https://shenye.72tool.com/chapter/1440/234"},{"n":235,"t":"第43章 归来-1","u":"https://shenye.72tool.com/chapter/1440/235"},{"n":236,"t":"第232章 第43章 第2部分","u":"https://shenye.72tool.com/chapter/1440/236"},{"n":237,"t":"第233章 第43章 第3部分","u":"https://shenye.72tool.com/chapter/1440/237"},{"n":238,"t":"第43章 回归-4","u":"https://shenye.72tool.com/chapter/1440/238"},{"n":239,"t":"第235章 第43章第5部分","u":"https://shenye.72tool.com/chapter/1440/239"},{"n":240,"t":"第43章 回归-6","u":"https://shenye.72tool.com/chapter/1440/240"},{"n":241,"t":"第44章 潜入贝兰 - 其一","u":"https://shenye.72tool.com/chapter/1440/241"},{"n":242,"t":"第238章 第44章 第2部分","u":"https://shenye.72tool.com/chapter/1440/242"},{"n":243,"t":"第239章 第44章 第3部分","u":"https://shenye.72tool.com/chapter/1440/243"},{"n":244,"t":"第240章 第44章第4部分","u":"https://shenye.72tool.com/chapter/1440/244"},{"n":245,"t":"第241章 第44章 第5部分","u":"https://shenye.72tool.com/chapter/1440/245"},{"n":246,"t":"第44章 潜入拜兰 - 6","u":"https://shenye.72tool.com/chapter/1440/246"},{"n":247,"t":"第44章第7节","u":"https://shenye.72tool.com/chapter/1440/247"},{"n":248,"t":"第244章 第45章 第1部分","u":"https://shenye.72tool.com/chapter/1440/248"},{"n":249,"t":"第245章 第45章 第2部分","u":"https://shenye.72tool.com/chapter/1440/249"},{"n":250,"t":"第246章 第45章 第3部分","u":"https://shenye.72tool.com/chapter/1440/250"},{"n":251,"t":"第247章 第45章 第4部分","u":"https://shenye.72tool.com/chapter/1440/251"},{"n":252,"t":"第248章 第45章 第5部分","u":"https://shenye.72tool.com/chapter/1440/252"},{"n":253,"t":"第249章 第46章 第1部分","u":"https://shenye.72tool.com/chapter/1440/253"},{"n":254,"t":"第46章 死亡同行者·下","u":"https://shenye.72tool.com/chapter/1440/254"},{"n":255,"t":"第251章 第46章 第3部分","u":"https://shenye.72tool.com/chapter/1440/255"},{"n":256,"t":"第46章 part4","u":"https://shenye.72tool.com/chapter/1440/256"},{"n":257,"t":"第253章 第46章 第5部分","u":"https://shenye.72tool.com/chapter/1440/257"},{"n":258,"t":"第47章 我们有了新同伴！-1","u":"https://shenye.72tool.com/chapter/1440/258"},{"n":259,"t":"第47章 我们有了新同事！-2","u":"https://shenye.72tool.com/chapter/1440/259"},{"n":260,"t":"第47章 我们有了新同事！-3","u":"https://shenye.72tool.com/chapter/1440/260"},{"n":261,"t":"第47章 我们有了新同伴！-4","u":"https://shenye.72tool.com/chapter/1440/261"},{"n":262,"t":"第258章 第47章 第5部分","u":"https://shenye.72tool.com/chapter/1440/262"},{"n":263,"t":"第259章 第47章第6部分","u":"https://shenye.72tool.com/chapter/1440/263"},{"n":264,"t":"第260章 第48章 第1部分","u":"https://shenye.72tool.com/chapter/1440/264"},{"n":265,"t":"第261章 第48章 第2部分","u":"https://shenye.72tool.com/chapter/1440/265"},{"n":266,"t":"第262章 第48章 第3部分","u":"https://shenye.72tool.com/chapter/1440/266"},{"n":267,"t":"第263章 第48章 第4部分","u":"https://shenye.72tool.com/chapter/1440/267"},{"n":268,"t":"第264章 第48章 第5部分","u":"https://shenye.72tool.com/chapter/1440/268"},{"n":269,"t":"第265章 第48章 第6部分","u":"https://shenye.72tool.com/chapter/1440/269"},{"n":270,"t":"第48章 第7节","u":"https://shenye.72tool.com/chapter/1440/270"},{"n":271,"t":"第49章 舞台布置 - 1","u":"https://shenye.72tool.com/chapter/1440/271"},{"n":272,"t":"第268章 第49章 第2部分","u":"https://shenye.72tool.com/chapter/1440/272"},{"n":273,"t":"第49章 第三部分","u":"https://shenye.72tool.com/chapter/1440/273"},{"n":274,"t":"第49章 舞台布置·四","u":"https://shenye.72tool.com/chapter/1440/274"},{"n":275,"t":"第271章 第49章 第5部分","u":"https://shenye.72tool.com/chapter/1440/275"},{"n":276,"t":"第272章 第50章 第一部分","u":"https://shenye.72tool.com/chapter/1440/276"},{"n":277,"t":"第273章 第50章 第2部分","u":"https://shenye.72tool.com/chapter/1440/277"},{"n":278,"t":"第50章 西格尔德讨伐战 - 3","u":"https://shenye.72tool.com/chapter/1440/278"},{"n":279,"t":"第275章 第50章 第4部分","u":"https://shenye.72tool.com/chapter/1440/279"},{"n":280,"t":"第276章 第50章 第5部分","u":"https://shenye.72tool.com/chapter/1440/280"},{"n":281,"t":"第277章 第51章 第1部分","u":"https://shenye.72tool.com/chapter/1440/281"},{"n":282,"t":"第51章 地下太阳·其二","u":"https://shenye.72tool.com/chapter/1440/282"},{"n":283,"t":"第279章 第51章 第3部分","u":"https://shenye.72tool.com/chapter/1440/283"},{"n":284,"t":"第280章 第51章 第4部分","u":"https://shenye.72tool.com/chapter/1440/284"},{"n":285,"t":"第281章 第51章 第5部分","u":"https://shenye.72tool.com/chapter/1440/285"},{"n":286,"t":"第282章 第51章第6部分","u":"https://shenye.72tool.com/chapter/1440/286"},{"n":287,"t":"第52章 战争剧本（上）","u":"https://shenye.72tool.com/chapter/1440/287"},{"n":288,"t":"第284章 第52章 第2部分","u":"https://shenye.72tool.com/chapter/1440/288"},{"n":289,"t":"第52章 战争剧本-3","u":"https://shenye.72tool.com/chapter/1440/289"},{"n":290,"t":"第286章 第52章第4部分","u":"https://shenye.72tool.com/chapter/1440/290"},{"n":291,"t":"第52章 战争剧本·5","u":"https://shenye.72tool.com/chapter/1440/291"},{"n":292,"t":"第52章 战争剧本·六","u":"https://shenye.72tool.com/chapter/1440/292"},{"n":293,"t":"第289章 第52章第7部分","u":"https://shenye.72tool.com/chapter/1440/293"},{"n":294,"t":"第290章 第52章 第8部分","u":"https://shenye.72tool.com/chapter/1440/294"},{"n":295,"t":"第53章 最终阶段-1","u":"https://shenye.72tool.com/chapter/1440/295"},{"n":296,"t":"第292章 第53章 第2部分","u":"https://shenye.72tool.com/chapter/1440/296"},{"n":297,"t":"第53章 最终阶段-3","u":"https://shenye.72tool.com/chapter/1440/297"},{"n":298,"t":"第294章 第53章第4部分","u":"https://shenye.72tool.com/chapter/1440/298"},{"n":299,"t":"第53章 最终阶段 - 5","u":"https://shenye.72tool.com/chapter/1440/299"},{"n":300,"t":"第296章 第53章 第6部分","u":"https://shenye.72tool.com/chapter/1440/300"},{"n":301,"t":"第53章 最终阶段 - 7","u":"https://shenye.72tool.com/chapter/1440/301"},{"n":302,"t":"第53章 最终阶段 - 8","u":"https://shenye.72tool.com/chapter/1440/302"},{"n":303,"t":"第53章 最终阶段 - 9","u":"https://shenye.72tool.com/chapter/1440/303"},{"n":304,"t":"第53章 最终阶段 - 10","u":"https://shenye.72tool.com/chapter/1440/304"},{"n":305,"t":"第301章 301：尾声（终）","u":"https://shenye.72tool.com/chapter/1440/305"},{"n":306,"t":"后记","u":"https://shenye.72tool.com/chapter/1440/306"}];
+  var asc=true,prog=0;
+  try{prog=parseInt(localStorage.getItem('ebook_progress_'+id)||'0',10)||0}catch(e){}
+  function render(filter){
+    var grid=$('chGrid');if(!grid)return;
+    var list=chapters.slice();
+    if(filter){var q=filter.trim().toLowerCase();list=list.filter(function(c){return ('第'+c.n+'段').indexOf(filter)>-1||String(c.n)===filter||(c.t||'').toLowerCase().indexOf(q)>-1})}
+    if(!asc)list=list.slice().reverse();
+    grid.innerHTML=list.map(function(c){
+      var cls='ch',tag='';var read=false;
+      try{read=parseInt(localStorage.getItem('ebook_progress_'+id)||'0',10)>c.n}catch(e){}
+      if(read){cls+=' read';tag='<span style="font-size:11px;opacity:.6">✓</span>'}
+      if(prog===c.n){cls+=' progress';tag='<span class="now">读到这</span>'}
+      var title=c.t||('第 '+c.n+' 段');
+      var inner='<span class="no">'+c.n+'.</span><span class="t">'+title+'</span>'+tag;
+      if(c.u){return '<a class="'+cls+'" href="'+c.u+'">'+inner+'</a>'}
+      return '<span class="'+cls+'">'+inner+'</span>';
+    }).join('')||'<div style="color:var(--muted);padding:20px">没有匹配的章节</div>';
+  }
+  render('');
+  var s=$('chSearch');if(s)s.addEventListener('input',function(){render(s.value)});
+  var b=$('chSort');if(b)b.addEventListener('click',function(){asc=!asc;b.textContent=(asc?'正序':'倒序')+' ⇅';render(s?s.value:'')});
+  // 收藏（与首页共用 ebook_favs）
+  function getFavs(){try{return new Set(JSON.parse(localStorage.getItem('ebook_favs')||'[]').map(String))}catch(e){return new Set()}}
+  function setFavs(set){try{localStorage.setItem('ebook_favs',JSON.stringify([...set]))}catch(e){}}
+  var favBtn=$('favBtn'),favs=getFavs();
+  function drawFav(){var on=favs.has(String(id));favBtn.classList.toggle('on',on);favBtn.textContent=on?'✓ 已在书架':'♥ 加入书架'}
+  drawFav();
+  favBtn.addEventListener('click',function(){if(favs.has(String(id)))favs.delete(String(id));else favs.add(String(id));setFavs(favs);drawFav()});
+  // 评分（与首页共用 ebook_rating_ID）
+  var stars=$('stars'),my=0;
+  try{my=parseInt(localStorage.getItem('ebook_rating_'+id)||'0',10)||0}catch(e){}
+  function drawStars(){var h='';for(var i=1;i<=5;i++)h+=(i<=my?'★':'<span class="dim">★</span>');stars.innerHTML=h}
+  drawStars();
+  stars.addEventListener('click',function(e){var r=stars.getBoundingClientRect();var x=e.clientX-r.left;my=Math.max(1,Math.min(5,Math.round(x/(r.width/5))));try{localStorage.setItem('ebook_rating_'+id,String(my))}catch(err){}drawStars()});
+  // 背景三档
+  try{var bg=localStorage.getItem('sy_detail_bg')||'soft';document.body.setAttribute('data-bg',bg)}catch(e){}
+  document.querySelectorAll('#bgToggle button').forEach(function(x){x.onclick=function(){document.querySelectorAll('#bgToggle button').forEach(function(y){y.classList.remove('on')});x.classList.add('on');document.body.setAttribute('data-bg',x.getAttribute('data-bg'));try{localStorage.setItem('sy_detail_bg',x.getAttribute('data-bg'))}catch(e){}}});
+})();
+</script>
 <script src="/agegate.js" defer></script>
-<!-- 广告：Adsterra（解析期写入，必须同步加载，勿加 defer/async） -->
+<script src="/ads.js" defer></script>
 <script src="/adboot.js"></script>
 <script src="/adfoot.js"></script>
 </body>

@@ -1,9 +1,11 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" class="dark">
 <head>
 <meta name="juicyads-site-verification" content="a57a2d3763d0bc82cc042c5cd227057a" />
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!-- 本页自带完整样式，跳过全局 theme.css / mobile-adapt.css 注入（避免背景与布局冲突） -->
+<meta name="sy-skip" content="theme" data-sy-theme="1" data-sy-mobile="1" />
 <title>风尘劫（改）-想念 - 佚名 - 在线阅读 | 深夜文库</title>
 <meta name="description" content="风尘劫（改）-想念，作者佚名，都市激情类TXT电子书。提供在线阅读、章节目录与正文预览。" />
 <meta name="keywords" content="风尘劫（改）-想念,佚名,都市激情,在线阅读,小说,TXT" />
@@ -23,75 +25,274 @@
 <meta name="twitter:description" content="风尘劫（改）-想念，作者佚名，都市激情类TXT电子书。提供在线阅读、章节目录与正文预览。" />
 <meta name="twitter:image" content="https://pub-0286f9f1305243479f676d853bc3c827.r2.dev/cover/1444.jpg" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Book","name":"风尘劫（改）-想念","author":{"@type":"Person","name":"佚名"},"genre":"都市激情","bookFormat":"EBook","inLanguage":"zh-CN","url":"https://shenye.72tool.com/book/1444","description":"风尘劫（改）-想念，作者佚名，都市激情类TXT电子书。提供在线阅读、章节目录与正文预览。","numberOfPages":11}</script>
-<script src="/ads.js" defer></script>
+<script src="/analytics.js" defer></script>
 <style>
-  :root{ --bg:#0d0d0d; --card:#161616; --fg:#e5e5e5; --muted:#9a9a9a; --orange:#ff9500; --line:#262626; }
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8}
-  a{color:var(--orange);text-decoration:none}
-  a:hover{text-decoration:underline}
-  .wrap{max-width:820px;margin:0 auto;padding:24px 18px 60px}
-  .crumb{font-size:13px;color:var(--muted);margin-bottom:18px}
-  h1{font-size:26px;margin:0 0 6px}
-  .sub{color:var(--muted);font-size:14px;margin-bottom:18px}
-  .badge{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:2px 10px;font-size:12px;margin-right:8px;color:#cfcfcf}
-  .btn{display:inline-block;background:var(--orange);color:#111;font-weight:600;padding:12px 26px;border-radius:10px;margin:18px 0;font-size:15px}
-  .block{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:18px 0}
-  .sec-title{font-size:17px;margin:0 0 12px;color:#fff;border-left:3px solid var(--orange);padding-left:10px}
-  .meta-row{font-size:14px;color:var(--muted);margin:4px 0}
-  .meta-row b{color:#ddd;font-weight:600}
-  .intro{font-size:15px;color:#cfcfcf;margin-top:6px}
-  .ch-list{list-style:none;padding:0;margin:0;columns:2;column-gap:24px}
-  .ch-list li{font-size:14px;color:#cfcfcf;padding:3px 0;break-inside:avoid}
-  .ch-no{color:var(--orange);margin-right:4px}
-  .ch-count{font-size:13px;color:var(--muted);margin-top:10px}
-  .preview-text{font-size:15px;color:#d8d8d8;text-indent:2em;white-space:pre-wrap}
-  .rel-list{list-style:none;padding:0;margin:0}
-  .rel-list li{padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
-  .rel-meta{color:var(--muted);font-size:12px}
-  .foot{margin-top:30px;font-size:13px;color:var(--muted);text-align:center}
-  @media(max-width:600px){ .ch-list{columns:1} }
+:root{--bg:#08070f;--bg2:#0d0b1a;--surface:rgba(20,17,38,.72);--surface-2:rgba(28,24,50,.82);--surface-solid:#141124;--line:rgba(148,120,255,.18);--line-hi:rgba(148,120,255,.45);--text:#ece9ff;--text-2:#bfb9e0;--muted:#8b85ad;--orange:#ff9500;--orange-2:#ffb84d;--violet:#a78bfa;--cyan:#22d3ee;--pink:#f472b6;--green:#34d399;--glow:0 0 22px rgba(167,139,250,.20);--radius:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);min-height:100vh;line-height:1.5;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-3;background:radial-gradient(1px 1px at 12% 18%,rgba(255,255,255,.55),transparent),radial-gradient(1px 1px at 34% 72%,rgba(199,210,254,.45),transparent),radial-gradient(1.5px 1.5px at 58% 32%,rgba(34,211,238,.5),transparent),radial-gradient(ellipse 78% 52% at 8% -8%,rgba(107,52,205,.30),transparent 62%),radial-gradient(ellipse 68% 48% at 92% 2%,rgba(14,116,164,.20),transparent 58%),linear-gradient(180deg,#08070f,#0d0b1a 55%,#08070f)}
+body::after{content:"";position:fixed;top:0;left:0;right:0;height:2px;z-index:120;pointer-events:none;background:linear-gradient(90deg,transparent,rgba(167,139,250,.85),rgba(34,211,238,.85),rgba(240,171,252,.85),transparent);box-shadow:0 0 14px rgba(167,139,250,.55)}
+#bgCharacter{position:fixed;inset:0 0 0 auto;width:62%;z-index:-2;pointer-events:none;background-image:url('/bg-character.jpg');background-repeat:no-repeat;background-position:right top;background-size:cover;opacity:.16;transition:opacity .35s ease,width .35s ease;-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.25) 38%,rgba(0,0,0,.75) 100%);mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.25) 38%,rgba(0,0,0,.75) 100%)}
+body[data-bg="off"] #bgCharacter{opacity:0}
+body[data-bg="full"] #bgCharacter{width:100%;opacity:.5;-webkit-mask-image:none;mask-image:none}
+a{color:var(--violet);text-decoration:none}
+button,input{font-family:inherit}
+button{cursor:pointer;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:80;background:linear-gradient(90deg,rgba(9,7,20,.94),rgba(19,14,40,.92));border-bottom:1px solid var(--line);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 8px 30px rgba(0,0,0,.45),inset 0 -1px 0 rgba(167,139,250,.12)}
+.head-row{height:64px;display:flex;align-items:center;gap:18px}
+.logo{display:flex;align-items:center;gap:8px;flex-shrink:0;font-size:19px;font-weight:800;letter-spacing:.5px;color:var(--orange);text-shadow:0 0 16px rgba(255,149,0,.35);white-space:nowrap}
+.logo .moon{font-size:22px}
+.search{flex:1;max-width:620px;margin:0 auto;position:relative;display:flex;align-items:center;background:rgba(7,6,16,.85);border:1px solid var(--line);border-radius:12px;transition:border-color .2s,box-shadow .2s}
+.search:focus-within{border-color:var(--line-hi);box-shadow:0 0 0 3px rgba(167,139,250,.12)}
+.search input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:var(--text);padding:11px 14px;font-size:14px}
+.search input::placeholder{color:#6f6a8c}
+.search button{margin:4px;width:38px;height:36px;border:0;border-radius:9px;background:linear-gradient(135deg,var(--orange),var(--orange-2));color:#1a1206;font-size:16px;font-weight:700}
+.head-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.hbtn{display:flex;align-items:center;gap:6px;height:38px;padding:0 13px;background:rgba(148,120,255,.08);border:1px solid var(--line);border-radius:10px;color:var(--text-2);font-size:13px;font-weight:600;transition:.2s;white-space:nowrap}
+.hbtn:hover{background:rgba(148,120,255,.16);border-color:var(--line-hi);color:var(--text)}
+.hbtn.primary{background:linear-gradient(135deg,rgba(255,149,0,.18),rgba(255,149,0,.08));border-color:rgba(255,149,0,.35);color:var(--orange-2)}
+.nav-row{display:flex;flex-direction:column;border-top:1px solid rgba(148,120,255,.08);padding-top:3px}
+.cat-row{display:flex;align-items:center;gap:10px;padding:5px 0 8px;border-bottom:1px solid rgba(148,120,255,.12)}
+.cat-strip{flex:1;display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;padding:3px 0;-webkit-mask-image:linear-gradient(90deg,#000 94%,transparent);mask-image:linear-gradient(90deg,#000 94%,transparent)}
+.cat-strip::-webkit-scrollbar{display:none}
+.chip{padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(148,120,255,.05);color:var(--text-2);font-size:12.5px;white-space:nowrap;transition:.2s}
+.chip.on{background:linear-gradient(135deg,rgba(167,139,250,.28),rgba(34,211,238,.16));border-color:var(--line-hi);color:#fff}
+.chan-row{display:flex;align-items:center;height:44px;gap:4px}
+.channels{display:flex;gap:8px}
+.chan{padding:7px 20px;border:0;border-radius:9px;background:transparent;color:var(--muted);font-size:15px;font-weight:700;position:relative}
+.chan.on{color:var(--orange-2);background:rgba(255,149,0,.10)}
+.chan.on::after{content:"";position:absolute;left:20px;right:20px;bottom:-2px;height:2px;border-radius:2px;background:var(--orange);box-shadow:0 0 10px var(--orange)}
+main{padding:24px 0 60px}
+.crumb{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted);margin-bottom:20px;flex-wrap:wrap}
+.crumb a{color:var(--muted)}
+.crumb a:hover{color:var(--cyan)}
+.crumb .sep{opacity:.5}
+.book-hero{display:grid;grid-template-columns:200px 1fr;gap:30px;padding:28px;border-radius:20px;background:var(--surface);border:1px solid var(--line);backdrop-filter:blur(16px);box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 18px 44px rgba(0,0,0,.45);margin-bottom:24px}
+@media(max-width:760px){.book-hero{grid-template-columns:1fr;gap:18px;padding:20px}}
+.cover{position:relative;aspect-ratio:3/4;border-radius:14px;overflow:hidden;background:linear-gradient(155deg,#2b1b4d 0%,#1a2a4d 45%,#3d1f3a 100%);border:1px solid var(--line-hi);box-shadow:0 12px 30px rgba(0,0,0,.5),var(--glow);display:flex;flex-direction:column;justify-content:flex-end;padding:18px}
+.cover::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,rgba(167,139,250,.35),transparent 55%),radial-gradient(circle at 80% 80%,rgba(34,211,238,.22),transparent 55%)}
+.cover .ct{position:relative;font-size:17px;font-weight:900;line-height:1.35;letter-spacing:.5px;text-shadow:0 2px 12px rgba(0,0,0,.7);display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.cover .cb{position:relative;font-size:11px;color:var(--text-2);margin-top:8px;opacity:.85}
+.cover .crown{position:absolute;top:14px;left:14px;font-size:11px;font-weight:800;color:var(--orange-2);padding:3px 8px;border-radius:6px;background:rgba(255,149,0,.15);border:1px solid rgba(255,149,0,.35)}
+.info h1{font-size:28px;font-weight:900;line-height:1.3;margin-bottom:12px;letter-spacing:.3px}
+.labels{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:18px}
+.lb{font-size:11px;font-weight:800;color:#fff;padding:3px 9px;border-radius:6px;letter-spacing:.3px}
+.lb.txt{background:linear-gradient(135deg,#0284c7,#0369a1)}
+.lb.cat{background:rgba(167,139,250,.16);color:var(--text-2);border:1px solid var(--line)}
+.lb.free{background:linear-gradient(135deg,#10b981,#059669)}
+.lb.done{background:rgba(148,120,255,.2);color:var(--text-2);border:1px solid var(--line)}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 20px;margin-bottom:18px}
+@media(max-width:520px){.facts{grid-template-columns:1fr}}
+.fact{font-size:13px;color:var(--muted);display:flex;align-items:center;gap:6px}
+.fact b{color:var(--text-2);font-weight:600}
+.fact .orange{color:var(--orange-2)}
+.intro{padding:14px 16px;margin-bottom:20px;border-radius:12px;background:rgba(7,6,16,.5);border:1px solid var(--line);font-size:13.5px;color:var(--text-2);line-height:1.85}
+.intro .ilabel{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:800;color:var(--cyan);margin-bottom:6px}
+.intro .ilabel::before{content:"✦"}
+.intro .auto{color:var(--muted);font-size:11px;margin-left:8px}
+.cta-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.btn-read{display:inline-flex;align-items:center;gap:10px;padding:13px 30px;border:0;border-radius:12px;font-size:15px;font-weight:800;color:#1a1206;background:linear-gradient(135deg,var(--orange),var(--orange-2));box-shadow:0 8px 24px rgba(255,149,0,.28);transition:.2s}
+.btn-read:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(255,149,0,.4)}
+.btn-fav{display:inline-flex;align-items:center;gap:7px;padding:12px 18px;border-radius:12px;background:rgba(148,120,255,.08);border:1px solid var(--line);color:var(--text-2);font-size:13.5px;font-weight:700;transition:.2s}
+.btn-fav:hover{border-color:var(--line-hi);color:var(--text)}
+.btn-fav.on{color:#fff;background:linear-gradient(135deg,#f43f5e,#e11d48);border-color:transparent}
+.rating{display:flex;align-items:center;gap:6px;margin-left:auto;font-size:12px;color:var(--muted)}
+.rating .stars{color:#fbbf24;font-size:16px;letter-spacing:2px;cursor:pointer}
+.rating .stars span.dim{color:#3f3a56}
+.ad-slot{margin:16px 0;text-align:center;min-height:1px}
+.catalog{border-radius:18px;background:var(--surface);border:1px solid var(--line);backdrop-filter:blur(14px);box-shadow:inset 0 1px 0 rgba(255,255,255,.04),0 14px 36px rgba(0,0,0,.4);padding:24px;margin-bottom:24px}
+.cat-head{display:flex;align-items:center;gap:12px;margin-bottom:20px;flex-wrap:wrap}
+.cat-head h2{font-size:19px;font-weight:800;display:flex;align-items:center;gap:9px}
+.cat-head h2::before{content:"";width:4px;height:18px;border-radius:2px;background:var(--orange);box-shadow:0 0 12px var(--orange)}
+.cat-head .count{font-size:12px;color:var(--muted)}
+.cat-tools{margin-left:auto;display:flex;gap:8px;align-items:center}
+.cat-search{width:180px;padding:8px 12px;border-radius:9px;background:rgba(7,6,16,.7);border:1px solid var(--line);color:var(--text);font-size:12.5px;outline:0}
+.cat-search:focus{border-color:var(--line-hi)}
+.cat-sort{padding:8px 12px;border-radius:9px;background:rgba(148,120,255,.08);border:1px solid var(--line);color:var(--text-2);font-size:12.5px}
+.ch-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px 14px}
+@media(max-width:960px){.ch-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.ch-grid{grid-template-columns:1fr}.cat-search{width:120px}}
+.ch{display:flex;align-items:center;gap:9px;padding:9px 11px;border-radius:9px;background:rgba(148,120,255,.045);border:1px solid rgba(148,120,255,.1);font-size:13px;color:var(--text-2);transition:.18s}
+.ch:hover{background:rgba(167,139,250,.14);border-color:var(--line-hi);color:#fff;transform:translateX(2px)}
+.ch .no{color:var(--muted);font-size:11px;min-width:22px;text-align:right}
+.ch .t{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ch.read{color:var(--muted)}
+.ch.read .t{text-decoration:line-through;opacity:.6}
+.ch.progress{border-color:rgba(255,149,0,.45);background:rgba(255,149,0,.08);color:var(--orange-2)}
+.ch .now{font-size:10px;font-weight:800;color:var(--orange-2);padding:1px 6px;border-radius:5px;background:rgba(255,149,0,.15)}
+.prev-box{border-radius:16px;background:var(--surface);border:1px solid var(--line);padding:20px 22px;margin-bottom:24px}
+.prev-box h2{font-size:17px;font-weight:800;margin-bottom:12px;display:flex;align-items:center;gap:9px}
+.prev-box h2::before{content:"";width:4px;height:16px;border-radius:2px;background:var(--cyan)}
+.prev-text{font-size:14px;color:var(--text-2);line-height:1.95;text-indent:2em;white-space:pre-wrap;max-height:260px;overflow:hidden}
+.rel-head{display:flex;align-items:baseline;gap:12px;margin:8px 0 16px}
+.rel-head h2{font-size:18px;font-weight:800}
+.rel-head .line{flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+.rel-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:960px){.rel-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.rel-grid{grid-template-columns:1fr}}
+.rel{display:block;padding:16px 16px 14px;border-radius:14px;background:var(--surface);border:1px solid var(--line);transition:.2s}
+.rel:hover{transform:translateY(-3px);border-color:var(--line-hi);box-shadow:var(--glow)}
+.rel .lb{margin-bottom:9px;display:inline-block}
+.rel h3{font-size:14.5px;font-weight:700;line-height:1.45;margin-bottom:11px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.rel .m{font-size:11px;color:var(--muted);display:flex;gap:10px}
+.blk{border-radius:16px;background:var(--surface);border:1px solid var(--line);padding:20px 22px;margin-bottom:24px}
+.blk h2{font-size:17px;font-weight:800;margin-bottom:12px;display:flex;align-items:center;gap:9px}
+.blk h2::before{content:"";width:4px;height:16px;border-radius:2px;background:var(--violet)}
+.blk ul{list-style:none}
+.blk li{padding:6px 0;border-bottom:1px solid var(--line);font-size:13.5px}
+.blk li:last-child{border-bottom:0}
+.blk .meta{color:var(--muted);font-size:12px}
+footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:var(--muted);font-size:12px}
+footer .q{color:var(--orange-2);font-size:14px;margin-bottom:8px}
+footer a{color:var(--muted);margin:0 6px}
+footer a:hover{color:var(--cyan)}
+.bg-toggle{position:fixed;right:18px;bottom:18px;z-index:70;display:flex;gap:6px;background:rgba(12,10,26,.9);border:1px solid var(--line);border-radius:12px;padding:7px;backdrop-filter:blur(10px);box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.bg-toggle button{padding:6px 11px;border:0;border-radius:8px;background:transparent;color:var(--muted);font-size:12px;font-weight:600}
+.bg-toggle button.on{background:linear-gradient(135deg,rgba(167,139,250,.3),rgba(34,211,238,.2));color:#fff}
+.layout-note{position:fixed;left:18px;bottom:18px;z-index:70;font-size:11px;color:var(--muted);background:rgba(12,10,26,.8);border:1px solid var(--line);border-radius:8px;padding:7px 11px;backdrop-filter:blur(8px)}
+@media(max-width:640px){.layout-note{display:none}}
 </style>
 </head>
-<body>
-<div class="wrap">
-  <div class="crumb"><a href="../">深夜文库</a> &gt; <a href="../category/dushi">都市激情</a> &gt; <span>风尘劫（改）-想念</span></div>
-
-  <h1>风尘劫（改）-想念</h1>
-  <div class="sub">
-    <span class="badge">TXT</span>
-    <span class="badge">都市激情</span>
-    <span class="badge" style="color:#5ad48a;border-color:#2c7a4b">全本免费</span>
-    
+<body data-bg="soft">
+<div id="bgCharacter"></div>
+<header>
+  <div class="wrap">
+    <div class="head-row">
+      <a href="/" class="logo"><span class="moon">🌙</span>深夜文库</a>
+      <form class="search" id="searchForm" action="/" method="get">
+        <input id="q" name="q" type="search" placeholder="搜索书名 / 作者 / 分类" />
+        <button type="submit" title="搜索">🔍</button>
+      </form>
+      <div class="head-actions">
+        <a class="hbtn" href="/">☰ 分类</a>
+        <a class="hbtn" href="/">📚 书架</a>
+        <a class="hbtn primary" href="/">👤 登录</a>
+      </div>
+    </div>
+    <div class="nav-row">
+      <div class="cat-row"><div class="cat-strip" id="catStrip"></div></div>
+      <div class="chan-row"><div class="channels">
+        <a class="chan on" href="/">推荐</a><a class="chan" href="/">最热</a><a class="chan" href="/">最新</a>
+      </div></div>
+    </div>
   </div>
+</header>
+<main class="wrap">
+  <div class="crumb"><a href="/">深夜文库</a><span class="sep">›</span><a href="/category/dushi">都市激情</a><span class="sep">›</span><span>风尘劫（改）-想念</span></div>
+  <div id="catStripData" data-cats="[&quot;都市激情&quot;,&quot;真实体验&quot;,&quot;人妻熟女&quot;,&quot;经验故事&quot;,&quot;古典武侠&quot;,&quot;校园之恋&quot;,&quot;家庭乱伦&quot;,&quot;猎奇另类&quot;]" data-cur="都市激情" style="display:none"></div>
 
-  <div class="meta-row"><b>作者：</b>佚名</div>
-  <div class="meta-row"><b>分类：</b>都市激情</div>
-  <div class="meta-row"><b>格式：</b>TXT</div>
-  <div class="meta-row"><b>状态：</b><span style="color:var(--orange)">已完结</span> <b style="margin-left:12px">字数：</b>53.6 万字 <b style="margin-left:12px">章节：</b>86 章 <b style="margin-left:12px">更新：</b>2025-12-04</div>
-  <div class="meta-row"><b>主要人物：</b>本书主要角色及人物关系详见正文（由作者原创塑造）</div>
-  
-
-  <div data-ad-slot="content-top" style="margin:14px 0;text-align:center"></div>
-  <a class="btn" href="../read?id=1444&amp;u=book%2F%25E9%25A3%258E%25E5%25B0%2598%25E5%258A%25AB%25EF%25BC%2588%25E6%2594%25B9%25EF%25BC%2589-%25E6%2583%25B3%25E5%25BF%25B5.txt&amp;t=%E9%A3%8E%E5%B0%98%E5%8A%AB%EF%BC%88%E6%94%B9%EF%BC%89-%E6%83%B3%E5%BF%B5">▶ 开始阅读</a>
-  <p class="meta-row">TXT 格式，已自动切分章节，支持逐章阅读、进度记忆。</p>
-
-  <section class="block"><h2 class="sec-title">章节目录</h2><ul class="ch-list"><li><span class="ch-no">1.</span> <a href="https://shenye.72tool.com/chapter/1444/1">正文</a></li><li><span class="ch-no">2.</span> <a href="https://shenye.72tool.com/chapter/1444/2">6、上边说了，本人懒，所以很多文字没有杀青（也不杀青了），读者海涵。</a></li><li><span class="ch-no">3.</span> <a href="https://shenye.72tool.com/chapter/1444/3">九、医舍弄蝶离去欣VS五人欣VS丁七、通仔家相欣VS丁七、通仔欣VS地痞狗二、老</a></li><li><span class="ch-no">4.</span> <a href="https://shenye.72tool.com/chapter/1444/4">2、贪恋的代价……喝酒……过瘾……”从远处传来片片断断的说话声，那道人影倏地缩了</a></li><li><span class="ch-no">5.</span> <a href="https://shenye.72tool.com/chapter/1444/5">3、白小玲VS谢峰破庙里，谢峰独自坐在火堆旁边，吃着一只鸡腿，清醒过来的小玲索索</a></li><li><span class="ch-no">6.</span> <a href="https://shenye.72tool.com/chapter/1444/6">二、血咒神秘的相士西山，白少丁与紫欣纵马回城。</a></li><li><span class="ch-no">7.</span> <a href="https://shenye.72tool.com/chapter/1444/7">2、血光之灾丁与紫欣受到老相士一番话的影响，心情大为不悦；尤其是紫欣，更加怒气难</a></li><li><span class="ch-no">8.</span> <a href="https://shenye.72tool.com/chapter/1444/8">三、胁迫三日娇娃初唱，东方天际，已现出鱼肚白色的朝曦。夜里负责看守镖物的史、陈二</a></li><li><span class="ch-no">9.</span> <a href="https://shenye.72tool.com/chapter/1444/9">四、虎吻紫欣vs史大和陈忠趁着五更初响时分，偷了一辆马车，挟持着紫欣逃离了福州城</a></li><li><span class="ch-no">10.</span> <a href="https://shenye.72tool.com/chapter/1444/10">2、逃跑遇险踉跄爬起，揉着头上的痛疱，向着车篷外怒叱道：“陈忠！死胖子！你在搞什</a></li><li><span class="ch-no">11.</span> <a href="https://shenye.72tool.com/chapter/1444/11">3、紫欣vs雷一虎缓缓睁开了双眼，心中一片茫然；待欲起身，只觉得全身酸痛不已，又</a></li><li><span class="ch-no">12.</span> <a href="https://shenye.72tool.com/chapter/1444/12">5、驻足福田镇中一战，史大、陈忠及紫欣三人当真受创极重，尤其是紫欣不但遍体鳞伤，</a></li><li><span class="ch-no">13.</span> <a href="https://shenye.72tool.com/chapter/1444/13">五、堕落紫欣vs史大、陈忠低着头，静静地欣赏着睡得土分香甜的紫欣。诱人的胴体覆盖</a></li><li><span class="ch-no">14.</span> <a href="https://shenye.72tool.com/chapter/1444/14">2、白少丁寻仇一女就从那一夜起，开始过着荒淫的生活。三人不仅夜夜春宵、日日春宵，</a></li><li><span class="ch-no">15.</span> <a href="https://shenye.72tool.com/chapter/1444/15">3、紫欣vs史大、陈忠半夜的晚上，紫欣独自在床上辗转难眠。记得白天史大曾经说过，</a></li><li><span class="ch-no">16.</span> <a href="https://shenye.72tool.com/chapter/1444/16">六、青楼入青楼天，午时已过。</a></li><li><span class="ch-no">17.</span> <a href="https://shenye.72tool.com/chapter/1444/17">2、紫欣vs徐总管、吴造管在凶恶的面孔上露出凶狠的笑容说。吴造拿出两个壶水酒，其</a></li><li><span class="ch-no">18.</span> <a href="https://shenye.72tool.com/chapter/1444/18">4、老板石豹欣被卖到妓院至今，已经半个月了，被徐总管和吴造教训之后，紫欣总算能抛</a></li><li><span class="ch-no">19.</span> <a href="https://shenye.72tool.com/chapter/1444/19">七、相救比武望着手中亮晃晃的长剑，牙一咬，带着壮士断脕、孤注一掷的神情道：“好！</a></li><li><span class="ch-no">20.</span> <a href="https://shenye.72tool.com/chapter/1444/20">2、紫欣、千里vs石豹、吴造，芹姨安排三大台柱及紫欣陪伴着石豹。石豹一面喝着上等</a></li><li><span class="ch-no">21.</span> <a href="https://shenye.72tool.com/chapter/1444/21">3、花弄蝶相救几天，紫欣都被安排服侍石豹，这天刚刚见黑的时候，芹姨搀扶着快感有余</a></li><li><span class="ch-no">22.</span> <a href="https://shenye.72tool.com/chapter/1444/22">4、紫欣VS土二少经过了三天。石豹、吴造、芹姨、涂总管等一王人聚集在地牢中。石豹</a></li><li><span class="ch-no">23.</span> <a href="https://shenye.72tool.com/chapter/1444/23">八、骗情紫欣vs张绅天就要对花弄蝶进行处理，所以你要敢做出违背的事，石老板绝对不</a></li><li><span class="ch-no">24.</span> <a href="https://shenye.72tool.com/chapter/1444/24">2、紫欣vs土二少是第二天的晚上，在“怡情楼”最豪华的执业房里，满桌的山珍海味早</a></li><li><span class="ch-no">25.</span> <a href="https://shenye.72tool.com/chapter/1444/25">3、逃出“怡情楼”</a></li><li><span class="ch-no">26.</span> <a href="https://shenye.72tool.com/chapter/1444/26">2、紫欣vs五人，紫欣正在浴桶中沐浴时，厅堂处传来闹哄哄的吵杂声，她心生狐疑，便</a></li><li><span class="ch-no">27.</span> <a href="https://shenye.72tool.com/chapter/1444/27">3、紫欣vs丁七、通仔望着窗外的风景微微出神，心中惦念着花弄蝶，只要有空，便站在</a></li><li><span class="ch-no">28.</span> <a href="https://shenye.72tool.com/chapter/1444/28">4、回家晨何三郎从睡梦中转醒，发现丁七、通仔及紫欣失去踪影时，心中大感着急，正要</a></li><li><span class="ch-no">29.</span> <a href="https://shenye.72tool.com/chapter/1444/29">2、紫欣vs地痞狗二、老鼠个在街上搜括保护费的地痞，一个叫狗二，另一个叫老鼠，不</a></li><li><span class="ch-no">30.</span> <a href="https://shenye.72tool.com/chapter/1444/30">3、紫欣vs莫师爷喝下了地痞射出的大量精液，也因此得到了几两银子，地痞还算大方，</a></li><li><span class="ch-no">31.</span> <a href="https://shenye.72tool.com/chapter/1444/31">4、报应街尽头的鬼屋里，泛着磷磷火光，火堆旁蹲踞着的白少丁与紫欣依旧惊魂未甫地喘</a></li><li><span class="ch-no">32.</span> <a href="https://shenye.72tool.com/chapter/1444/32">1、女主角名字改了，为什麽呢？陆玄霜，拼写需要luxuanshuang，这麽多字</a></li><li><span class="ch-no">33.</span> <a href="https://shenye.72tool.com/chapter/1444/33">1、紫欣VS叁人蝶自酒招子门口出现后，紫欣二话不说，立即从后门逃了出来，也顾不得</a></li><li><span class="ch-no">34.</span> <a href="https://shenye.72tool.com/chapter/1444/34">2、剑侠薛剑秋轻汉子刚要提枪插入紫欣，突觉后领被人拉住，一个说话声在他耳边响起：</a></li><li><span class="ch-no">35.</span> <a href="https://shenye.72tool.com/chapter/1444/35">3、紫欣vs丁七、通仔月后的夜里，紫欣看着手中的书，这是从店主那里借来的《墨子》</a></li><li><span class="ch-no">36.</span> <a href="https://shenye.72tool.com/chapter/1444/36">4、阿卓的苦衷时辰后，两个老人和阿卓在大厅焦急地等待着，看着丁七、通仔满足地从西</a></li><li><span class="ch-no">37.</span> <a href="https://shenye.72tool.com/chapter/1444/37">2、消息天算盘先生出去收账，店里来了好多客人，老店东便找到紫欣，窥视了半晌，便即</a></li><li><span class="ch-no">38.</span> <a href="https://shenye.72tool.com/chapter/1444/38">3、紫欣vs三人走进自己的房间，才刚关上房门，突然间一只粗壮的手臂从她背后将她紧</a></li><li><span class="ch-no">39.</span> <a href="https://shenye.72tool.com/chapter/1444/39">4、第一次杀人钟后，紫欣慢慢醒来，胯下插着小锤子，锤柄没入阻道，顶着耻骨，不知道</a></li><li><span class="ch-no">40.</span> <a href="https://shenye.72tool.com/chapter/1444/40">2、我名淫娃，人群中突然有人叫道：“啊！‘雷霆帮’熊武生熊帮主一王人到了！”众人</a></li><li><span class="ch-no">41.</span> <a href="https://shenye.72tool.com/chapter/1444/41">3、百花宫主紫欣被逼得精神涣散，几乎快要崩溃时，一个带有磁性嗓音的说话声划破众人</a></li><li><span class="ch-no">42.</span> <a href="https://shenye.72tool.com/chapter/1444/42">4、土里坡会战的结局坡的大战风起云涌，但这一切和紫欣早已没了关系，紫欣逃得再也听</a></li><li><span class="ch-no">43.</span> <a href="https://shenye.72tool.com/chapter/1444/43">2、寻情秋忍着伤痛离开“百剑门”后，便立即挥鞭策马，往西北方向疾驰。</a></li><li><span class="ch-no">44.</span> <a href="https://shenye.72tool.com/chapter/1444/44">3、紫欣vs多人轮奸一间宽敞的大房间里，房门紧紧关着，窗户上的窗帘也拉了下来，在</a></li><li><span class="ch-no">45.</span> <a href="https://shenye.72tool.com/chapter/1444/45">3、薛剑秋的依恋秋忍着全身的疲惫及胸口上剧烈的疼痛，背着昏迷的紫欣，没命地奔驰在</a></li><li><span class="ch-no">46.</span> <a href="https://shenye.72tool.com/chapter/1444/46">4、薛剑秋之死闻言大惊，不禁循声望去，只看到身旁不远处，一个蒙面青年牵着一匹马正</a></li><li><span class="ch-no">47.</span> <a href="https://shenye.72tool.com/chapter/1444/47">2、秦彤的爱恋，小筑，烛光──人影子独自坐在铜镜之前，慢慢的摘到头上的饰品，这是</a></li><li><span class="ch-no">48.</span> <a href="https://shenye.72tool.com/chapter/1444/48">3、秀才邱识密的丛林中的林道上，有一匹白马闪电一般的飞驰着。这里是属于近似于官道</a></li><li><span class="ch-no">49.</span> <a href="https://shenye.72tool.com/chapter/1444/49">4、紫欣vs邱识把骏马藏在附近的丛林里，越到一棵树上，远远的看着这个女子，忽然心</a></li><li><span class="ch-no">50.</span> <a href="https://shenye.72tool.com/chapter/1444/50">5、紫欣vs秦宫、秦典是失踪了一年的紫欣，一年前她被湍急的的河水冲走，好不容易爬</a></li><li><span class="ch-no">51.</span> <a href="https://shenye.72tool.com/chapter/1444/51">二、恶女紫欣VS多人轮奸天傍晚，紫欣赶了一天的路，进了莆田境内。玉雀楼。</a></li><li><span class="ch-no">52.</span> <a href="https://shenye.72tool.com/chapter/1444/52">2、坠入百剑门忍不住羞辱地无声哭泣起来。</a></li><li><span class="ch-no">53.</span> <a href="https://shenye.72tool.com/chapter/1444/53">4、秦彤VS欧阳河山、邱识后堂，欧阳河山直奔最里面。这房间不仅宽敞，看来是欧阳河</a></li><li><span class="ch-no">54.</span> <a href="https://shenye.72tool.com/chapter/1444/54">三、决斗河山在玩弄过秦彤之后，发觉秦彤要完，赶紧招郎中救治。</a></li><li><span class="ch-no">55.</span> <a href="https://shenye.72tool.com/chapter/1444/55">1、紫欣、秦彤的决斗二土来天，百剑门那边再没找过自己，秦彤也没了消息。只是百剑门</a></li><li><span class="ch-no">56.</span> <a href="https://shenye.72tool.com/chapter/1444/56">2、失去的记忆醒来时，身边没有人，只身躺在一张床上，看了看，认出来了，是自己的家</a></li><li><span class="ch-no">57.</span> <a href="https://shenye.72tool.com/chapter/1444/57">3、紫欣VS邱识刚要走，紫欣却叫住他：“等一下……”天色已晚，根本看不清是邱识的</a></li><li><span class="ch-no">58.</span> <a href="https://shenye.72tool.com/chapter/1444/58">4、百剑门血案蝶不能释怀紫欣的放荡，这么多天过去了，梦中一直有紫欣，梦到最多的是</a></li><li><span class="ch-no">59.</span> <a href="https://shenye.72tool.com/chapter/1444/59">四、远途黑梦彤面前突然出现一个黑影。接着黑影开始分解，一个，两个，叁个这个影子有</a></li><li><span class="ch-no">60.</span> <a href="https://shenye.72tool.com/chapter/1444/60">4、意外＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊这节是</a></li><li><span class="ch-no">61.</span> <a href="https://shenye.72tool.com/chapter/1444/61">4、紫欣、秦彤的第二次交锋在等待秦彤的死亡，饮水不足，食物短缺，只能等死。可是却</a></li><li><span class="ch-no">62.</span> <a href="https://shenye.72tool.com/chapter/1444/62">2、军营、军妓营被抬着，紫欣被锁着手，被牵着走，好在速度不快，前边两匹骏马，上边</a></li><li><span class="ch-no">63.</span> <a href="https://shenye.72tool.com/chapter/1444/63">3、紫欣vs三新兵张床床上，小春正在和男人奋战，她已经在军妓营中度过了土一个月，</a></li><li><span class="ch-no">64.</span> <a href="https://shenye.72tool.com/chapter/1444/64">5、惊艳不远，但是一路上，紫欣七八个念头不停地翻滚，女真人？以前她还真不知道，是</a></li><li><span class="ch-no">65.</span> <a href="https://shenye.72tool.com/chapter/1444/65">七、沉浮紫欣vs亲兵终于散了，再也没有开下去的必要，不欢而散，女真的使者死了一个</a></li><li><span class="ch-no">66.</span> <a href="https://shenye.72tool.com/chapter/1444/66">3、莽撞，一觉醒来已是过午，居然没有人来叫她，看向小春的床，人不在，她已经死了，</a></li><li><span class="ch-no">67.</span> <a href="https://shenye.72tool.com/chapter/1444/67">5、紫欣vs多人轮奸现在双臂被扭到背后，两个手腕交叉着被用绳子捆得死死的，这是捆</a></li><li><span class="ch-no">68.</span> <a href="https://shenye.72tool.com/chapter/1444/68">6、紫欣的聪慧根本就没心情吃，赵将军捂着头，暴跳如雷，心头就好像堵了块大石头，赵</a></li><li><span class="ch-no">69.</span> <a href="https://shenye.72tool.com/chapter/1444/69">八、阻谋野店果你能帮我。我便认命）时在心里下定决心，即使壮士断腕，也在所不惜，何</a></li><li><span class="ch-no">70.</span> <a href="https://shenye.72tool.com/chapter/1444/70">3、醉酒：这一节没有肉戏，而且紫欣的不俗表现，有点牵强，不过对于紫欣来说，命运已</a></li><li><span class="ch-no">71.</span> <a href="https://shenye.72tool.com/chapter/1444/71">4、庸王赵凯时，天色以亮，赵涣已经离去，紫欣只好孤零零一个人，头很痛，昨天喝的酒</a></li><li><span class="ch-no">72.</span> <a href="https://shenye.72tool.com/chapter/1444/72">5、紫欣vs赵凯、秦彤忐忑不安的心情，紫欣躲会了自己的营帐，不敢露面，（她怎么回</a></li><li><span class="ch-no">73.</span> <a href="https://shenye.72tool.com/chapter/1444/73">九、展露危计日，早间，赵凯一身疲惫的坐在中军帐中，现在赵涣不在，这里是他的天下，</a></li><li><span class="ch-no">74.</span> <a href="https://shenye.72tool.com/chapter/1444/74">3、李通二次取血在紫欣耳边说了几句话，“这是相士李通，想来妳们认识，不用我多做介</a></li><li><span class="ch-no">75.</span> <a href="https://shenye.72tool.com/chapter/1444/75">4、西夏夜袭，外边一声炮响，吓了四人一跳，赵凯顾不上紫欣和李通的淫靡，赶紧穿衣服</a></li><li><span class="ch-no">76.</span> <a href="https://shenye.72tool.com/chapter/1444/76">2、血战：两百对八百游击统帅李宏基，领着他的部队疾驰张谷口，天色将晚，在越虎坡驻</a></li><li><span class="ch-no">77.</span> <a href="https://shenye.72tool.com/chapter/1444/77">3、紫欣暴走”箭迎面而来，两只羽箭飞的不知去向，一只羽箭“扑”刺入庸王胸口，庸王</a></li><li><span class="ch-no">78.</span> <a href="https://shenye.72tool.com/chapter/1444/78">5、牢狱夜谈已很晚了，紫欣醒来后，发现独自坐在牢房角落里，她在战时结束之后，就被</a></li><li><span class="ch-no">79.</span> <a href="https://shenye.72tool.com/chapter/1444/79">一、就是张浩没有远离秦州大营，而且在关键时刻回到了大营，使坚守大营成为可能。这个</a></li><li><span class="ch-no">80.</span> <a href="https://shenye.72tool.com/chapter/1444/80">2、心路以后，秦州大营，军妓营，傍晚，接客时间。</a></li><li><span class="ch-no">81.</span> <a href="https://shenye.72tool.com/chapter/1444/81">3、校场日，校场，场内一名编发武士在大喊大叫，一看就不是中原人，原来是女真人，狂</a></li><li><span class="ch-no">82.</span> <a href="https://shenye.72tool.com/chapter/1444/82">6、李通三次取血头一直阻沉着脸盯着面前的女人，紫欣被吊在刑架上。紫欣的眉宇间却显</a></li><li><span class="ch-no">83.</span> <a href="https://shenye.72tool.com/chapter/1444/83">2、尴尬的身份来吧，别跪在那里碍眼”赵涣没好气的说道。半个时辰了，这是今天早上赵</a></li><li><span class="ch-no">84.</span> <a href="https://shenye.72tool.com/chapter/1444/84">第一回合后。出汗后感到冷。赵涣抬起身体捺拭身体。不知何时紫欣披上衣服，面向外躺在</a></li><li><span class="ch-no">85.</span> <a href="https://shenye.72tool.com/chapter/1444/85">2、徒劳策划后，静妃坐在床头心下愤恨，打听的消息回来了，比她想的还要不堪，虽然曾</a></li><li><span class="ch-no">86.</span> <a href="https://shenye.72tool.com/chapter/1444/86">4、血杀在小镇上看到了三年前给自己算命的老相士，为了黑血重瞳开始纠缠自己的李通：</a></li></ul><p class="ch-count">全文共 86 章，点击章名可进入独立章节页阅读。</p></section>
-  <section class="block"><h2 class="sec-title">正文预览</h2><div class="preview-text">书名：风尘劫-改gao0022（想念） 作者声明（改写说明）：＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊有部小说啊，叫《风尘劫》，作者，巾雍，因其下嫁，本书无疾而终。本小说也给人留下无限的遐想。本次改写也算是比较完整版本，故事增加了一倍也改了很多内容，改动如下：主角名字改了，为什么呢？陆玄霜，拼写需要luxuanshuang，这么多字母，改为紫欣，就zixin，五个字母。…</div></section>
-
-  
-
-  <section class="block">
-    <h2 class="sec-title">同类推荐</h2>
-    <ul class="rel-list"><li><a href="./1" class="rel-link">测试书籍A</a> <span class="rel-meta">· 作者A · 都市激情</span></li><li><a href="./2" class="rel-link">测试书籍B</a> <span class="rel-meta">· 作者B · 都市激情</span></li><li><a href="./3" class="rel-link">测试书籍C（纯文本TXT示例）</a> <span class="rel-meta">· 作者C · 都市激情</span></li><li><a href="./4" class="rel-link">借种</a> <span class="rel-meta">·  · 都市激情</span></li><li><a href="./6" class="rel-link">《一个太监闯内宫》全集</a> <span class="rel-meta">·  · 都市激情</span></li><li><a href="./7" class="rel-link">《一辈子住在你的子宫》（全本）</a> <span class="rel-meta">· 我得天下 · 都市激情</span></li><li><a href="./8" class="rel-link">《七色畸恋》</a> <span class="rel-meta">· 童逸影 · 都市激情</span></li><li><a href="./10" class="rel-link">《不伦的爱情》（全本）</a> <span class="rel-meta">· 733 · 都市激情</span></li></ul>
+  <section class="book-hero">
+    <div class="cover"><span class="crown">✦ 编辑推荐</span><div class="ct">风尘劫（改）-想念</div><div class="cb">深夜文库 · 都市激情</div></div>
+    <div class="info">
+      <h1>风尘劫（改）-想念</h1>
+      <div class="labels">
+        <span class="lb txt">TXT</span>
+        <span class="lb cat">都市激情</span>
+        <span class="lb free">全本免费</span>
+        <span class="lb done">已完结</span>
+      </div>
+      <div class="facts">
+        <div class="fact"><b>作者：</b>佚名</div>
+        <div class="fact"><b>分类：</b>都市激情</div>
+        <div class="fact"><b>格式：</b>TXT · 自动切章</div>
+        <div class="fact"><b>状态：</b><span class="orange">已完结</span></div>
+        <div class="fact"><b>字数：</b>53.6 万字</div>
+        <div class="fact"><b>章节：</b>86 章</div>
+        <div class="fact"><b>更新：</b>2025-12-04</div>
+        <div class="fact"><b>阅读：</b>4,073 次</div>
+      </div>
+      <div class="intro"><div class="ilabel">内容简介 <span class="auto">· 系统自动生成的作品信息</span></div>《风尘劫（改）-想念》是都市激情类的TXT电子书，共 86 章，约 53.6 万字。作品由作者原创，人物与情节均属虚构，适合碎片时间连续阅读。</div>
+      <div class="cta-row">
+        <a class="btn-read" href="../read?id=1444&amp;u=book%2F%25E9%25A3%258E%25E5%25B0%2598%25E5%258A%25AB%25EF%25BC%2588%25E6%2594%25B9%25EF%25BC%2589-%25E6%2583%25B3%25E5%25BF%25B5.txt&amp;t=%E9%A3%8E%E5%B0%98%E5%8A%AB%EF%BC%88%E6%94%B9%EF%BC%89-%E6%83%B3%E5%BF%B5">▶ 开始阅读</a>
+        <button class="btn-fav" id="favBtn" type="button">♥ 加入书架</button>
+        <div class="rating"><span>评分</span><span class="stars" id="stars"></span></div>
+      </div>
+    </div>
   </section>
 
-  <div data-ad-slot="content-bottom" style="margin:18px 0;text-align:center"></div>
-  <div class="foot"><a href="../">返回深夜文库首页</a> · 共 1503 本在线小说<br />
-    <a href="../privacy">隐私政策</a> · <a href="../dmca">版权投诉</a> · <a href="../report">内容举报/审核</a></div>
+  <div class="ad-slot" data-ad-slot="content-top"></div>
+
+  <section class="catalog"><div class="cat-head"><h2>章节目录</h2><span class="count">共 86 章</span><div class="cat-tools"><input class="cat-search" id="chSearch" placeholder="搜索章节 / 输入序号" /><button class="cat-sort" id="chSort" type="button">正序 ⇅</button></div></div><div class="ch-grid" id="chGrid"></div></section>
+
+  <section class="prev-box"><h2 class="">正文预览</h2><div class="preview-text">书名：风尘劫-改gao0022（想念） 作者声明（改写说明）：＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊有部小说啊，叫《风尘劫》，作者，巾雍，因其下嫁，本书无疾而终。本小说也给人留下无限的遐想。本次改写也算是比较完整版本，故事增加了一倍也改了很多内容，改动如下：主角名字改了，为什么呢？陆玄霜，拼写需要luxuanshuang，这么多字母，改为紫欣，就zixin，五个字母。…</div></section>
+
+  
+
+  <section><div class="rel-head"><h2>同类推荐</h2><span class="line"></span></div><div class="rel-grid">
+    <a class="rel" href="./1"><span class="lb cat">都市激情</span><h3>测试书籍A</h3><div class="m"><span>作者A</span><span>TXT</span></div></a><a class="rel" href="./2"><span class="lb cat">都市激情</span><h3>测试书籍B</h3><div class="m"><span>作者B</span><span>TXT</span></div></a><a class="rel" href="./3"><span class="lb cat">都市激情</span><h3>测试书籍C（纯文本TXT示例）</h3><div class="m"><span>作者C</span><span>TXT</span></div></a><a class="rel" href="./4"><span class="lb cat">都市激情</span><h3>借种</h3><div class="m"><span>佚名</span><span>TXT</span></div></a><a class="rel" href="./6"><span class="lb cat">都市激情</span><h3>《一个太监闯内宫》全集</h3><div class="m"><span>佚名</span><span>TXT</span></div></a><a class="rel" href="./7"><span class="lb cat">都市激情</span><h3>《一辈子住在你的子宫》（全本）</h3><div class="m"><span>我得天下</span><span>TXT</span></div></a>
+  </div></section>
+
+  <div class="ad-slot" data-ad-slot="content-bottom"></div>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="q">每一个夜晚，都有一个值得读完的故事。</div>
+    <div>🌙 深夜文库 · 原创中文成人文学 · 仅面向成年读者</div>
+    <div style="margin-top:10px">
+      <a href="/privacy">隐私政策</a>·<a href="/dmca">版权投诉</a>·<a href="/report">内容举报</a>·<a href="/advertising">广告合作</a>·<a href="/contact">联系我们</a>·<a href="/terms">使用条款</a>
+    </div>
+  </div>
+</footer>
+<div class="bg-toggle" id="bgToggle">
+  <button data-bg="soft" class="on">弱化背景</button><button data-bg="off">无背景</button><button data-bg="full">原版背景</button>
 </div>
+<div class="layout-note">书籍详情页 · 点击「开始阅读」进入阅读页</div>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var id='1444';
+  // 分类 chips
+  var cd=$('catStripData');
+  if(cd){
+    var cats=[];try{cats=JSON.parse(cd.getAttribute('data-cats'))||[]}catch(e){}
+    var cur=cd.getAttribute('data-cur');
+    $('catStrip').innerHTML=cats.map(function(c){return '<a class="chip'+(c===cur?' on':'')+'" href="/">' + c + '</a>'}).join('');
+  }
+  // 章节目录：搜索 + 正倒序 + 已读/进度
+  var chapters=[{"n":1,"t":"正文","u":"https://shenye.72tool.com/chapter/1444/1"},{"n":2,"t":"6、上边说了，本人懒，所以很多文字没有杀青（也不杀青了），读者海涵。","u":"https://shenye.72tool.com/chapter/1444/2"},{"n":3,"t":"九、医舍弄蝶离去欣VS五人欣VS丁七、通仔家相欣VS丁七、通仔欣VS地痞狗二、老","u":"https://shenye.72tool.com/chapter/1444/3"},{"n":4,"t":"2、贪恋的代价……喝酒……过瘾……”从远处传来片片断断的说话声，那道人影倏地缩了","u":"https://shenye.72tool.com/chapter/1444/4"},{"n":5,"t":"3、白小玲VS谢峰破庙里，谢峰独自坐在火堆旁边，吃着一只鸡腿，清醒过来的小玲索索","u":"https://shenye.72tool.com/chapter/1444/5"},{"n":6,"t":"二、血咒神秘的相士西山，白少丁与紫欣纵马回城。","u":"https://shenye.72tool.com/chapter/1444/6"},{"n":7,"t":"2、血光之灾丁与紫欣受到老相士一番话的影响，心情大为不悦；尤其是紫欣，更加怒气难","u":"https://shenye.72tool.com/chapter/1444/7"},{"n":8,"t":"三、胁迫三日娇娃初唱，东方天际，已现出鱼肚白色的朝曦。夜里负责看守镖物的史、陈二","u":"https://shenye.72tool.com/chapter/1444/8"},{"n":9,"t":"四、虎吻紫欣vs史大和陈忠趁着五更初响时分，偷了一辆马车，挟持着紫欣逃离了福州城","u":"https://shenye.72tool.com/chapter/1444/9"},{"n":10,"t":"2、逃跑遇险踉跄爬起，揉着头上的痛疱，向着车篷外怒叱道：“陈忠！死胖子！你在搞什","u":"https://shenye.72tool.com/chapter/1444/10"},{"n":11,"t":"3、紫欣vs雷一虎缓缓睁开了双眼，心中一片茫然；待欲起身，只觉得全身酸痛不已，又","u":"https://shenye.72tool.com/chapter/1444/11"},{"n":12,"t":"5、驻足福田镇中一战，史大、陈忠及紫欣三人当真受创极重，尤其是紫欣不但遍体鳞伤，","u":"https://shenye.72tool.com/chapter/1444/12"},{"n":13,"t":"五、堕落紫欣vs史大、陈忠低着头，静静地欣赏着睡得土分香甜的紫欣。诱人的胴体覆盖","u":"https://shenye.72tool.com/chapter/1444/13"},{"n":14,"t":"2、白少丁寻仇一女就从那一夜起，开始过着荒淫的生活。三人不仅夜夜春宵、日日春宵，","u":"https://shenye.72tool.com/chapter/1444/14"},{"n":15,"t":"3、紫欣vs史大、陈忠半夜的晚上，紫欣独自在床上辗转难眠。记得白天史大曾经说过，","u":"https://shenye.72tool.com/chapter/1444/15"},{"n":16,"t":"六、青楼入青楼天，午时已过。","u":"https://shenye.72tool.com/chapter/1444/16"},{"n":17,"t":"2、紫欣vs徐总管、吴造管在凶恶的面孔上露出凶狠的笑容说。吴造拿出两个壶水酒，其","u":"https://shenye.72tool.com/chapter/1444/17"},{"n":18,"t":"4、老板石豹欣被卖到妓院至今，已经半个月了，被徐总管和吴造教训之后，紫欣总算能抛","u":"https://shenye.72tool.com/chapter/1444/18"},{"n":19,"t":"七、相救比武望着手中亮晃晃的长剑，牙一咬，带着壮士断脕、孤注一掷的神情道：“好！","u":"https://shenye.72tool.com/chapter/1444/19"},{"n":20,"t":"2、紫欣、千里vs石豹、吴造，芹姨安排三大台柱及紫欣陪伴着石豹。石豹一面喝着上等","u":"https://shenye.72tool.com/chapter/1444/20"},{"n":21,"t":"3、花弄蝶相救几天，紫欣都被安排服侍石豹，这天刚刚见黑的时候，芹姨搀扶着快感有余","u":"https://shenye.72tool.com/chapter/1444/21"},{"n":22,"t":"4、紫欣VS土二少经过了三天。石豹、吴造、芹姨、涂总管等一王人聚集在地牢中。石豹","u":"https://shenye.72tool.com/chapter/1444/22"},{"n":23,"t":"八、骗情紫欣vs张绅天就要对花弄蝶进行处理，所以你要敢做出违背的事，石老板绝对不","u":"https://shenye.72tool.com/chapter/1444/23"},{"n":24,"t":"2、紫欣vs土二少是第二天的晚上，在“怡情楼”最豪华的执业房里，满桌的山珍海味早","u":"https://shenye.72tool.com/chapter/1444/24"},{"n":25,"t":"3、逃出“怡情楼”","u":"https://shenye.72tool.com/chapter/1444/25"},{"n":26,"t":"2、紫欣vs五人，紫欣正在浴桶中沐浴时，厅堂处传来闹哄哄的吵杂声，她心生狐疑，便","u":"https://shenye.72tool.com/chapter/1444/26"},{"n":27,"t":"3、紫欣vs丁七、通仔望着窗外的风景微微出神，心中惦念着花弄蝶，只要有空，便站在","u":"https://shenye.72tool.com/chapter/1444/27"},{"n":28,"t":"4、回家晨何三郎从睡梦中转醒，发现丁七、通仔及紫欣失去踪影时，心中大感着急，正要","u":"https://shenye.72tool.com/chapter/1444/28"},{"n":29,"t":"2、紫欣vs地痞狗二、老鼠个在街上搜括保护费的地痞，一个叫狗二，另一个叫老鼠，不","u":"https://shenye.72tool.com/chapter/1444/29"},{"n":30,"t":"3、紫欣vs莫师爷喝下了地痞射出的大量精液，也因此得到了几两银子，地痞还算大方，","u":"https://shenye.72tool.com/chapter/1444/30"},{"n":31,"t":"4、报应街尽头的鬼屋里，泛着磷磷火光，火堆旁蹲踞着的白少丁与紫欣依旧惊魂未甫地喘","u":"https://shenye.72tool.com/chapter/1444/31"},{"n":32,"t":"1、女主角名字改了，为什麽呢？陆玄霜，拼写需要luxuanshuang，这麽多字","u":"https://shenye.72tool.com/chapter/1444/32"},{"n":33,"t":"1、紫欣VS叁人蝶自酒招子门口出现后，紫欣二话不说，立即从后门逃了出来，也顾不得","u":"https://shenye.72tool.com/chapter/1444/33"},{"n":34,"t":"2、剑侠薛剑秋轻汉子刚要提枪插入紫欣，突觉后领被人拉住，一个说话声在他耳边响起：","u":"https://shenye.72tool.com/chapter/1444/34"},{"n":35,"t":"3、紫欣vs丁七、通仔月后的夜里，紫欣看着手中的书，这是从店主那里借来的《墨子》","u":"https://shenye.72tool.com/chapter/1444/35"},{"n":36,"t":"4、阿卓的苦衷时辰后，两个老人和阿卓在大厅焦急地等待着，看着丁七、通仔满足地从西","u":"https://shenye.72tool.com/chapter/1444/36"},{"n":37,"t":"2、消息天算盘先生出去收账，店里来了好多客人，老店东便找到紫欣，窥视了半晌，便即","u":"https://shenye.72tool.com/chapter/1444/37"},{"n":38,"t":"3、紫欣vs三人走进自己的房间，才刚关上房门，突然间一只粗壮的手臂从她背后将她紧","u":"https://shenye.72tool.com/chapter/1444/38"},{"n":39,"t":"4、第一次杀人钟后，紫欣慢慢醒来，胯下插着小锤子，锤柄没入阻道，顶着耻骨，不知道","u":"https://shenye.72tool.com/chapter/1444/39"},{"n":40,"t":"2、我名淫娃，人群中突然有人叫道：“啊！‘雷霆帮’熊武生熊帮主一王人到了！”众人","u":"https://shenye.72tool.com/chapter/1444/40"},{"n":41,"t":"3、百花宫主紫欣被逼得精神涣散，几乎快要崩溃时，一个带有磁性嗓音的说话声划破众人","u":"https://shenye.72tool.com/chapter/1444/41"},{"n":42,"t":"4、土里坡会战的结局坡的大战风起云涌，但这一切和紫欣早已没了关系，紫欣逃得再也听","u":"https://shenye.72tool.com/chapter/1444/42"},{"n":43,"t":"2、寻情秋忍着伤痛离开“百剑门”后，便立即挥鞭策马，往西北方向疾驰。","u":"https://shenye.72tool.com/chapter/1444/43"},{"n":44,"t":"3、紫欣vs多人轮奸一间宽敞的大房间里，房门紧紧关着，窗户上的窗帘也拉了下来，在","u":"https://shenye.72tool.com/chapter/1444/44"},{"n":45,"t":"3、薛剑秋的依恋秋忍着全身的疲惫及胸口上剧烈的疼痛，背着昏迷的紫欣，没命地奔驰在","u":"https://shenye.72tool.com/chapter/1444/45"},{"n":46,"t":"4、薛剑秋之死闻言大惊，不禁循声望去，只看到身旁不远处，一个蒙面青年牵着一匹马正","u":"https://shenye.72tool.com/chapter/1444/46"},{"n":47,"t":"2、秦彤的爱恋，小筑，烛光──人影子独自坐在铜镜之前，慢慢的摘到头上的饰品，这是","u":"https://shenye.72tool.com/chapter/1444/47"},{"n":48,"t":"3、秀才邱识密的丛林中的林道上，有一匹白马闪电一般的飞驰着。这里是属于近似于官道","u":"https://shenye.72tool.com/chapter/1444/48"},{"n":49,"t":"4、紫欣vs邱识把骏马藏在附近的丛林里，越到一棵树上，远远的看着这个女子，忽然心","u":"https://shenye.72tool.com/chapter/1444/49"},{"n":50,"t":"5、紫欣vs秦宫、秦典是失踪了一年的紫欣，一年前她被湍急的的河水冲走，好不容易爬","u":"https://shenye.72tool.com/chapter/1444/50"},{"n":51,"t":"二、恶女紫欣VS多人轮奸天傍晚，紫欣赶了一天的路，进了莆田境内。玉雀楼。","u":"https://shenye.72tool.com/chapter/1444/51"},{"n":52,"t":"2、坠入百剑门忍不住羞辱地无声哭泣起来。","u":"https://shenye.72tool.com/chapter/1444/52"},{"n":53,"t":"4、秦彤VS欧阳河山、邱识后堂，欧阳河山直奔最里面。这房间不仅宽敞，看来是欧阳河","u":"https://shenye.72tool.com/chapter/1444/53"},{"n":54,"t":"三、决斗河山在玩弄过秦彤之后，发觉秦彤要完，赶紧招郎中救治。","u":"https://shenye.72tool.com/chapter/1444/54"},{"n":55,"t":"1、紫欣、秦彤的决斗二土来天，百剑门那边再没找过自己，秦彤也没了消息。只是百剑门","u":"https://shenye.72tool.com/chapter/1444/55"},{"n":56,"t":"2、失去的记忆醒来时，身边没有人，只身躺在一张床上，看了看，认出来了，是自己的家","u":"https://shenye.72tool.com/chapter/1444/56"},{"n":57,"t":"3、紫欣VS邱识刚要走，紫欣却叫住他：“等一下……”天色已晚，根本看不清是邱识的","u":"https://shenye.72tool.com/chapter/1444/57"},{"n":58,"t":"4、百剑门血案蝶不能释怀紫欣的放荡，这么多天过去了，梦中一直有紫欣，梦到最多的是","u":"https://shenye.72tool.com/chapter/1444/58"},{"n":59,"t":"四、远途黑梦彤面前突然出现一个黑影。接着黑影开始分解，一个，两个，叁个这个影子有","u":"https://shenye.72tool.com/chapter/1444/59"},{"n":60,"t":"4、意外＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊这节是","u":"https://shenye.72tool.com/chapter/1444/60"},{"n":61,"t":"4、紫欣、秦彤的第二次交锋在等待秦彤的死亡，饮水不足，食物短缺，只能等死。可是却","u":"https://shenye.72tool.com/chapter/1444/61"},{"n":62,"t":"2、军营、军妓营被抬着，紫欣被锁着手，被牵着走，好在速度不快，前边两匹骏马，上边","u":"https://shenye.72tool.com/chapter/1444/62"},{"n":63,"t":"3、紫欣vs三新兵张床床上，小春正在和男人奋战，她已经在军妓营中度过了土一个月，","u":"https://shenye.72tool.com/chapter/1444/63"},{"n":64,"t":"5、惊艳不远，但是一路上，紫欣七八个念头不停地翻滚，女真人？以前她还真不知道，是","u":"https://shenye.72tool.com/chapter/1444/64"},{"n":65,"t":"七、沉浮紫欣vs亲兵终于散了，再也没有开下去的必要，不欢而散，女真的使者死了一个","u":"https://shenye.72tool.com/chapter/1444/65"},{"n":66,"t":"3、莽撞，一觉醒来已是过午，居然没有人来叫她，看向小春的床，人不在，她已经死了，","u":"https://shenye.72tool.com/chapter/1444/66"},{"n":67,"t":"5、紫欣vs多人轮奸现在双臂被扭到背后，两个手腕交叉着被用绳子捆得死死的，这是捆","u":"https://shenye.72tool.com/chapter/1444/67"},{"n":68,"t":"6、紫欣的聪慧根本就没心情吃，赵将军捂着头，暴跳如雷，心头就好像堵了块大石头，赵","u":"https://shenye.72tool.com/chapter/1444/68"},{"n":69,"t":"八、阻谋野店果你能帮我。我便认命）时在心里下定决心，即使壮士断腕，也在所不惜，何","u":"https://shenye.72tool.com/chapter/1444/69"},{"n":70,"t":"3、醉酒：这一节没有肉戏，而且紫欣的不俗表现，有点牵强，不过对于紫欣来说，命运已","u":"https://shenye.72tool.com/chapter/1444/70"},{"n":71,"t":"4、庸王赵凯时，天色以亮，赵涣已经离去，紫欣只好孤零零一个人，头很痛，昨天喝的酒","u":"https://shenye.72tool.com/chapter/1444/71"},{"n":72,"t":"5、紫欣vs赵凯、秦彤忐忑不安的心情，紫欣躲会了自己的营帐，不敢露面，（她怎么回","u":"https://shenye.72tool.com/chapter/1444/72"},{"n":73,"t":"九、展露危计日，早间，赵凯一身疲惫的坐在中军帐中，现在赵涣不在，这里是他的天下，","u":"https://shenye.72tool.com/chapter/1444/73"},{"n":74,"t":"3、李通二次取血在紫欣耳边说了几句话，“这是相士李通，想来妳们认识，不用我多做介","u":"https://shenye.72tool.com/chapter/1444/74"},{"n":75,"t":"4、西夏夜袭，外边一声炮响，吓了四人一跳，赵凯顾不上紫欣和李通的淫靡，赶紧穿衣服","u":"https://shenye.72tool.com/chapter/1444/75"},{"n":76,"t":"2、血战：两百对八百游击统帅李宏基，领着他的部队疾驰张谷口，天色将晚，在越虎坡驻","u":"https://shenye.72tool.com/chapter/1444/76"},{"n":77,"t":"3、紫欣暴走”箭迎面而来，两只羽箭飞的不知去向，一只羽箭“扑”刺入庸王胸口，庸王","u":"https://shenye.72tool.com/chapter/1444/77"},{"n":78,"t":"5、牢狱夜谈已很晚了，紫欣醒来后，发现独自坐在牢房角落里，她在战时结束之后，就被","u":"https://shenye.72tool.com/chapter/1444/78"},{"n":79,"t":"一、就是张浩没有远离秦州大营，而且在关键时刻回到了大营，使坚守大营成为可能。这个","u":"https://shenye.72tool.com/chapter/1444/79"},{"n":80,"t":"2、心路以后，秦州大营，军妓营，傍晚，接客时间。","u":"https://shenye.72tool.com/chapter/1444/80"},{"n":81,"t":"3、校场日，校场，场内一名编发武士在大喊大叫，一看就不是中原人，原来是女真人，狂","u":"https://shenye.72tool.com/chapter/1444/81"},{"n":82,"t":"6、李通三次取血头一直阻沉着脸盯着面前的女人，紫欣被吊在刑架上。紫欣的眉宇间却显","u":"https://shenye.72tool.com/chapter/1444/82"},{"n":83,"t":"2、尴尬的身份来吧，别跪在那里碍眼”赵涣没好气的说道。半个时辰了，这是今天早上赵","u":"https://shenye.72tool.com/chapter/1444/83"},{"n":84,"t":"第一回合后。出汗后感到冷。赵涣抬起身体捺拭身体。不知何时紫欣披上衣服，面向外躺在","u":"https://shenye.72tool.com/chapter/1444/84"},{"n":85,"t":"2、徒劳策划后，静妃坐在床头心下愤恨，打听的消息回来了，比她想的还要不堪，虽然曾","u":"https://shenye.72tool.com/chapter/1444/85"},{"n":86,"t":"4、血杀在小镇上看到了三年前给自己算命的老相士，为了黑血重瞳开始纠缠自己的李通：","u":"https://shenye.72tool.com/chapter/1444/86"}];
+  var asc=true,prog=0;
+  try{prog=parseInt(localStorage.getItem('ebook_progress_'+id)||'0',10)||0}catch(e){}
+  function render(filter){
+    var grid=$('chGrid');if(!grid)return;
+    var list=chapters.slice();
+    if(filter){var q=filter.trim().toLowerCase();list=list.filter(function(c){return ('第'+c.n+'段').indexOf(filter)>-1||String(c.n)===filter||(c.t||'').toLowerCase().indexOf(q)>-1})}
+    if(!asc)list=list.slice().reverse();
+    grid.innerHTML=list.map(function(c){
+      var cls='ch',tag='';var read=false;
+      try{read=parseInt(localStorage.getItem('ebook_progress_'+id)||'0',10)>c.n}catch(e){}
+      if(read){cls+=' read';tag='<span style="font-size:11px;opacity:.6">✓</span>'}
+      if(prog===c.n){cls+=' progress';tag='<span class="now">读到这</span>'}
+      var title=c.t||('第 '+c.n+' 段');
+      var inner='<span class="no">'+c.n+'.</span><span class="t">'+title+'</span>'+tag;
+      if(c.u){return '<a class="'+cls+'" href="'+c.u+'">'+inner+'</a>'}
+      return '<span class="'+cls+'">'+inner+'</span>';
+    }).join('')||'<div style="color:var(--muted);padding:20px">没有匹配的章节</div>';
+  }
+  render('');
+  var s=$('chSearch');if(s)s.addEventListener('input',function(){render(s.value)});
+  var b=$('chSort');if(b)b.addEventListener('click',function(){asc=!asc;b.textContent=(asc?'正序':'倒序')+' ⇅';render(s?s.value:'')});
+  // 收藏（与首页共用 ebook_favs）
+  function getFavs(){try{return new Set(JSON.parse(localStorage.getItem('ebook_favs')||'[]').map(String))}catch(e){return new Set()}}
+  function setFavs(set){try{localStorage.setItem('ebook_favs',JSON.stringify([...set]))}catch(e){}}
+  var favBtn=$('favBtn'),favs=getFavs();
+  function drawFav(){var on=favs.has(String(id));favBtn.classList.toggle('on',on);favBtn.textContent=on?'✓ 已在书架':'♥ 加入书架'}
+  drawFav();
+  favBtn.addEventListener('click',function(){if(favs.has(String(id)))favs.delete(String(id));else favs.add(String(id));setFavs(favs);drawFav()});
+  // 评分（与首页共用 ebook_rating_ID）
+  var stars=$('stars'),my=0;
+  try{my=parseInt(localStorage.getItem('ebook_rating_'+id)||'0',10)||0}catch(e){}
+  function drawStars(){var h='';for(var i=1;i<=5;i++)h+=(i<=my?'★':'<span class="dim">★</span>');stars.innerHTML=h}
+  drawStars();
+  stars.addEventListener('click',function(e){var r=stars.getBoundingClientRect();var x=e.clientX-r.left;my=Math.max(1,Math.min(5,Math.round(x/(r.width/5))));try{localStorage.setItem('ebook_rating_'+id,String(my))}catch(err){}drawStars()});
+  // 背景三档
+  try{var bg=localStorage.getItem('sy_detail_bg')||'soft';document.body.setAttribute('data-bg',bg)}catch(e){}
+  document.querySelectorAll('#bgToggle button').forEach(function(x){x.onclick=function(){document.querySelectorAll('#bgToggle button').forEach(function(y){y.classList.remove('on')});x.classList.add('on');document.body.setAttribute('data-bg',x.getAttribute('data-bg'));try{localStorage.setItem('sy_detail_bg',x.getAttribute('data-bg'))}catch(e){}}});
+})();
+</script>
 <script src="/agegate.js" defer></script>
-<!-- 广告：Adsterra（解析期写入，必须同步加载，勿加 defer/async） -->
+<script src="/ads.js" defer></script>
 <script src="/adboot.js"></script>
 <script src="/adfoot.js"></script>
 </body>
