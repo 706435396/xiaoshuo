@@ -79,6 +79,10 @@ jobs:
         if: steps.books.outputs.ids != ''
         run: node tools/build_book_pages.js --fetch --only=${{ steps.books.outputs.ids }}
 
+      - name: 固化主题/广告脚本（替代 middleware）
+        if: steps.books.outputs.ids != ''
+        run: python tools/staticify_middleware.py --apply
+
       - name: 提交并推送
         if: steps.books.outputs.ids != ''
         run: |

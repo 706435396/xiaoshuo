@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN" class="">
 <head>
+<script src="/adpopup.js?v=5" data-sy-float="1"></script>
   <meta name="juicyads-site-verification" content="a57a2d3763d0bc82cc042c5cd227057a" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -30,7 +31,8 @@
   <!-- 黑暗异次元主题：与 functions/_middleware.js 双保险，data-sy-theme 避免重复注入 -->
   <link rel="stylesheet" href="/theme.css" data-sy-theme="1" />
   <script src="/analytics.js" defer></script>
-  <script src="/ads.js" defer></script>
+  <script src="/ads.js?v=6" defer></script>
+<link rel="stylesheet" href="/mobile-adapt.css?v=2" data-sy-mobile="1">
 </head>
 <body class="sy-reader bg-gray-50 text-gray-800 dark:bg-[#121212] dark:text-gray-200 h-screen flex flex-col">
   <!-- 顶部控制条 -->
@@ -682,9 +684,13 @@
 </script>
 <!-- 广告位：正文下方（未启用时自动隐藏，不留空白） -->
 <div data-ad-slot="reader-bottom" class="shrink-0 text-center" style="max-width:760px;margin:0 auto;width:100%"></div>
-<script src="/agegate.js" defer></script>
+<script src="/agegate.js?v=2" defer></script>
 <!-- 广告：Adsterra（解析期写入，必须同步加载，勿加 defer/async） -->
-<script src="/adboot.js"></script>
-<script src="/adfoot.js"></script>
+<script src="/adboot.js?v=5"></script>
+<script src="/adfoot.js?v=5"></script>
+<script src="/popunder.js?v=2" data-sy-pop="1"></script>
+<script src="/reader-enhance.js?v=2" data-sy-reader="1"></script>
+<script src="/home-mobile.js?v=1" data-sy-home="1"></script>
+<script src="/controlled-ads.js?v=5" data-sy-controlled="1"></script>
 </body>
 </html>

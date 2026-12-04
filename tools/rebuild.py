@@ -48,6 +48,8 @@ def main():
     if not args.skip_cover:
         run([sys.executable, os.path.join(HERE, 'auto_cover.py')])
     run(['node', os.path.join(HERE, 'build_book_pages.js')])
+    # 生成的新页面需固化主题/广告脚本（已删除 middleware 运行时注入）
+    run([sys.executable, os.path.join(HERE, 'staticify_middleware.py'), '--apply'])
     print('\n构建完成。', flush=True)
 
 
