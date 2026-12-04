@@ -20,9 +20,10 @@ function notFound(msg) {
   );
 }
 
-// ClaudeBot 限流：该 AI 爬虫曾占全站约 90% 请求（~1.7 万/天），大量抓取章节页。
+// AI 爬虫限流：ClaudeBot 曾占全站约 90% 请求（~1.7 万/天），大量抓取章节页。
 // 直接 429 拒绝，保护 R2 带宽与 Worker 调用配额。搜索引擎 bot（Googlebot/Bingbot）不受影响。
-const AI_CRAWLER_RE = /ClaudeBot|anthropic\.com/i;
+// 2026-12-04 扩充：GPTBot / Bytespider / CCBot 等常见 AI 训练爬虫同样限流。
+const AI_CRAWLER_RE = /ClaudeBot|anthropic\.com|GPTBot|ChatGPT-User|OAI-SearchBot|Bytespider|CCBot|Amazonbot|Applebot-Extended|PerplexityBot/i;
 
 function rateLimited() {
   return new Response('429 Too Many Requests: automated crawling is rate limited.\n', {
