@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T04:00:24.855Z",
+  "updatedAt": "2026-12-13T05:53:51.591Z",
   "published": [
     {
       "post_id": "1374-cn-rec",
@@ -939,6 +939,22 @@
         "ok": true,
         "url": "https://mastodon.social/@shenyepublisher/117777001630141159",
         "id": "117777001630141159"
+      }
+    },
+    {
+      "post_id": "118-cn-rec",
+      "slot": "morning",
+      "at": "2026-12-13T05:53:50.234Z",
+      "bluesky": {
+        "ok": true,
+        "url": "https://bsky.app/profile/shenye-publisher.bsky.social/post/3n4jqaevbqz27",
+        "uri": "at://did:plc:llulqsdytcre2mqro3v5nq73/app.bsky.feed.post/3n4jqaevbqz27",
+        "cid": "bafyreiczjykq4imvfd45lsqltdyjqjhuu52adkxwcjb5lwy5yflvauenmm"
+      },
+      "mastodon": {
+        "ok": true,
+        "url": "https://mastodon.social/@shenyepublisher/117777447743501497",
+        "id": "117777447743501497"
       }
     }
   ],
